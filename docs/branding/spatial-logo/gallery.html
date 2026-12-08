@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>IoTone Spatial Marks</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600&family=IBM+Plex+Sans+JP:wght@400;500&family=IBM+Plex+Mono:wght@400&display=swap">
+<style>
+/* Layout: one dark "render bay" sheet; a 3x3 contact grid of turntables, each tile a lit viewport with its spec plate beneath. Single dark theme on purpose: the mark is designed on black. */
+:root {
+  --ink: #0a0a0f;        /* the logo's own ground */
+  --bay: #101219;        /* tile viewport */
+  --rule: #2a2d3a;       /* the logo's frame colour */
+  --text: #f0f0f5;
+  --muted: #8b8b99;
+  --cyan: #00f0ff;
+  --display: "Chakra Petch", "Avenir Next Condensed", "Arial Narrow", sans-serif;
+  --body: "IBM Plex Sans JP", "Hiragino Sans", "Noto Sans JP", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  color-scheme: dark;
+}
+html { background: var(--ink); }
+body { background: var(--ink); color: var(--text); font-family: var(--body); font-size: 15px; line-height: 1.55; }
+.wrap { max-width: 1180px; margin: 0 auto; padding-block: 40px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+header { display: grid; grid-template-columns: 1fr auto; gap: 8px 32px; align-items: end; padding-bottom: 24px; border-bottom: 1px solid var(--rule); }
+h1 { margin: 0; font-family: var(--display); font-weight: 600; font-size: clamp(28px, 4.4vw, 46px); letter-spacing: .14em; line-height: 1.05; text-wrap: balance; }
+h1 span { color: var(--cyan); }
+.lede { margin: 10px 0 0; color: var(--muted); max-width: 62ch; }
+.spec { font-family: var(--mono); font-size: 12px; color: var(--muted); text-align: right; line-height: 1.8; letter-spacing: .04em; }
+.spec b { color: var(--text); font-weight: 400; }
+.grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px 22px; margin-top: 28px; }
+figure { margin: 0; display: grid; gap: 12px; min-width: 0; }
+.view { position: relative; aspect-ratio: 1; max-width: 100%; background: var(--bay); border: 1px solid var(--rule); overflow: hidden; cursor: zoom-in; padding: 0; display: block; width: 100%; }
+.view:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; }
+.view video { width: 100%; height: 100%; object-fit: cover; display: block; }
+.view .id { position: absolute; top: 10px; left: 12px; font-family: var(--mono); font-size: 11px; color: var(--cyan); letter-spacing: .12em; }
+/* crop marks in the viewport corners, like a render bay */
+.view::before, .view::after { content: ""; position: absolute; width: 14px; height: 14px; border-color: var(--rule); border-style: solid; pointer-events: none; }
+.view::before { right: 8px; top: 8px; border-width: 1px 1px 0 0; }
+.view::after { left: 8px; bottom: 8px; border-width: 0 0 1px 1px; }
+figcaption { display: grid; gap: 4px; min-width: 0; }
+.name { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.name h2 { margin: 0; font-family: var(--display); font-weight: 600; font-size: 18px; letter-spacing: .1em; text-transform: uppercase; }
+.name .jp { color: var(--muted); font-size: 13px; }
+figcaption p { margin: 0; color: var(--muted); font-size: 14px; }
+.motion { font-family: var(--mono); font-size: 11.5px; color: var(--muted); letter-spacing: .03em; }
+.motion i { font-style: normal; color: var(--cyan); }
+footer { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 13px; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; }
+footer code { font-family: var(--mono); font-size: 12px; color: var(--text); }
+/* enlarged view */
+.lightbox { position: fixed; inset: 0; z-index: 20; background: rgb(5 5 8 / .94); display: grid; place-items: center;
+  padding: calc(env(safe-area-inset-top, 0px) + 24px) max(16px, env(safe-area-inset-right, 0px)) calc(env(safe-area-inset-bottom, 0px) + 24px) max(16px, env(safe-area-inset-left, 0px)); }
+.lightbox video { width: min(86vh, 100%); max-width: 100%; aspect-ratio: 1; border: 1px solid var(--rule); background: var(--bay); }
+.lightbox .cap { margin-top: 12px; font-family: var(--display); letter-spacing: .12em; text-transform: uppercase; text-align: center; }
+.lightbox button { position: absolute; top: calc(env(safe-area-inset-top, 0px) + 14px); right: max(16px, env(safe-area-inset-right, 0px)); background: none; border: 1px solid var(--rule); color: var(--text); font-family: var(--mono); font-size: 12px; padding: 8px 12px; cursor: pointer; }
+.lightbox button:focus-visible { outline: 2px solid var(--cyan); }
+@media (max-width: 900px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) {
+  .grid { grid-template-columns: minmax(0, 1fr); }
+  header { grid-template-columns: 1fr; } .spec { text-align: left; }
+}
+</style>
+
+<div class="wrap">
+  <header>
+    <div>
+      <h1>IOTONE <span>IO</span> · SPATIAL</h1>
+      <p class="lede">Nine ways to take Concept B's “IO” circuit glyph into 3D. All nine keep the same parts: the I with its three nodes, the square O, the dashed link and the frame. They differ in material and in how the mark moves.</p>
+    </div>
+    <div class="spec">
+      <div>adopted <b>V3 Lattice</b></div>
+      <div>source <b>concept-b-icon.svg</b></div>
+      <div>render <b>Blender 5.0 · Cycles</b></div>
+      <div>loop <b>72 frames · 24 fps · 3 s</b></div>
+      <div>cyan <b>#00F0FF</b> on <b>#0A0A0F</b></div>
+    </div>
+  </header>
+
+  <main class="grid" id="grid"></main>
+
+  <footer>
+    <span>Every loop is seamless. Select a tile to enlarge it.</span>
+    <span>Name a variant by its number, e.g. <code>V4</code>, to take it further.</span>
+  </footer>
+</div>
+
+<div class="lightbox" id="lb" hidden>
+  <button type="button" id="lbclose">Close · Esc</button>
+  <div>
+    <video id="lbv" muted loop playsinline></video>
+    <div class="cap" id="lbcap"></div>
+  </div>
+</div>
+
+<script>
+// The renders live in the Hugo static tree; this page opens from docs/.
+const MEDIA = "../../../static/images/design2026/spatial/";
+const V = [
+  ["Neon", "ネオン", "The mark drawn in light: tubes and nodes in neon, the frame and grid left faint.", "1 turn · vertical axis"],
+  ["Strata", "層", "Exploded view. The grid, the I and the O each sit on their own plane, and the link bridges the gap between them.", "1 turn · parallax across 3 planes"],
+  ["Lattice", "格子", "The frame becomes a steel cube with the grid on its back and floor. The glyph is extruded inside it.", "1 turn + tilt ±20°"],
+  ["Glass", "玻璃", "The glyph sits inside a clear glass slab with the grid etched on its back. A floor of light shows the refraction.", "1 turn · refraction"],
+  ["Gimbal", "ジンバル", "Three nested frames turn on three axes, with a smaller glyph turning the other way at the centre.", "3 axes · 1 : 1 : 2 turns"],
+  ["Voxel", "ボクセル", "The glyph is mapped onto its own 20 × 20 grid and raised as blocks. Nodes stand tallest.", "1 turn · 28° elevation"],
+  ["Chrome", "クローム", "Polished bars with lit cyan nodes set in collars, standing on a dark mirror floor.", "1 turn · reflections"],
+  ["Hologram", "ホログラム", "The mark as a cloud of points, with a scan plane sweeping up and down through it.", "1 turn · scan 1 cycle"],
+  ["Orbit", "軌道", "The I stands as an axis. The O circles it on the link and turns twice on itself each orbit.", "1 orbit · O spins 2×"],
+];
+const grid = document.getElementById("grid");
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+V.forEach(([name, jp, desc, motion], i) => {
+  const n = i + 1;
+  const fig = document.createElement("figure");
+  const btn = document.createElement("button");
+  btn.className = "view"; btn.type = "button";
+  btn.setAttribute("aria-label", `Enlarge V${n} ${name}`);
+  const vid = document.createElement("video");
+  vid.src = `${MEDIA}v${n}.mp4`; vid.poster = `${MEDIA}v${n}.jpg`;
+  vid.muted = true; vid.loop = true; vid.playsInline = true; vid.preload = "auto";
+  vid.autoplay = !reduce;
+  vid.setAttribute("aria-hidden", "true");
+  const id = document.createElement("span"); id.className = "id"; id.textContent = `V${n}`;
+  btn.append(vid, id);
+  if (reduce) {
+    btn.addEventListener("mouseenter", () => vid.play().catch(() => {}));
+    btn.addEventListener("mouseleave", () => vid.pause());
+  }
+  btn.addEventListener("click", () => openLb(n, name));
+  const cap = document.createElement("figcaption");
+  const nm = document.createElement("div"); nm.className = "name";
+  const h = document.createElement("h2"); h.textContent = name;
+  const j = document.createElement("span"); j.className = "jp"; j.lang = "ja"; j.textContent = jp;
+  nm.append(h, j);
+  const p = document.createElement("p"); p.textContent = desc;
+  const m = document.createElement("div"); m.className = "motion";
+  const mi = document.createElement("i"); mi.textContent = "↻ ";
+  m.append(mi, motion);
+  cap.append(nm, p, m);
+  fig.append(btn, cap);
+  grid.append(fig);
+});
+const lb = document.getElementById("lb"), lbv = document.getElementById("lbv"), lbcap = document.getElementById("lbcap");
+let opener = null;
+function openLb(n, name) {
+  opener = document.activeElement;
+  lbv.src = `${MEDIA}v${n}.mp4`; lbv.poster = `${MEDIA}v${n}.jpg`;
+  lbcap.textContent = `V${n} · ${name}`;
+  lb.hidden = false; lbv.play().catch(() => {});
+  document.getElementById("lbclose").focus();
+}
+function closeLb() { lb.hidden = true; lbv.pause(); if (opener) opener.focus(); }
+document.getElementById("lbclose").addEventListener("click", closeLb);
+lb.addEventListener("click", e => { if (e.target === lb) closeLb(); });
+addEventListener("keydown", e => { if (e.key === "Escape" && !lb.hidden) closeLb(); });
+</script>
