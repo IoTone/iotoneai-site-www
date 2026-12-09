@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Case-8 on 株式会社IoTone Japan</title>
+    <link>https://www.iotoneai.site/en/tags/case-8/</link>
+    <description>Recent content in Case-8 on 株式会社IoTone Japan</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://www.iotoneai.site/en/tags/case-8/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Roadmap Pre-Announcement: Diana AI, a Platform for Voice Agents</title>
+      <link>https://www.iotoneai.site/en/news/diana_ai_platform_roadmap_dec2026/</link>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://www.iotoneai.site/en/news/diana_ai_platform_roadmap_dec2026/</guid>
+      <description>&lt;p&gt;IoTone Japan today pre-announces the roadmap for &lt;strong&gt;Diana AI&lt;/strong&gt;, a platform for voice agents. Diana began as a hackathon project and is the assistant inside our &lt;a href=&#34;https://www.iotoneai.site/en/news/xreal_aura_launch_dianaxr_meshmore_oct2026/&#34;&gt;DianaXR&lt;/a&gt; app. It is developed collaboratively across all of its repositories and platforms, and we are now making it a platform that other products, devices and teams can build on.&lt;/p&gt;&#xA;&lt;p&gt;This is a roadmap announcement. Dates for general availability have not been set; we will record each release here as it happens.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>NixOS on the MediaTek Genio 720: Diana Runs Fully Local on the Cortadodeck</title>
+      <link>https://www.iotoneai.site/en/news/nixos_genio720_cortadodeck_jul2026/</link>
+      <pubDate>Sat, 25 Jul 2026 00:00:00 +0000</pubDate>
+      <guid>https://www.iotoneai.site/en/news/nixos_genio720_cortadodeck_jul2026/</guid>
+      <description>&lt;p&gt;IoTone Japan has ported &lt;strong&gt;NixOS&lt;/strong&gt; to the &lt;strong&gt;MediaTek Genio 720&lt;/strong&gt; for GTI&amp;rsquo;s &lt;strong&gt;Cortadodeck&lt;/strong&gt;, and on July 25, 2026 validated Diana&amp;rsquo;s complete voice assistant running locally on it.&lt;/p&gt;&#xA;&lt;h2 id=&#34;the-port&#34;&gt;The port&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;NixOS 26.05&lt;/strong&gt; on the Genio 720 (MT8391): 2× Cortex-A78 and 6× Cortex-A55 cores, 8 GB of LPDDR5 and UFS storage.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Hermetic and reproducible.&lt;/strong&gt; The whole system, Diana included, is one Nix closure. Diana installs as a NixOS module, with its language model, warm-up and voice services managed as system units.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Mali-G57 GPU&lt;/strong&gt; with OpenCL working under the port.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Board audio&lt;/strong&gt; configured for the Cortadodeck&amp;rsquo;s speaker and headset input, and both MIPI cameras detected.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Built from public sources only.&lt;/strong&gt; The port uses MediaTek&amp;rsquo;s public documentation and our own measurements on the hardware.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;diana-on-the-device&#34;&gt;Diana on the device&lt;/h2&gt;&#xA;&lt;p&gt;Speech recognition, the language model and speech synthesis all run on the Cortadodeck itself, with no cloud service. On the board, Diana understood every test request in our speech-recognition evaluation, and, after a one-time warm-up at boot, answers its first question in about four seconds.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

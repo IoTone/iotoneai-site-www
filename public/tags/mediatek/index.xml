@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Mediatek on 株式会社IoTone Japan</title>
+    <link>https://www.iotoneai.site/tags/mediatek/</link>
+    <description>Recent content in Mediatek on 株式会社IoTone Japan</description>
+    <generator>Hugo</generator>
+    <language>ja</language>
+    <lastBuildDate>Sat, 25 Jul 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://www.iotoneai.site/tags/mediatek/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>MediaTek Genio 720へのNixOS移植：CortadodeckでDianaが完全ローカルに動作</title>
+      <link>https://www.iotoneai.site/news/nixos_genio720_cortadodeck_jul2026/</link>
+      <pubDate>Sat, 25 Jul 2026 00:00:00 +0000</pubDate>
+      <guid>https://www.iotoneai.site/news/nixos_genio720_cortadodeck_jul2026/</guid>
+      <description>&lt;p&gt;IoTone Japanは、GTIの &lt;strong&gt;Cortadodeck&lt;/strong&gt; のために &lt;strong&gt;NixOS&lt;/strong&gt; を &lt;strong&gt;MediaTek Genio 720&lt;/strong&gt; へ移植し、2026年7月25日、その上でDianaの音声アシスタント全体がローカルで動作することを検証しました。&lt;/p&gt;&#xA;&lt;h2 id=&#34;移植の内容&#34;&gt;移植の内容&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Genio 720（MT8391）上の &lt;strong&gt;NixOS 26.05&lt;/strong&gt;。Cortex-A78×2、Cortex-A55×6のCPUコア、8 GBのLPDDR5メモリ、UFSストレージを搭載しています。&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;ハーメティックで再現可能。&lt;/strong&gt; Dianaを含むシステム全体が1つのNixクロージャです。DianaはNixOSモジュールとしてインストールされ、言語モデル、ウォームアップ、音声サービスはシステムユニットとして管理されます。&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Mali-G57 GPU&lt;/strong&gt; のOpenCLが移植版上で動作しています。&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;ボードのオーディオ&lt;/strong&gt; をCortadodeckのスピーカーとヘッドセット入力に合わせて設定し、2基のMIPIカメラも認識しています。&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;公開情報のみで構築。&lt;/strong&gt; 移植には、MediaTekの公開ドキュメントと当社によるハードウェア上の計測結果のみを使用しています。&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;端末上で動作するdiana&#34;&gt;端末上で動作するDiana&lt;/h2&gt;&#xA;&lt;p&gt;音声認識、言語モデル、音声合成はすべてCortadodeck上で動作し、クラウドサービスは使用しません。ボード上で行った音声認識の評価では、すべてのテスト用リクエストを正しく理解し、起動時に一度だけウォームアップを行った後は、最初の質問に約4秒で応答します。&lt;/p&gt;&#xA;&lt;p&gt;この移植は、当社が開発中のArm64・x86_64向け&lt;a href=&#34;https://www.iotoneai.site/news/diana_ai_platform_roadmap_dec2026/&#34;&gt;NixOSサービス&lt;/a&gt;と、CASE-8サイバーデッキEDU版に搭載するローカルファーストのDianaの基盤となっています。&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;2026年12月9日記録。&lt;/em&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Security on 株式会社IoTone Japan</title>
+    <link>https://www.iotoneai.site/en/tags/security/</link>
+    <description>Recent content in Security on 株式会社IoTone Japan</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://www.iotoneai.site/en/tags/security/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Announcing Cyberscope RKT1: Repeatable Security Audits from Pinned SBOMs</title>
+      <link>https://www.iotoneai.site/en/news/cyberscope_rkt1_announce_dec2026/</link>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://www.iotoneai.site/en/news/cyberscope_rkt1_announce_dec2026/</guid>
+      <description>&lt;p&gt;IoTone Japan today announces &lt;strong&gt;Cyberscope RKT1&lt;/strong&gt;, a tool for setting up security audits of source code, binaries, firmware and cloud deployments, and for running them again later.&lt;/p&gt;&#xA;&lt;h2 id=&#34;record-to-date&#34;&gt;Record to date&lt;/h2&gt;&#xA;&lt;table&gt;&#xA;  &lt;thead&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;th style=&#34;text-align: left&#34;&gt;Date&lt;/th&gt;&#xA;          &lt;th style=&#34;text-align: left&#34;&gt;Event&lt;/th&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/thead&gt;&#xA;  &lt;tbody&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;2026-11-03&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Development begins&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;2026-11-10&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Version 0.1.0&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;2026-11-12&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Version 0.2.0: install script and Nix delivery&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;2026-12-06&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Version 0.3.0: post-quantum cryptography inventory&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;2026-12-07&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Releases signed with post-quantum ML-DSA-87 keys&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/tbody&gt;&#xA;&lt;/table&gt;&#xA;&lt;p&gt;Cyberscope RKT1 is in use inside IoTone Japan today, including for the security audit of our own &lt;a href=&#34;https://www.iotoneai.site/en/news/robotarme_announce_dec2026/&#34;&gt;RobotARme&lt;/a&gt; platform. It is not yet available to customers.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Announcing RobotARme: Over-the-Air Updates for Robots, AR First</title>
+      <link>https://www.iotoneai.site/en/news/robotarme_announce_dec2026/</link>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://www.iotoneai.site/en/news/robotarme_announce_dec2026/</guid>
+      <description>&lt;p&gt;IoTone Japan today announces &lt;strong&gt;RobotARme&lt;/strong&gt;, a platform for delivering software and firmware updates to robots, connected devices and desktop applications. We have been building RobotARme since January 2026. The public service will open at &lt;strong&gt;&lt;a href=&#34;https://robotar.me&#34;&gt;robotar.me&lt;/a&gt;&lt;/strong&gt;; we will record the launch date here when it happens.&lt;/p&gt;&#xA;&lt;h2 id=&#34;what-it-does&#34;&gt;What it does&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Signed releases.&lt;/strong&gt; Every release is signed with two keys: a classical Ed25519 key and a post-quantum ML-DSA-87 key (FIPS 204). Devices check both. Firmware checksums can also carry stateful hash-based LMS signatures (RFC 8554).&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Staged rollout and rollback.&lt;/strong&gt; Updates go out to fleet groups in stages and are rolled back when a device reports failure.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;An update agent for desktops.&lt;/strong&gt; The RobotARme agent keeps software current on macOS, Windows and Linux, and verifies every update before it is installed.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Digital twins.&lt;/strong&gt; Devices can carry a 3D twin (a mesh or a Gaussian splat), captured with the contributor phone app.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;ar-first&#34;&gt;AR first&lt;/h2&gt;&#xA;&lt;p&gt;RobotARme is designed to be run from a headset. Operators can manage a fleet from a WebXR command center with AR passthrough, from the Android XR app on glasses, or from a terminal interface. Signing in on a headset uses a short code confirmed from a phone, so no one has to type a password in mid-air. The service is available in English and Japanese.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

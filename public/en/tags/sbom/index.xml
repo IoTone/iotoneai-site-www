@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Sbom on 株式会社IoTone Japan</title>
+    <link>https://www.iotoneai.site/en/tags/sbom/</link>
+    <description>Recent content in Sbom on 株式会社IoTone Japan</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://www.iotoneai.site/en/tags/sbom/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Announcing Cyberscope RKT1: Repeatable Security Audits from Pinned SBOMs</title>
+      <link>https://www.iotoneai.site/en/news/cyberscope_rkt1_announce_dec2026/</link>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://www.iotoneai.site/en/news/cyberscope_rkt1_announce_dec2026/</guid>
+      <description>&lt;p&gt;IoTone Japan today announces &lt;strong&gt;Cyberscope RKT1&lt;/strong&gt;, a tool for setting up security audits of source code, binaries, firmware and cloud deployments, and for running them again later.&lt;/p&gt;&#xA;&lt;h2 id=&#34;record-to-date&#34;&gt;Record to date&lt;/h2&gt;&#xA;&lt;table&gt;&#xA;  &lt;thead&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;th style=&#34;text-align: left&#34;&gt;Date&lt;/th&gt;&#xA;          &lt;th style=&#34;text-align: left&#34;&gt;Event&lt;/th&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/thead&gt;&#xA;  &lt;tbody&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;2026-11-03&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Development begins&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;2026-11-10&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Version 0.1.0&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;2026-11-12&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Version 0.2.0: install script and Nix delivery&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;2026-12-06&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Version 0.3.0: post-quantum cryptography inventory&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;2026-12-07&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Releases signed with post-quantum ML-DSA-87 keys&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/tbody&gt;&#xA;&lt;/table&gt;&#xA;&lt;p&gt;Cyberscope RKT1 is in use inside IoTone Japan today, including for the security audit of our own &lt;a href=&#34;https://www.iotoneai.site/en/news/robotarme_announce_dec2026/&#34;&gt;RobotARme&lt;/a&gt; platform. It is not yet available to customers.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

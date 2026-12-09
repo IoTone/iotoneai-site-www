@@ -6,14 +6,28 @@
     <description>Recent content in Education on 株式会社IoTone Japan</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Jul 2025 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.iotoneai.site/en/tags/education/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>In Development: Langpop, Language Learning for Japanese and English</title>
+      <link>https://www.iotoneai.site/en/news/langpop_announce_dec2026/</link>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://www.iotoneai.site/en/news/langpop_announce_dec2026/</guid>
+      <description>&lt;p&gt;IoTone Japan is developing &lt;strong&gt;Langpop&lt;/strong&gt;, a cloud language-learning service for Japanese and English. Our first focus is learners in Japan.&lt;/p&gt;&#xA;&lt;h2 id=&#34;what-learners-do&#34;&gt;What learners do&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Practise phrases&lt;/strong&gt; in the language they are learning, English or Japanese.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Hear each phrase spoken&lt;/strong&gt;, and have it said again after each answer.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Answer out loud.&lt;/strong&gt; The learner holds the microphone and says the reply; it is matched against the options on the device.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Install speech models by choice.&lt;/strong&gt; Speech recognition and voice models can be downloaded to the learner&amp;rsquo;s own phone or computer. The service checks the device first and shows the exact download size and time before anything is installed.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Langpop runs in the browser and can be installed as an app. Its interface is available in Japanese and English.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>SpaceMathV: Spatial AR Math Visualization on Snap Spectacles</title>
       <link>https://www.iotoneai.site/en/news/spacemathv_snap_spectacles_july2025/</link>
       <pubDate>Tue, 01 Jul 2025 00:00:00 +0000</pubDate>
       <guid>https://www.iotoneai.site/en/news/spacemathv_snap_spectacles_july2025/</guid>
       <description>&lt;p&gt;At a recent hackathon, we collaborated to create &amp;ldquo;SpaceMathV,&amp;rdquo; a spatial AR lens for Snap Spectacles that visualizes mathematical concepts including lines, planes, and circles in 3D space. This educational tool allows students to physically interact with equations, making abstract math tangible.&lt;/p&gt;&#xA;&lt;p&gt;The project was inspired by Visicalc, the pioneering spreadsheet software that transformed how people interact with numbers.&lt;/p&gt;&#xA;&lt;h2 id=&#34;links&#34;&gt;Links&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://www.spectacles.com/lens/8c8e856022f046c5a333beeb86c2d15c?type=SNAPCODE&amp;metadata=01&#34;&gt;Try the SpaceMathV Lens&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://en.wikipedia.org/wiki/VisiCalc&#34;&gt;Visicalc history&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>ＵE Partner status</title>
+      <link>https://www.iotoneai.site/en/news/certifiedpartner_rocketmeisterjuly2025/</link>
+      <pubDate>Mon, 15 Jul 2024 00:00:00 +0000</pubDate>
+      <guid>https://www.iotoneai.site/en/news/certifiedpartner_rocketmeisterjuly2025/</guid>
+      <description>&lt;p&gt;We achieved UE Partner status in July 2024.  We are able to sell products and services related to the UE network of &amp;ldquo;Rocketmeister&amp;rdquo; scientific exploration products for kids.&lt;/p&gt;&#xA;&lt;p&gt;ＵEパートナー募集&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://uematsudenki.com/uep-r/&#34;&gt;https://uematsudenki.com/uep-r/&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
