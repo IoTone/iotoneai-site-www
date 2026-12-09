@@ -60,7 +60,7 @@ other = "お問い合わせ"
 other = "製品"
 
 [section_products_lede]
-other = "Google Playで2つのアプリを提供中。さらに3つを準備しています。"
+other = "今すぐ使えるアプリと、現在構築中のプラットフォーム。"
 
 [section_record]
 other = "沿革・ニュース"
@@ -106,3 +106,6 @@ other = "Read in English"
 
 [back_to_record]
 other = "記録一覧へ戻る"
+
+[status_roadmap]
+other = "ロードマップ"

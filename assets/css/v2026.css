@@ -190,6 +190,7 @@
 .x-status-development { color: var(--color-neon-orange); }
 .x-status-internal    { color: var(--color-electric-cyan); }
 .x-status-coming      { color: var(--color-hot-magenta); }
+.x-status-roadmap     { color: var(--color-hot-magenta); border-style: dashed; }
 .x-platform, .x-since { color: var(--color-warm-gray); }
 
 .x-card-title { margin: 0.5rem 0 0; font-size: 1.35rem !important; color: var(--x-acc) !important; }
@@ -311,6 +312,10 @@
   pointer-events: none;
 }
 #main.x-page > header.x-page-head[data-spatial-still] > * { position: relative; z-index: 1; }
+@media screen and (min-width: 737px) {
+  /* keep titles clear of the study image */
+  #main.x-page > header.x-page-head[data-spatial-still] > * { padding-right: min(22rem, 36vw); box-sizing: border-box; }
+}
 
 .x-spatial-gallery {
   display: grid;

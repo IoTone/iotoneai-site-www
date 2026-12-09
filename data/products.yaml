@@ -123,3 +123,95 @@
       各所見を緊急度で分類して対応リストにまとめます。耐量子計算機暗号の棚卸し機能も搭載。
       分析はオフラインで行い、コードを外部に送信することはありません。
   news: /news/cyberscope_rkt1_announce_dec2026/
+
+- id: diana-ai
+  order: 5
+  name: Diana AI
+  status: roadmap
+  accent: magenta
+  platform: Windows · macOS · Linux · Cardputer ADV
+  tagline:
+    en: A platform for voice agents that run where you are — on your own hardware.
+    ja: あなたの手元のハードウェアで動く、音声エージェントのためのプラットフォーム。
+  body:
+    en: >-
+      Speech recognition, a language model with real tool calling, and speech
+      output, in one architecture that runs locally. Ported today to Windows,
+      macOS, Linux with NVIDIA GPUs, Linux on Arm64 with Mali GPUs, and the
+      M5Stack Cardputer ADV. Android, iOS and a WASM / WebGPU edition are in
+      the works. Integrates with TMach AI.
+    ja: >-
+      音声認識、実際にツールを呼び出せる言語モデル、音声出力を、ローカルで動作する
+      1つのアーキテクチャにまとめました。Windows、macOS、NVIDIA GPU搭載のLinux、
+      Mali GPU搭載のArm64 Linux、M5Stack Cardputer ADVに移植済みです。Android、iOS、
+      WASM／WebGPU版を開発中です。TMach AIと連携しています。
+  news: /news/diana_ai_platform_roadmap_dec2026/
+
+- id: tmach
+  order: 60
+  name: TMach AI
+  status: available
+  accent: cyan
+  platform: Open source · MIT · Nix · Containers
+  tagline:
+    en: Private AI for your workgroup, running on hardware you own.
+    ja: 自社のハードウェアで動く、チームのためのプライベートAI。
+  body:
+    en: >-
+      A self-hosted AI workspace for teams: chat, a tool-using agent, document
+      processing, translation, search and workflows, behind real accounts and
+      permissions. Works with no internet connection. Open source from
+      IoTone, Inc.; offered commercially by IoTone Japan.
+    ja: >-
+      チーム向けのセルフホスト型AIワークスペース。チャット、ツールを使うエージェント、
+      文書処理、翻訳、検索、ワークフローを、アカウントと権限管理のもとで提供します。
+      インターネット接続なしでも動作します。IoTone, Inc.のオープンソースで、
+      IoTone Japanが商用提供しています。
+  links:
+    - label: { en: Source code, ja: ソースコード }
+      url: https://github.com/IoTone/Telemachus
+    - label: { en: Developer book, ja: 開発者向けブック }
+      url: https://iotone.github.io/Telemachus/docs/book/
+  news: /news/diana_ai_platform_roadmap_dec2026/
+
+- id: nixos-services
+  order: 70
+  name: NixOS Services
+  status: development
+  accent: acid
+  platform: NixOS · Arm64 · x86_64
+  tagline:
+    en: Diana AI and TMach as reproducible NixOS services, on Arm64 and x86_64.
+    ja: Diana AIとTMachを、Arm64とx86_64で再現可能なNixOSサービスとして。
+  body:
+    en: >-
+      Hermetic Nix packaging and NixOS modules that install our AI stack as
+      system services, built the same way on every machine, from edge boards
+      to servers.
+    ja: >-
+      当社のAIスタックをシステムサービスとしてインストールする、ハーメティックなNix
+      パッケージとNixOSモジュール。エッジボードからサーバーまで、どのマシンでも同じ方法で
+      ビルドされます。
+  news: /news/diana_ai_platform_roadmap_dec2026/
+
+- id: case-8
+  order: 80
+  name: CASE-8 Cyberdeck
+  status: development
+  accent: orange
+  platform: Reference design · EDU · Genio 720
+  tagline:
+    en: A cyberdeck reference design with a local-first Diana AI.
+    ja: ローカルファーストのDiana AIを搭載した、サイバーデッキのリファレンスデザイン。
+  body:
+    en: >-
+      Based on GTI's Cortadocase. IoTone Japan is making the software for the
+      EDU edition, with a local-first Diana AI design: voice, language and
+      speech on the device itself.
+    ja: >-
+      GTIのCortadocaseをベースにしています。IoTone JapanはEDU版のソフトウェアを開発しており、
+      音声認識・言語処理・音声合成を端末上で行う、ローカルファーストのDiana AIを搭載します。
+  links:
+    - label: { en: Kickstarter, ja: Kickstarter }
+      url: https://www.kickstarter.com/projects/874883570/case8
+  news: /news/diana_ai_platform_roadmap_dec2026/

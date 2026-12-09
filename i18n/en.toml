@@ -60,7 +60,7 @@ other = "Talk to us"
 other = "Products"
 
 [section_products_lede]
-other = "Two apps on Google Play today. Three more on the way."
+other = "Apps you can install today, and the platforms we are building."
 
 [section_record]
 other = "Company record"
@@ -106,3 +106,6 @@ other = "日本語で読む"
 
 [back_to_record]
 other = "Back to the record"
+
+[status_roadmap]
+other = "Roadmap"
