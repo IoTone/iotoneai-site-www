@@ -261,3 +261,9 @@ dribble = ""
 
 [markup.goldmark.renderer]
   unsafe = true
+
+[privacy.youtube]
+privacyEnhanced = true
+
+[privacy.googleAnalytics]
+disable = true

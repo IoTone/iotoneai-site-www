@@ -21,7 +21,7 @@ Each of our apps has its own privacy notice, which explains what that app does w
 - **Enquiries.** When you use the contact form, we receive your name, email address, message and the time you sent it. When you email or phone us, we receive what you send and your contact details.
 - **Business contacts.** Names, company names, job titles and contact details of people we work with, and the records of that work (contracts, invoices, correspondence).
 - **Events.** The details you give when you register for or take part in an event we host, such as your name, affiliation and email address.
-- **Website.** Our hosting provider receives standard technical data when you visit, such as your IP address, browser type and the pages requested, to deliver and protect the site. The site loads fonts from Google Fonts, so your browser also contacts Google. **We do not use analytics, advertising or tracking cookies on this site.**
+- **Website.** Our hosting provider receives standard technical data when you visit, such as your IP address, browser type and the pages requested, to deliver and protect the site. The site loads fonts from Google Fonts, so your browser also contacts Google. Some news articles embed YouTube videos in YouTube's privacy-enhanced mode, which sets no cookies until you play a video; once you do, YouTube's own privacy policy applies. **We do not use analytics, advertising or tracking cookies on this site.**
 
 ## 3. How we use it
 
