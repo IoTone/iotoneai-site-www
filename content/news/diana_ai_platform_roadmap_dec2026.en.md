@@ -28,7 +28,7 @@ Diana listens, thinks and speaks. Speech recognition, a language model that can 
 | macOS | Ported |
 | Linux with NVIDIA GPU | Ported |
 | Linux on Arm64 with Mali GPU (MediaTek Genio 720) | Ported |
-| M5Stack Cardputer ADV | Ported |
+| M5Stack Cardputer ADV ([hardware](/en/news/dianacardputer_hardware_dec2026/)) | Ported |
 | Android | In development |
 | iOS | In development |
 | WASM / WebGPU (in the browser) | In development |

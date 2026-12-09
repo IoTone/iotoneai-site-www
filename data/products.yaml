@@ -237,3 +237,29 @@
       音声で聞き、声に出して答えられます。音声モデルは希望に応じて学習者自身の端末に
       インストールできるため、通信環境が不安定でも練習を続けられます。
   news: /news/langpop_announce_dec2026/
+
+- id: diana-cardputer
+  order: 6
+  name: Diana for Cardputer ADV
+  status: development
+  accent: magenta
+  platform: Hardware · ESP32-S3 · 2.8" touch display
+  tagline:
+    en: Diana in your pocket, with a second touchscreen.
+    ja: ポケットの中のDiana。2台目のタッチスクリーン付き。
+  body:
+    en: >-
+      Diana's pocket body: firmware for the M5Stack Cardputer ADV, with an
+      external 2.8-inch touchscreen on the expansion socket and printable
+      enclosure designs. Talk, type or tap; answers come from TMach on your
+      own network.
+    ja: >-
+      Dianaのポケット版。M5Stack Cardputer ADV用のファームウェアに、拡張ソケットへ接続する
+      2.8インチの外付けタッチスクリーンと、3Dプリント用の筐体デザインを組み合わせました。
+      話す・打つ・タップするのいずれでも操作でき、回答は自分のネットワーク上のTMachから返ります。
+  links:
+    - label: { en: Source code, ja: ソースコード }
+      url: https://github.com/IoTone/DianaCardputer
+    - label: { en: Hardware photos, ja: ハードウェア写真 }
+      url: https://github.com/IoTone/DianaCardputer/issues/1
+  news: /news/dianacardputer_hardware_dec2026/

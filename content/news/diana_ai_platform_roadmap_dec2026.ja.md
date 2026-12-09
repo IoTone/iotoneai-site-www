@@ -28,7 +28,7 @@ Dianaは聞き、考え、話します。音声認識、実際のツールを呼
 | macOS | 移植済み |
 | Linux（NVIDIA GPU） | 移植済み |
 | Arm64 Linux（Mali GPU、MediaTek Genio 720） | 移植済み |
-| M5Stack Cardputer ADV | 移植済み |
+| M5Stack Cardputer ADV（[ハードウェア](/news/dianacardputer_hardware_dec2026/)） | 移植済み |
 | Android | 開発中 |
 | iOS | 開発中 |
 | WASM／WebGPU（ブラウザ） | 開発中 |
