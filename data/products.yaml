@@ -187,11 +187,12 @@
     en: >-
       Hermetic Nix packaging and NixOS modules that install our AI stack as
       system services, built the same way on every machine, from edge boards
-      to servers.
+      to servers. In development for Japan. Includes our NixOS port to the
+      MediaTek Genio 720.
     ja: >-
       当社のAIスタックをシステムサービスとしてインストールする、ハーメティックなNix
       パッケージとNixOSモジュール。エッジボードからサーバーまで、どのマシンでも同じ方法で
-      ビルドされます。
+      ビルドされます。日本市場向けに開発中。当社によるMediaTek Genio 720へのNixOS移植を含みます。
   news: /news/diana_ai_platform_roadmap_dec2026/
 
 - id: case-8
@@ -199,19 +200,40 @@
   name: CASE-8 Cyberdeck
   status: development
   accent: orange
-  platform: Reference design · EDU · Genio 720
+  platform: Reference design · EDU · NixOS · Genio 720
   tagline:
     en: A cyberdeck reference design with a local-first Diana AI.
     ja: ローカルファーストのDiana AIを搭載した、サイバーデッキのリファレンスデザイン。
   body:
     en: >-
-      Based on GTI's Cortadocase. IoTone Japan is making the software for the
-      EDU edition, with a local-first Diana AI design: voice, language and
+      Based on GTI's Cortadodeck, winner of a $10K Google innovation prize.
+      IoTone Japan is making the software for the EDU edition, with a local-first Diana AI design: voice, language and
       speech on the device itself.
     ja: >-
-      GTIのCortadocaseをベースにしています。IoTone JapanはEDU版のソフトウェアを開発しており、
+      Googleのイノベーション賞（賞金1万ドル）を受賞したGTIのCortadodeckをベースにしています。IoTone JapanはEDU版のソフトウェアを開発しており、
       音声認識・言語処理・音声合成を端末上で行う、ローカルファーストのDiana AIを搭載します。
   links:
     - label: { en: Kickstarter, ja: Kickstarter }
       url: https://www.kickstarter.com/projects/874883570/case8
   news: /news/diana_ai_platform_roadmap_dec2026/
+
+- id: langpop
+  order: 25
+  name: Langpop
+  status: development
+  accent: acid
+  platform: Cloud SaaS · Web app · Japanese ⇄ English
+  tagline:
+    en: Japanese and English you can say out loud.
+    ja: 声に出して使える、日本語と英語。
+  body:
+    en: >-
+      A cloud language-learning service for Japanese and English, built for
+      learners in Japan. Practise phrases, hear them spoken, and answer out
+      loud. Speech models can be installed on the learner's own device, by
+      choice, so practice keeps working on a weak connection.
+    ja: >-
+      日本の学習者のための、日本語・英語のクラウド語学学習サービス。フレーズを練習し、
+      音声で聞き、声に出して答えられます。音声モデルは希望に応じて学習者自身の端末に
+      インストールできるため、通信環境が不安定でも練習を続けられます。
+  news: /news/langpop_announce_dec2026/

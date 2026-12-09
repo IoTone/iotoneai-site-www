@@ -14,7 +14,7 @@ tags:
     - roadmap
 ---
 
-IoTone Japanは本日、音声エージェントのためのプラットフォーム **「Diana AI」** のロードマップを事前発表しました。Dianaは当社のアプリ [DianaXR](/news/xreal_aura_launch_dianaxr_meshmore_oct2026/) に搭載されたアシスタントとして誕生しました。現在、他の製品、デバイス、チームがその上に構築できるプラットフォームへと発展させています。
+IoTone Japanは本日、音声エージェントのためのプラットフォーム **「Diana AI」** のロードマップを事前発表しました。Dianaはハッカソンのプロジェクトとして誕生し、当社のアプリ [DianaXR](/news/xreal_aura_launch_dianaxr_meshmore_oct2026/) に搭載されているアシスタントです。すべてのリポジトリとプラットフォームで共同開発を進めており、現在、他の製品、デバイス、チームがその上に構築できるプラットフォームへと発展させています。
 
 本発表はロードマップの発表です。一般提供の日程は未定であり、各リリースは実施時に本ページにて記録します。
 
@@ -43,11 +43,13 @@ TMachはIoTone, Inc.がMITライセンスで公開しているオープンソー
 
 ## Arm64・x86_64向けNixOSサービス
 
-Diana AIとTMachをシステムサービスとしてインストールする、ハーメティックなNixパッケージとNixOSモジュールです。Arm64のエッジボードでもx86_64のサーバーでも同じビルドが動作するため、デプロイを正確に再現できます。
+Diana AIとTMachをシステムサービスとしてインストールする、ハーメティックなNixパッケージとNixOSモジュールです。Arm64のエッジボードでもx86_64のサーバーでも同じビルドが動作するため、デプロイを正確に再現できます。NixOSサービスは日本市場向けに開発中です。
+
+IoTone Japanは、CortadodeckのためにNixOSをMediaTek Genio 720へ移植しました。Dianaのローカル音声処理の一連の流れは、この移植版の上で動作しています。
 
 ## CASE-8 サイバーデッキ・リファレンスデザイン
 
-CASE-8サイバーデッキは、GTIのCortadocase（[Kickstarter](https://www.kickstarter.com/projects/874883570/case8)）をベースにしたリファレンスデザインです。IoTone Japanは **EDU** 版のソフトウェアを開発しており、音声認識・言語モデル・音声出力をすべて端末上で実行する、ローカルファーストのDiana AIを搭載します。
+CASE-8サイバーデッキは、GTIのCortadodeckをベースにしたリファレンスデザインです。[Kickstarterキャンペーン](https://www.kickstarter.com/projects/874883570/case8)は終了しており、本プロジェクトはGoogleのイノベーション賞（賞金1万ドル）を受賞しました。IoTone Japanは **EDU** 版のソフトウェアを開発しており、音声認識・言語モデル・音声出力をすべて端末上で実行する、ローカルファーストのDiana AIを搭載します。
 
 ## パートナー募集
 
