@@ -5,7 +5,7 @@ date: 2026-03-24T00:00:00+09:00
 draft: false
 _build:
   list: never
-  render: always
+  render: never
 sitemap:
   disable: true
 ---
@@ -600,11 +600,11 @@ An asymmetric shield/blade glyph that fuses Japanese typographic sensibility wit
   <div style="color: #8B8B99; font-size: 0.8rem; letter-spacing: 0.05em;">Unified Human Intelligence</div>
   <div style="margin-top: 1.5rem; color: #8B8B99; font-size: 0.75rem; line-height: 1.8;">
     <span style="color: #FF6B00;">&#8226;</span> info@iotone.jp<br>
-    <span style="color: #FF6B00;">&#8226;</span> +81 50 5534 1953<br>
+    <span style="color: #FF6B00;">&#8226;</span> +81 90 5049 2056<br>
     <span style="color: #FF6B00;">&#8226;</span> iotoneai.site
   </div>
   <div style="margin-top: 1rem; color: #4A8B99; font-size: 0.7rem; line-height: 1.6;">
-    4-7-12 Chayama, Jonan-ku<br>Fukuoka 814-0111, Japan
+    7F, ONE FUKUOKA BLDG., 1-11-1 Tenjin, Chuo-ku<br>Fukuoka 810-0001, Japan
   </div>
 </div>
 
@@ -631,7 +631,7 @@ An asymmetric shield/blade glyph that fuses Japanese typographic sensibility wit
   <div style="width: 100%; height: 1px; background: #2A2D3A; margin-bottom: 1rem;"></div>
   <span style="color: #00F0FF;">&#9678;</span> <strong style="color: #F0F0F5; letter-spacing: 0.05em;">IOTONE JAPAN</strong><br>
   <span style="color: #8B8B99;">Name | Title</span><br>
-  <span style="color: #8B8B99;">info@iotone.jp | +81 50 5534 1953</span><br>
+  <span style="color: #8B8B99;">info@iotone.jp | +81 90 5049 2056</span><br>
   <span style="color: #4A8B99;">iotoneai.site</span>
 </div>
 

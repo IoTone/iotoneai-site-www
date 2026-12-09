@@ -39,3 +39,82 @@ other = "Message sent successfully!"
 
 [formerror]
 other = "There was an error sending your message. Please try again."
+
+# ---- 2026 redesign ----
+[hero_kicker]
+other = "Fukuoka, Japan · Est. 2024"
+
+[hero_title]
+other = "Spatial software for the physical world"
+
+[hero_lede]
+other = "IoTone Japan builds XR apps, mesh networks and the infrastructure that keeps devices secure and up to date. We ship on Android XR, Snap Spectacles and the open web."
+
+[hero_cta_products]
+other = "See what we make"
+
+[hero_cta_contact]
+other = "Talk to us"
+
+[section_products]
+other = "Products"
+
+[section_products_lede]
+other = "Apps you can install today, and the platforms we are building."
+
+[section_record]
+other = "Company record"
+
+[section_record_lede]
+other = "Every release, event and milestone, dated."
+
+[view_all_products]
+other = "All products"
+
+[view_full_record]
+other = "Full record"
+
+[status_available]
+other = "Available"
+
+[status_development]
+other = "In development"
+
+[status_internal]
+other = "In use internally"
+
+[status_coming]
+other = "Coming soon"
+
+[since]
+other = "Released"
+
+[announcement]
+other = "Announcement"
+
+[record_entries]
+other = "entries"
+
+[published]
+other = "Published"
+
+[updated]
+other = "Updated"
+
+[read_in_other_lang]
+other = "日本語で読む"
+
+[back_to_record]
+other = "Back to the record"
+
+[status_roadmap]
+other = "Roadmap"
+
+[notfound_title]
+other = "Page not found"
+
+[notfound_body]
+other = "The page you are looking for has moved or does not exist."
+
+[notfound_home]
+other = "Home"

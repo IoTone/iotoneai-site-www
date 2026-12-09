@@ -1,0 +1,19 @@
+{{/* Product card. Context: dict "p" (product from data/products.yaml) "page" (current page). */}}
+{{ $p := .p }}
+{{ $lang := .page.Language.Lang }}
+<article class="x-card x-accent-{{ $p.accent | default "cyan" }}" id="{{ $p.id }}">
+  <header class="x-card-head">
+    <span class="x-status x-status-{{ $p.status }}">{{ i18n (printf "status_%s" $p.status) }}</span>
+    <span class="x-platform">{{ $p.platform }}</span>
+  </header>
+  <h3 class="x-card-title">{{ $p.name }}</h3>
+  <p class="x-card-tagline">{{ index $p.tagline $lang }}</p>
+  {{ if .full }}<p class="x-card-body">{{ index $p.body $lang }}</p>{{ end }}
+  <footer class="x-card-foot">
+    {{ with $p.since }}<span class="x-since">{{ i18n "since" }} {{ (time .).Format "2006.01.02" }}</span>{{ end }}
+    <ul class="x-links">
+      {{ range $p.links }}<li><a href="{{ .url }}" rel="noopener" target="_blank">{{ index .label $lang }} ↗</a></li>{{ end }}
+      {{ with $p.news }}<li><a href="{{ . | relLangURL }}">{{ i18n "announcement" }} →</a></li>{{ end }}
+    </ul>
+  </footer>
+</article>

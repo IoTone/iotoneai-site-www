@@ -6,8 +6,15 @@
     <description>Recent content in Iot on 株式会社IoTone Japan</description>
     <generator>Hugo</generator>
     <language>ja</language>
-    <lastBuildDate>Tue, 17 Feb 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.iotoneai.site/tags/iot/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>RobotARmeを発表：ロボットのためのOTAアップデート基盤、ARファースト</title>
+      <link>https://www.iotoneai.site/news/robotarme_announce_dec2026/</link>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://www.iotoneai.site/news/robotarme_announce_dec2026/</guid>
+      <description>&lt;p&gt;IoTone Japanは本日、ロボット、コネクテッドデバイス、デスクトップアプリケーションにソフトウェアおよびファームウェアのアップデートを配信するプラットフォーム &lt;strong&gt;「RobotARme」&lt;/strong&gt; を発表しました。RobotARmeは2026年1月より開発を進めています。一般向けサービスは &lt;strong&gt;&lt;a href=&#34;https://robotar.me&#34;&gt;robotar.me&lt;/a&gt;&lt;/strong&gt; で公開予定です。公開日が確定し次第、本ページにて記録します。&lt;/p&gt;&#xA;&lt;h2 id=&#34;主な機能&#34;&gt;主な機能&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;署名付きリリース。&lt;/strong&gt; すべてのリリースは、従来型のEd25519鍵と耐量子計算機暗号のML-DSA-87鍵（FIPS 204）の2つで署名され、デバイスは両方を検証します。ファームウェアのチェックサムには、ステートフルなハッシュベース署名LMS（RFC 8554）も付与できます。&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;段階的配信とロールバック。&lt;/strong&gt; アップデートはフリートのグループごとに段階的に配信され、デバイスが障害を報告した場合はロールバックされます。&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;デスクトップ向けアップデートエージェント。&lt;/strong&gt; RobotARmeエージェントがmacOS、Windows、Linux上のソフトウェアを最新に保ち、インストール前にすべてのアップデートを検証します。&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;デジタルツイン。&lt;/strong&gt; コントリビューター用スマートフォンアプリで取得した3Dツイン（メッシュまたはガウシアンスプラット）をデバイスに紐付けられます。&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;arファースト&#34;&gt;ARファースト&lt;/h2&gt;&#xA;&lt;p&gt;RobotARmeはヘッドセットからの運用を前提に設計されています。ARパススルー対応のWebXRコマンドセンター、グラス上のAndroid XRアプリ、またはターミナルインターフェースからフリートを管理できます。ヘッドセットでのサインインは、スマートフォンで確認する短いコードで行うため、空中でパスワードを入力する必要はありません。日本語と英語に対応しています。&lt;/p&gt;&#xA;&lt;h2 id=&#34;最初のパブリッシャー&#34;&gt;最初のパブリッシャー&lt;/h2&gt;&#xA;&lt;p&gt;IoTone JapanはRobotARmeの最初のパブリッシャーです。当社のセキュリティツール &lt;a href=&#34;https://www.iotoneai.site/news/cyberscope_rkt1_announce_dec2026/&#34;&gt;Cyberscope RKT1&lt;/a&gt; は、RobotARmeを通じて配布・更新されます。&lt;/p&gt;&#xA;&lt;p&gt;詳細、またはフリートでのRobotARme導入のご相談は、&lt;a href=&#34;https://www.iotoneai.site/contact/&#34;&gt;お問い合わせ&lt;/a&gt;ください。&lt;/p&gt;</description>
+    </item>
     <item>
       <title>サイバーデッキP2Pチャット：ESP32-C6によるThreadベースメッシュネットワーキング</title>
       <link>https://www.iotoneai.site/news/cyberdeck_p2p_chat_feb2026/</link>

@@ -1,11 +1,9 @@
 +++
-author = "Hugo Authors"
+author = "IoTJ"
 title = "Establishment of Operations"
 date = "2024-06-05"
 description = ""
-tags = [
-    "emoji",
-]
+tags = ["company", "fukuoka"]
 +++
 
 The company opened the office and established business operations:
@@ -19,4 +17,4 @@ The company opened the office and established business operations:
 
 Date of establishment: May 29, 2024
 
-Click here for detailed access information
+[Contact and access details](/en/contact/)

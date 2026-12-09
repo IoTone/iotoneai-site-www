@@ -10,7 +10,6 @@
     </header>
     <form id="contact-form"
           method="post"
-          data-endpoint="{{ $.Site.Params.grist.functionEndpoint | default "/.netlify/functions/contact" }}"
           data-success-message="{{ .message_sent }}"
           data-error-message="{{ .message_error | default "An error occurred. Please try again." }}">
       <div class="row gtr-uniform">

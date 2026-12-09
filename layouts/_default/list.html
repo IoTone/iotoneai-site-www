@@ -1,14 +1,18 @@
+{{/* Generic list (tag pages, the tag index, other sections). News has its own list. */}}
 {{ partial "header.html" . }}
-<article id="main">
-  <header {{ with .Params.image }}style="background-image: url('{{ . }}')"{{ end }}>
+<article id="main" class="x-page">
+  <header class="x-page-head" data-spatial-still>
     <h2>{{ .Title | default (i18n "allarticles") }}</h2>
-    {{ with .Params.subtitle }}
-    <p>{{ . }}</p>
-    {{ end }}
-	</header>
-		{{ range .Paginator.Pages }}
-			{{ partial "summary.html" . }}
-		{{ end }}
-    {{ partial "pagination.html" . }}
+    {{ with .Params.subtitle }}<p>{{ . }}</p>{{ end }}
+  </header>
+  <section class="x-section">
+    <div class="x-inner">
+      {{ if eq .Kind "taxonomy" }}
+        <p class="x-tags x-tag-cloud">{{ range .Data.Terms.ByCount }}<a href="{{ .Page.RelPermalink }}"><span>{{ .Page.Title }} · {{ .Count }}</span></a>{{ end }}</p>
+      {{ else }}
+        <ol class="x-record">{{ range .Pages.ByDate.Reverse }}{{ partial "record-row.html" . }}{{ end }}</ol>
+      {{ end }}
+    </div>
+  </section>
 </article>
 {{ partial "footer.html" . }}

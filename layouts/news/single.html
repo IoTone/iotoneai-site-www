@@ -1,0 +1,27 @@
+{{ partial "header.html" . }}
+<article id="main" class="x-page">
+  <header class="x-page-head" data-spatial-still>
+    <p class="x-kicker"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006.01.02" }}</time></p>
+    <h2>{{ .Title }}</h2>
+    {{ with .Description }}<p>{{ . }}</p>{{ end }}
+  </header>
+  <section class="x-section">
+    <div class="x-inner x-prose">
+      {{ .Content }}
+      <footer class="x-meta">
+        <dl>
+          <dt>{{ i18n "published" }}</dt><dd>{{ .Date.Format "2006-01-02" }}</dd>
+          {{ if and .Lastmod (ne (.Lastmod.Format "2006-01-02") (.Date.Format "2006-01-02")) }}
+          <dt>{{ i18n "updated" }}</dt><dd>{{ .Lastmod.Format "2006-01-02" }}</dd>
+          {{ end }}
+        </dl>
+        {{ with .Params.tags }}<p class="x-tags">{{ range . }}<span>{{ . }}</span>{{ end }}</p>{{ end }}
+        <p>
+          {{ range .Translations }}<a href="{{ .RelPermalink }}" hreflang="{{ .Lang }}">{{ i18n "read_in_other_lang" }}</a> · {{ end }}
+          <a href="{{ "/news/" | relLangURL }}">{{ i18n "back_to_record" }}</a>
+        </p>
+      </footer>
+    </div>
+  </section>
+</article>
+{{ partial "footer.html" . }}

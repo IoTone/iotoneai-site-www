@@ -2,16 +2,19 @@
 title: "Support"
 date: 2017-10-27
 draft: false
+subtitle: "Orders, returns, exchanges and refunds."
 ---
 
 ## Customer Service
 
 Customer Service is available to handle issues with your order, handle disputes, and hopefully ensure a satisfactory experience.
 
-TEL: {{< param contact.phone >}}
-E-Mail: {{< param contact.email >}}
+| | |
+|---|---|
+| Phone | {{< param contact.phone >}} |
+| Email | {{< param contact.email >}} |
 
-## Policies:
+## Policies
 
 IoTone Japan seeks to deliver a satisfactory experience with every purchase of our services.
 

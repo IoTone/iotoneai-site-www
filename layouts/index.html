@@ -1,0 +1,64 @@
+{{ partial "header.html" . }}
+
+<!-- Hero. id="banner" keeps the theme's transparent-header-over-hero behaviour. -->
+<section id="banner" class="x-hero">
+  <div class="x-hero-inner">
+    <div class="x-hero-copy">
+      <p class="x-kicker">{{ i18n "hero_kicker" }}</p>
+      <h1 class="x-hero-title">{{ i18n "hero_title" }}</h1>
+      <p class="x-hero-lede">{{ i18n "hero_lede" }}</p>
+      <ul class="actions">
+        <li><a href="#products" class="button primary scrolly">{{ i18n "hero_cta_products" }}</a></li>
+        <li><a href="{{ "/contact/" | relLangURL }}" class="button">{{ i18n "hero_cta_contact" }}</a></li>
+      </ul>
+    </div>
+    <div class="x-hero-mark">
+      <figure class="x-hero-figure">
+        <video class="x-lattice" data-spatial-hero muted loop playsinline autoplay
+               aria-label="IoTone Japan spatial mark"></video>
+        <noscript><img class="x-lattice" src="/images/design2026/spatial/lattice/iotone-lattice.jpg" alt="IoTone Japan spatial mark"></noscript>
+        <figcaption class="x-spatial-caption" data-spatial-caption></figcaption>
+      </figure>
+      {{ partial "spatial-data.html" . }}
+      <script>window.IOTONE_SPATIAL_PICK = Math.floor(Math.random() * window.IOTONE_SPATIAL.length);</script>
+    </div>
+  </div>
+  <a href="#products" class="more scrolly">{{ i18n "learnmore" }}</a>
+</section>
+
+<!-- Products -->
+<section id="products" class="x-section">
+  <div class="x-inner">
+    <header class="x-section-head">
+      <span class="x-index">01</span>
+      <h2>{{ i18n "section_products" }}</h2>
+      <p>{{ i18n "section_products_lede" }}</p>
+    </header>
+    <div class="x-cards">
+      {{ range sort .Site.Data.products "order" }}
+        {{ partial "product-card.html" (dict "p" . "page" $ "full" false) }}
+      {{ end }}
+    </div>
+    <p class="x-more"><a href="{{ "/products/" | relLangURL }}">{{ i18n "view_all_products" }} →</a></p>
+  </div>
+</section>
+
+<!-- Company record (latest news) -->
+{{ $news := where .Site.RegularPages "Section" "news" }}
+<section id="record" class="x-section x-section-alt">
+  <div class="x-inner">
+    <header class="x-section-head">
+      <span class="x-index">02</span>
+      <h2>{{ i18n "section_record" }}</h2>
+      <p>{{ i18n "section_record_lede" }}</p>
+    </header>
+    <ol class="x-record">
+      {{ range first 8 $news.ByDate.Reverse }}{{ partial "record-row.html" . }}{{ end }}
+    </ol>
+    <p class="x-more"><a href="{{ "/news/" | relLangURL }}">{{ i18n "view_full_record" }} ({{ len $news }} {{ i18n "record_entries" }}) →</a></p>
+  </div>
+</section>
+
+{{ partial "contact.html" . }}
+
+{{ partial "footer.html" . }}

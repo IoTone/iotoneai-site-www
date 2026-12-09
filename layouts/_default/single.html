@@ -1,0 +1,22 @@
+{{/* Default page layout (about, services, events, contact, support, legal pages). */}}
+{{ partial "header.html" . }}
+<article id="main" class="x-page">
+  <header class="x-page-head" data-spatial-still>
+    {{ with .Params.kicker }}<p class="x-kicker">{{ . }}</p>{{ end }}
+    <h2>{{ .Title }}</h2>
+    {{ with .Params.subtitle }}<p>{{ . }}</p>{{ end }}
+  </header>
+  <section class="x-section">
+    <div class="x-inner x-prose{{ if .Params.wide }} x-prose-wide{{ end }}">
+      {{ .Content }}
+      {{ if or .Translations (not .Lastmod.IsZero) }}
+      <footer class="x-meta">
+        {{ with .Params.updated }}<dl><dt>{{ i18n "updated" }}</dt><dd>{{ . }}</dd></dl>{{ end }}
+        {{ range .Translations }}<p><a href="{{ .RelPermalink }}" hreflang="{{ .Lang }}">{{ i18n "read_in_other_lang" }}</a></p>{{ end }}
+      </footer>
+      {{ end }}
+    </div>
+  </section>
+  {{ if .Params.contact_form }}{{ partial "contact.html" . }}{{ end }}
+</article>
+{{ partial "footer.html" . }}

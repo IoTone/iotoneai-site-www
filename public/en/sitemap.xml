@@ -2,8 +2,21 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://www.iotoneai.site/en/tags/accessibility/</loc>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/tags/accessibility/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/tags/accessibility/"
+                />
+  </url><url>
     <loc>https://www.iotoneai.site/en/tags/ai/</loc>
-    <lastmod>2026-10-28T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ja"
@@ -15,8 +28,21 @@
                 href="https://www.iotoneai.site/en/tags/ai/"
                 />
   </url><url>
+    <loc>https://www.iotoneai.site/en/tags/airtalkxr/</loc>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/tags/airtalkxr/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/tags/airtalkxr/"
+                />
+  </url><url>
     <loc>https://www.iotoneai.site/en/tags/android-xr/</loc>
-    <lastmod>2026-10-28T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ja"
@@ -26,6 +52,539 @@
                 rel="alternate"
                 hreflang="en"
                 href="https://www.iotoneai.site/en/tags/android-xr/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/news/cyberscope_rkt1_announce_dec2026/</loc>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/news/cyberscope_rkt1_announce_dec2026/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/news/cyberscope_rkt1_announce_dec2026/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/news/robotarme_announce_dec2026/</loc>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/news/robotarme_announce_dec2026/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/news/robotarme_announce_dec2026/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/tags/cardputer/</loc>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/tags/cardputer/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/tags/cardputer/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/tags/case-8/</loc>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/tags/case-8/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/tags/case-8/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/news/airtalkxr_announce_dec2026/</loc>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/news/airtalkxr_announce_dec2026/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/news/airtalkxr_announce_dec2026/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/tags/cyberdeck/</loc>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/tags/cyberdeck/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/tags/cyberdeck/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/tags/cyberscope/</loc>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/tags/cyberscope/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/tags/cyberscope/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/tags/devsecops/</loc>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/tags/devsecops/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/tags/devsecops/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/news/dianacardputer_hardware_dec2026/</loc>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/news/dianacardputer_hardware_dec2026/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/news/dianacardputer_hardware_dec2026/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/tags/diana-ai/</loc>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/tags/diana-ai/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/tags/diana-ai/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/tags/education/</loc>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/tags/education/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/tags/education/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/tags/esp32/</loc>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/tags/esp32/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/tags/esp32/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/tags/hardware/</loc>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/tags/hardware/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/tags/hardware/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/news/langpop_announce_dec2026/</loc>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/news/langpop_announce_dec2026/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/news/langpop_announce_dec2026/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/tags/index/</loc>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/tags/index/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/tags/index/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/tags/iot/</loc>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/tags/iot/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/tags/iot/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/tags/langpop/</loc>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/tags/langpop/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/tags/langpop/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/tags/language-learning/</loc>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/tags/language-learning/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/tags/language-learning/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/news/</loc>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/news/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/news/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/tags/nixos/</loc>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/tags/nixos/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/tags/nixos/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/tags/ota/</loc>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/tags/ota/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/tags/ota/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/tags/post-quantum/</loc>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/tags/post-quantum/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/tags/post-quantum/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/products/</loc>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/products/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/products/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/tags/roadmap/</loc>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/tags/roadmap/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/tags/roadmap/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/news/diana_ai_platform_roadmap_dec2026/</loc>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/news/diana_ai_platform_roadmap_dec2026/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/news/diana_ai_platform_roadmap_dec2026/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/tags/robotarme/</loc>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/tags/robotarme/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/tags/robotarme/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/tags/robotics/</loc>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/tags/robotics/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/tags/robotics/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/tags/saas/</loc>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/tags/saas/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/tags/saas/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/tags/sbom/</loc>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/tags/sbom/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/tags/sbom/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/tags/security/</loc>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/tags/security/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/tags/security/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/tags/</loc>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/tags/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/tags/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/tags/tmach/</loc>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/tags/tmach/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/tags/tmach/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/tags/translation/</loc>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/tags/translation/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/tags/translation/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/tags/voice-agents/</loc>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/tags/voice-agents/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/tags/voice-agents/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/tags/webxr/</loc>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/tags/webxr/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/tags/webxr/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/tags/xr/</loc>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/tags/xr/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/tags/xr/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/tags/xreal-aura/</loc>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/tags/xreal-aura/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/tags/xreal-aura/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/</loc>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/tags/brand/</loc>
+    <lastmod>2026-12-08T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/tags/brand/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/tags/brand/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/tags/design/</loc>
+    <lastmod>2026-12-08T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/tags/design/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/tags/design/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/news/spatial_brand_mark_dec2026/</loc>
+    <lastmod>2026-12-08T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/news/spatial_brand_mark_dec2026/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/news/spatial_brand_mark_dec2026/"
                 />
   </url><url>
     <loc>https://www.iotoneai.site/en/tags/ar/</loc>
@@ -39,19 +598,6 @@
                 rel="alternate"
                 hreflang="en"
                 href="https://www.iotoneai.site/en/tags/ar/"
-                />
-  </url><url>
-    <loc>https://www.iotoneai.site/en/tags/index/</loc>
-    <lastmod>2026-10-28T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ja"
-                href="https://www.iotoneai.site/tags/index/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://www.iotoneai.site/en/tags/index/"
                 />
   </url><url>
     <loc>https://www.iotoneai.site/en/tags/lora/</loc>
@@ -93,32 +639,6 @@
                 href="https://www.iotoneai.site/en/tags/meshcore/"
                 />
   </url><url>
-    <loc>https://www.iotoneai.site/en/news/</loc>
-    <lastmod>2026-10-28T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ja"
-                href="https://www.iotoneai.site/news/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://www.iotoneai.site/en/news/"
-                />
-  </url><url>
-    <loc>https://www.iotoneai.site/en/tags/</loc>
-    <lastmod>2026-10-28T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ja"
-                href="https://www.iotoneai.site/tags/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://www.iotoneai.site/en/tags/"
-                />
-  </url><url>
     <loc>https://www.iotoneai.site/en/news/xreal_aura_launch_dianaxr_meshmore_oct2026/</loc>
     <lastmod>2026-10-28T00:00:00+00:00</lastmod>
     <xhtml:link
@@ -132,43 +652,134 @@
                 href="https://www.iotoneai.site/en/news/xreal_aura_launch_dianaxr_meshmore_oct2026/"
                 />
   </url><url>
-    <loc>https://www.iotoneai.site/en/tags/xr/</loc>
-    <lastmod>2026-10-28T00:00:00+00:00</lastmod>
+    <loc>https://www.iotoneai.site/en/tags/arm64/</loc>
+    <lastmod>2026-07-25T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ja"
-                href="https://www.iotoneai.site/tags/xr/"
+                href="https://www.iotoneai.site/tags/arm64/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://www.iotoneai.site/en/tags/xr/"
+                href="https://www.iotoneai.site/en/tags/arm64/"
                 />
   </url><url>
-    <loc>https://www.iotoneai.site/en/tags/xreal-aura/</loc>
-    <lastmod>2026-10-28T00:00:00+00:00</lastmod>
+    <loc>https://www.iotoneai.site/en/tags/genio/</loc>
+    <lastmod>2026-07-25T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ja"
-                href="https://www.iotoneai.site/tags/xreal-aura/"
+                href="https://www.iotoneai.site/tags/genio/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://www.iotoneai.site/en/tags/xreal-aura/"
+                href="https://www.iotoneai.site/en/tags/genio/"
                 />
   </url><url>
-    <loc>https://www.iotoneai.site/en/</loc>
-    <lastmod>2026-10-28T00:00:00+00:00</lastmod>
+    <loc>https://www.iotoneai.site/en/tags/mediatek/</loc>
+    <lastmod>2026-07-25T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ja"
-                href="https://www.iotoneai.site/"
+                href="https://www.iotoneai.site/tags/mediatek/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://www.iotoneai.site/en/"
+                href="https://www.iotoneai.site/en/tags/mediatek/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/news/nixos_genio720_cortadodeck_jul2026/</loc>
+    <lastmod>2026-07-25T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/news/nixos_genio720_cortadodeck_jul2026/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/news/nixos_genio720_cortadodeck_jul2026/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/tags/event/</loc>
+    <lastmod>2026-06-28T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/tags/event/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/tags/event/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/tags/fukuoka/</loc>
+    <lastmod>2026-06-28T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/tags/fukuoka/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/tags/fukuoka/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/tags/hackathon/</loc>
+    <lastmod>2026-06-28T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/tags/hackathon/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/tags/hackathon/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/news/xrvdc_fukuoka_2026_held_jun2026/</loc>
+    <lastmod>2026-06-28T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/news/xrvdc_fukuoka_2026_held_jun2026/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/news/xrvdc_fukuoka_2026_held_jun2026/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/tags/visiondevcamp/</loc>
+    <lastmod>2026-06-28T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/tags/visiondevcamp/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/tags/visiondevcamp/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/tags/vr/</loc>
+    <lastmod>2026-06-28T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/tags/vr/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/tags/vr/"
                 />
   </url><url>
     <loc>https://www.iotoneai.site/en/tags/bootcamp/</loc>
@@ -236,32 +847,6 @@
                 href="https://www.iotoneai.site/en/tags/synckit/"
                 />
   </url><url>
-    <loc>https://www.iotoneai.site/en/tags/fukuoka/</loc>
-    <lastmod>2026-05-01T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ja"
-                href="https://www.iotoneai.site/tags/fukuoka/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://www.iotoneai.site/en/tags/fukuoka/"
-                />
-  </url><url>
-    <loc>https://www.iotoneai.site/en/tags/hackathon/</loc>
-    <lastmod>2026-05-01T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ja"
-                href="https://www.iotoneai.site/tags/hackathon/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://www.iotoneai.site/en/tags/hackathon/"
-                />
-  </url><url>
     <loc>https://www.iotoneai.site/en/news/xr_visiondevcamp_may2026/</loc>
     <lastmod>2026-05-01T00:00:00+00:00</lastmod>
     <xhtml:link
@@ -275,32 +860,6 @@
                 href="https://www.iotoneai.site/en/news/xr_visiondevcamp_may2026/"
                 />
   </url><url>
-    <loc>https://www.iotoneai.site/en/tags/visiondevcamp/</loc>
-    <lastmod>2026-05-01T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ja"
-                href="https://www.iotoneai.site/tags/visiondevcamp/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://www.iotoneai.site/en/tags/visiondevcamp/"
-                />
-  </url><url>
-    <loc>https://www.iotoneai.site/en/tags/vr/</loc>
-    <lastmod>2026-05-01T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ja"
-                href="https://www.iotoneai.site/tags/vr/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://www.iotoneai.site/en/tags/vr/"
-                />
-  </url><url>
     <loc>https://www.iotoneai.site/en/news/cyberdeck_p2p_chat_feb2026/</loc>
     <lastmod>2026-02-17T00:00:00+00:00</lastmod>
     <xhtml:link
@@ -312,19 +871,6 @@
                 rel="alternate"
                 hreflang="en"
                 href="https://www.iotoneai.site/en/news/cyberdeck_p2p_chat_feb2026/"
-                />
-  </url><url>
-    <loc>https://www.iotoneai.site/en/tags/iot/</loc>
-    <lastmod>2026-02-17T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ja"
-                href="https://www.iotoneai.site/tags/iot/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://www.iotoneai.site/en/tags/iot/"
                 />
   </url><url>
     <loc>https://www.iotoneai.site/en/tags/thread/</loc>
@@ -418,19 +964,6 @@
                 href="https://www.iotoneai.site/en/news/thread_matter_mesh_oct2025/"
                 />
   </url><url>
-    <loc>https://www.iotoneai.site/en/tags/education/</loc>
-    <lastmod>2025-07-01T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ja"
-                href="https://www.iotoneai.site/tags/education/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://www.iotoneai.site/en/tags/education/"
-                />
-  </url><url>
     <loc>https://www.iotoneai.site/en/news/spacemathv_snap_spectacles_july2025/</loc>
     <lastmod>2025-07-01T00:00:00+00:00</lastmod>
     <xhtml:link
@@ -522,121 +1055,17 @@
                 href="https://www.iotoneai.site/en/news/democes2025/"
                 />
   </url><url>
-    <loc>https://www.iotoneai.site/en/tags/markdown/</loc>
-    <lastmod>2025-01-05T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ja"
-                href="https://www.iotoneai.site/tags/markdown/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://www.iotoneai.site/en/tags/markdown/"
-                />
-  </url><url>
-    <loc>https://www.iotoneai.site/en/tags/text/</loc>
-    <lastmod>2025-01-05T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ja"
-                href="https://www.iotoneai.site/tags/text/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://www.iotoneai.site/en/tags/text/"
-                />
-  </url><url>
-    <loc>https://www.iotoneai.site/en/categories/</loc>
+    <loc>https://www.iotoneai.site/en/tags/partner/</loc>
     <lastmod>2024-07-15T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ja"
-                href="https://www.iotoneai.site/categories/"
+                href="https://www.iotoneai.site/tags/partner/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://www.iotoneai.site/en/categories/"
-                />
-  </url><url>
-    <loc>https://www.iotoneai.site/en/tags/css/</loc>
-    <lastmod>2024-07-15T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ja"
-                href="https://www.iotoneai.site/tags/css/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://www.iotoneai.site/en/tags/css/"
-                />
-  </url><url>
-    <loc>https://www.iotoneai.site/en/tags/html/</loc>
-    <lastmod>2024-07-15T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ja"
-                href="https://www.iotoneai.site/tags/html/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://www.iotoneai.site/en/tags/html/"
-                />
-  </url><url>
-    <loc>https://www.iotoneai.site/en/series/</loc>
-    <lastmod>2024-07-15T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ja"
-                href="https://www.iotoneai.site/series/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://www.iotoneai.site/en/series/"
-                />
-  </url><url>
-    <loc>https://www.iotoneai.site/en/categories/syntax/</loc>
-    <lastmod>2024-07-15T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ja"
-                href="https://www.iotoneai.site/categories/syntax/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://www.iotoneai.site/en/categories/syntax/"
-                />
-  </url><url>
-    <loc>https://www.iotoneai.site/en/categories/themes/</loc>
-    <lastmod>2024-07-15T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ja"
-                href="https://www.iotoneai.site/categories/themes/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://www.iotoneai.site/en/categories/themes/"
-                />
-  </url><url>
-    <loc>https://www.iotoneai.site/en/series/themes-guide/</loc>
-    <lastmod>2024-07-15T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ja"
-                href="https://www.iotoneai.site/series/themes-guide/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://www.iotoneai.site/en/series/themes-guide/"
+                href="https://www.iotoneai.site/en/tags/partner/"
                 />
   </url><url>
     <loc>https://www.iotoneai.site/en/news/certifiedpartner_rocketmeisterjuly2025/</loc>
@@ -652,17 +1081,17 @@
                 href="https://www.iotoneai.site/en/news/certifiedpartner_rocketmeisterjuly2025/"
                 />
   </url><url>
-    <loc>https://www.iotoneai.site/en/tags/emoji/</loc>
+    <loc>https://www.iotoneai.site/en/tags/company/</loc>
     <lastmod>2024-06-05T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ja"
-                href="https://www.iotoneai.site/tags/emoji/"
+                href="https://www.iotoneai.site/tags/company/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://www.iotoneai.site/en/tags/emoji/"
+                href="https://www.iotoneai.site/en/tags/company/"
                 />
   </url><url>
     <loc>https://www.iotoneai.site/en/news/openjune2024/</loc>
@@ -780,6 +1209,30 @@
                 rel="alternate"
                 hreflang="en"
                 href="https://www.iotoneai.site/en/support/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/categories/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/categories/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/categories/"
+                />
+  </url><url>
+    <loc>https://www.iotoneai.site/en/series/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://www.iotoneai.site/series/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.iotoneai.site/en/series/"
                 />
   </url>
 </urlset>

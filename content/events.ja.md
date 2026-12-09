@@ -1,29 +1,35 @@
 ---
-title: "Events"
+title: "イベント"
 date: 2017-10-27T16:55:13Z
 draft: false
 ---
 
-# IoTone Japan Tech Events
+# IoTone Japan テックイベント
 
-IoTone Japan offers a series of technology event sand conferences.
+IoTone Japanは、テクノロジーイベントやカンファレンスの企画・協賛を行っています。
 
-## 開催予定のカンファレンス
+## XR VisionDevCamp
 
-* **[XR VisionDevCamp Fukuoka 2026](https://www.xrvdc.org)** — 2026年6月26日(金)〜28日(日) · 福岡 CIC ONE FUKUOKA BLDG. エンジニアカフェ。XR/AR/VRをテーマとした2.5日間のハッカソン。年齢・経験を問わず参加可能、日本語・英語対応。[Lu.maにて参加申込](https://luma.com/i5gerreb)。
+IoTone Japanは、福岡の空間コンピューティング・ハッカソン **XR VisionDevCamp** を主催しています。公式サイト：**[xrvdc.org](https://www.xrvdc.org)**（スケジュール、ニュース、審査員、過去イベントのアーカイブ）
+
+* **XR VisionDevCamp Fukuoka 2026**　2026年6月26日(金)〜28日(日)、IoTone Japan主催。AR Expoと事前トレーニング週間を伴う2.5日間のXRハッカソンを、エンジニアカフェ（ハッカースペース福岡）とCIC Fukuoka（ONE FUKUOKA BLDG.）で開催しました。技術講演ではSTYLY、WebXR、Godot、Unity、Lens Studio、Xcodeを取り上げました。[開催記録](/news/xrvdc_fukuoka_2026_held_jun2026/)
+
+## 開催予定
+
+* 近日発表予定です。福岡でのイベントの共催・協賛をご希望の方は[お問い合わせ](/contact/)ください。
 
 ## 過去のカンファレンス
 
-IoTone Japan co-sponsors and produces the following events
+IoTone Japanは、以下のイベントの協賛・企画を行いました。
 
-* Tokyo VisionDevCamp 2025 - https://www.vdctokyo.org
-* [Tokyo VisionDevCamp 2025 Fukuoka Satellite Event](https://visiondevcamp-fukuoka.pages.dev/)
+* Tokyo VisionDevCamp 2025 — [vdctokyo.org](https://www.vdctokyo.org)
+* [Tokyo VisionDevCamp 2025 福岡サテライトイベント](https://visiondevcamp-fukuoka.pages.dev/)
 
-## Meetups
+## ミートアップ
 
 * [Fukuoka Meshtastic Club](https://offlinesns.pages.dev/#/)
-* (Coming Soon) Fukuoka Spatial Technology Meetup
+* （近日開始）Fukuoka Spatial Technology Meetup
 
-## Education Events
+## 教育イベント
 
-* (July 2024) Silicon Valley STEM Camp @ Fukuoka
+* （2024年7月）Silicon Valley STEM Camp @ 福岡

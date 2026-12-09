@@ -32,10 +32,6 @@ languageName = "Japanese"
 [languages.ja.params]
 startbuttonText = "お問い合わせ"
 
-[[languages.en.params.menu.main]]
-url = '/en/news/'
-title = "News"
-
 [[languages.ja.params.menu.main]]
 url = '/'
 title = "ホーム"
@@ -43,6 +39,10 @@ title = "ホーム"
 [[languages.ja.params.menu.main]]
 url = '/news/'
 title = "ニュース"
+
+[[languages.ja.params.menu.main]]
+url = '/products/'
+title = "製品"
 
 [[languages.ja.params.menu.main]]
 url = '/services/'
@@ -79,6 +79,14 @@ title = "English"
 [[languages.en.params.menu.main]]
 url = '/en/'
 title = "Home"
+
+[[languages.en.params.menu.main]]
+url = '/en/news/'
+title = "News"
+
+[[languages.en.params.menu.main]]
+url = '/en/products/'
+title = "Products"
 
 [[languages.en.params.menu.main]]
 url = '/en/services/'
@@ -253,3 +261,9 @@ dribble = ""
 
 [markup.goldmark.renderer]
   unsafe = true
+
+[privacy.youtube]
+privacyEnhanced = true
+
+[privacy.googleAnalytics]
+disable = true

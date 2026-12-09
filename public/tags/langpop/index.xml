@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Langpop on 株式会社IoTone Japan</title>
+    <link>https://www.iotoneai.site/tags/langpop/</link>
+    <description>Recent content in Langpop on 株式会社IoTone Japan</description>
+    <generator>Hugo</generator>
+    <language>ja</language>
+    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://www.iotoneai.site/tags/langpop/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>開発中：日本語・英語の語学学習サービス「Langpop」</title>
+      <link>https://www.iotoneai.site/news/langpop_announce_dec2026/</link>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://www.iotoneai.site/news/langpop_announce_dec2026/</guid>
+      <description>&lt;p&gt;IoTone Japanは、日本語と英語のクラウド語学学習サービス &lt;strong&gt;「Langpop」&lt;/strong&gt; を開発しています。まずは日本の学習者を対象とします。&lt;/p&gt;&#xA;&lt;h2 id=&#34;学習者ができること&#34;&gt;学習者ができること&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;学習中の言語（英語または日本語）で &lt;strong&gt;フレーズを練習&lt;/strong&gt; できます。&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;各フレーズを音声で聞く&lt;/strong&gt; ことができ、解答のたびに読み上げることもできます。&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;声に出して解答&lt;/strong&gt; できます。マイクを押しながら答えを話すと、端末上で選択肢と照合されます。&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;音声モデルは希望に応じてインストール&lt;/strong&gt; できます。音声認識と音声合成のモデルを学習者自身のスマートフォンやパソコンにダウンロードできます。インストール前に端末を確認し、正確なダウンロードサイズと所要時間を表示します。&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Langpopはブラウザで動作し、アプリとしてインストールすることもできます。インターフェースは日本語と英語に対応しています。&lt;/p&gt;&#xA;&lt;p&gt;本発表は開発中の発表です。公開日と料金プランは未定であり、公開時には本ページにて記録します。先行利用のご案内や、学校・企業でのLangpop導入のご相談は、&lt;a href=&#34;https://www.iotoneai.site/contact/&#34;&gt;お問い合わせ&lt;/a&gt;ください。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

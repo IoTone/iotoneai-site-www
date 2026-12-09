@@ -6,14 +6,28 @@
     <description>Recent content in Education on 株式会社IoTone Japan</description>
     <generator>Hugo</generator>
     <language>ja</language>
-    <lastBuildDate>Tue, 01 Jul 2025 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.iotoneai.site/tags/education/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>開発中：日本語・英語の語学学習サービス「Langpop」</title>
+      <link>https://www.iotoneai.site/news/langpop_announce_dec2026/</link>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://www.iotoneai.site/news/langpop_announce_dec2026/</guid>
+      <description>&lt;p&gt;IoTone Japanは、日本語と英語のクラウド語学学習サービス &lt;strong&gt;「Langpop」&lt;/strong&gt; を開発しています。まずは日本の学習者を対象とします。&lt;/p&gt;&#xA;&lt;h2 id=&#34;学習者ができること&#34;&gt;学習者ができること&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;学習中の言語（英語または日本語）で &lt;strong&gt;フレーズを練習&lt;/strong&gt; できます。&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;各フレーズを音声で聞く&lt;/strong&gt; ことができ、解答のたびに読み上げることもできます。&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;声に出して解答&lt;/strong&gt; できます。マイクを押しながら答えを話すと、端末上で選択肢と照合されます。&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;音声モデルは希望に応じてインストール&lt;/strong&gt; できます。音声認識と音声合成のモデルを学習者自身のスマートフォンやパソコンにダウンロードできます。インストール前に端末を確認し、正確なダウンロードサイズと所要時間を表示します。&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Langpopはブラウザで動作し、アプリとしてインストールすることもできます。インターフェースは日本語と英語に対応しています。&lt;/p&gt;&#xA;&lt;p&gt;本発表は開発中の発表です。公開日と料金プランは未定であり、公開時には本ページにて記録します。先行利用のご案内や、学校・企業でのLangpop導入のご相談は、&lt;a href=&#34;https://www.iotoneai.site/contact/&#34;&gt;お問い合わせ&lt;/a&gt;ください。&lt;/p&gt;</description>
+    </item>
     <item>
       <title>SpaceMathV：Snap Spectaclesで空間AR数学ビジュアライゼーション</title>
       <link>https://www.iotoneai.site/news/spacemathv_snap_spectacles_july2025/</link>
       <pubDate>Tue, 01 Jul 2025 00:00:00 +0000</pubDate>
       <guid>https://www.iotoneai.site/news/spacemathv_snap_spectacles_july2025/</guid>
       <description>&lt;p&gt;ハッカソンで「SpaceMathV」を共同制作しました。Snap Spectacles用の空間ARレンズで、直線、平面、円などの数学的概念を3D空間で可視化します。この教育ツールにより、学生は数式に物理的にインタラクトでき、抽象的な数学を具体的に体験できます。&lt;/p&gt;&#xA;&lt;p&gt;このプロジェクトは、数字との向き合い方を変革した先駆的な表計算ソフトウェア「Visicalc」に着想を得ています。&lt;/p&gt;&#xA;&lt;h2 id=&#34;リンク&#34;&gt;リンク&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://www.spectacles.com/lens/8c8e856022f046c5a333beeb86c2d15c?type=SNAPCODE&amp;metadata=01&#34;&gt;SpaceMathVレンズを試す&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://ja.wikipedia.org/wiki/VisiCalc&#34;&gt;Visicalcの歴史&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>ＵEパートナー募集</title>
+      <link>https://www.iotoneai.site/news/certifiedpartner_rocketmeisterjuly2025/</link>
+      <pubDate>Mon, 15 Jul 2024 00:00:00 +0000</pubDate>
+      <guid>https://www.iotoneai.site/news/certifiedpartner_rocketmeisterjuly2025/</guid>
+      <description>&lt;p&gt;2024年7月にUEパートナーのステータスを取得しました。&lt;/p&gt;&#xA;&lt;p&gt;ＵEパートナー募集&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://uematsudenki.com/uep-r/&#34;&gt;https://uematsudenki.com/uep-r/&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

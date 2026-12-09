@@ -1,0 +1,21 @@
+{{/* The company record: every news entry, newest first, grouped by year, on one page. */}}
+{{ partial "header.html" . }}
+<article id="main" class="x-page">
+  <header class="x-page-head" data-spatial-still>
+    <h2>{{ .Title }}</h2>
+    <p>{{ i18n "section_record_lede" }} · {{ len .Pages }} {{ i18n "record_entries" }}</p>
+  </header>
+  <section class="x-section">
+    <div class="x-inner">
+      {{ range .Pages.GroupByDate "2006" }}
+      <div class="x-year">
+        <h3 class="x-year-label">{{ .Key }}</h3>
+        <ol class="x-record">
+          {{ range .Pages }}{{ partial "record-row.html" . }}{{ end }}
+        </ol>
+      </div>
+      {{ end }}
+    </div>
+  </section>
+</article>
+{{ partial "footer.html" . }}

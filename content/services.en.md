@@ -1,11 +1,68 @@
 ---
 title: "Services"
+subtitle: "XR apps, voice agents, edge devices and the infrastructure behind them, built in Fukuoka by a bilingual team."
 date: 2017-10-27T16:55:13Z
 draft: false
+wide: true
 ---
 
-Business contents
--------
+IoTone Japan designs and builds software for the physical world: apps for XR glasses, voice agents that run on your own hardware, firmware for small devices, and the systems that keep them secure and up to date. We work in English and Japanese, and we ship our own [products](/en/products/) on the same platforms we build on for clients.
+
+<div class="x-services">
+<div>
+<h3>XR and spatial apps</h3>
+<p>Apps for Android XR, Snap Spectacles and the open web (WebXR), from prototype to store release.</p>
+<ul>
+<li>Shipped: DianaXR and Meshmore XR on Google Play for the XREAL Aura</li>
+<li>Snap Spectacles lenses: SpaceMathV, Desk Window, No Foosball No Life</li>
+<li>Spatial brand and 3D assets</li>
+</ul>
+</div>
+<div>
+<h3>Voice agents and private AI</h3>
+<p>Voice assistants and AI workspaces that run locally, so prompts and documents stay on your machines.</p>
+<ul>
+<li>Diana AI: speech, language model and voice on Windows, macOS, Linux and embedded devices</li>
+<li>TMach AI: deployment and support of the open-source team workspace</li>
+<li>English and Japanese from the start</li>
+</ul>
+</div>
+<div>
+<h3>Embedded and edge devices</h3>
+<p>Firmware and Linux for small boards, and the networks that connect them.</p>
+<ul>
+<li>ESP32 firmware, including Diana for the M5Stack Cardputer ADV</li>
+<li>NixOS on Arm64 boards, including our port to the MediaTek Genio 720</li>
+<li>Mesh networking: Meshcore, Meshtastic, Thread and Matter, LoRa</li>
+</ul>
+</div>
+<div>
+<h3>Device fleets and security</h3>
+<p>Keeping software on devices current and auditable.</p>
+<ul>
+<li>Signed, staged over-the-air updates with RobotARme (launching at robotar.me)</li>
+<li>Security audits of source, binaries, firmware and cloud deployments with Cyberscope RKT1 (early access)</li>
+<li>Post-quantum cryptography readiness</li>
+</ul>
+</div>
+<div>
+<h3>Events, hackathons and education</h3>
+<p>We host and produce technology events in Fukuoka.</p>
+<ul>
+<li>XR VisionDevCamp (<a href="https://www.xrvdc.org">xrvdc.org</a>), hosted by IoTone Japan in 2026</li>
+<li>Meetups, including the Fukuoka Meshtastic Club</li>
+<li>Silicon Valley STEM Camp: English, coding and design thinking for children</li>
+</ul>
+</div>
+<div>
+<h3>Bilingual engineering support</h3>
+<p>Engineering, technical sales and field support in English and Japanese, for teams working between Japan and the rest of the world.</p>
+</div>
+</div>
+
+[Talk to us](/en/contact/) about a project. Our [company record](/en/news/) lists everything we have shipped, with dates.
+
+## Business contents
 
 1. Development, sales and consulting of IT software
 1. Provision of information asset management services
@@ -16,24 +73,3 @@ Business contents
 1. Planning and implementation of events and seminars
 1. Sales of products via the Internet
 1. Staffing business
-
-Services
--------
-
-Development, sales and consulting of IT software
-IoTone Japan has formed an engineering team "IoTone Team AI" that focuses on IT-related services such as AI/IoT/mobile/VR, and will provide technical services, sales in English and technical field support using the latest Silicon Valley technology and strong English skills.
-* Development of preventive medical technology using IoT
-* Construction of new systems that can be linked to security for general homes and home appliances
-* Development of AR and VR
-* Development of programs that use VR to approach sports, space, and real estate, and planning and implementation of events and seminars based on these
-* Development and service of educational services and educational toys
-Children's experience-based summer camp (Imagination to Creation)
-The basic belief is food, clothing, shelter, and play, and participants aim to learn the following four things through the camp.
-1. What is fun to do (Imagination)
-1. Practice how to play
-1. Create through play (Create)
-1. A way of life with a sense of scale
-IoTone Japan will be holding the Silicon Valley STEM Camp, a children's summer camp school that focuses on STEM education, English, and coding.
-This program is based on Silicon Valley team collaboration, and the skills learned there are a new approach where children work together to solve real-world problems and learn through inquiry-based learning.
-Using methods such as "design thinking" and "project-based learning," which are ideas from the Stanford University School of Design, students will learn technology, including coding, which is a required subject in elementary school, based on English education.
-The program is aimed at students from the lower grades of elementary school to around the first year of junior high school, and will be limited to the summer vacation period only.

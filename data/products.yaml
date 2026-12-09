@@ -1,0 +1,260 @@
+# IoTone Japan product registry — single source of truth for the home page
+# and /products/. Each status change here should also get a dated news entry
+# (content/news/), so the company record and the product page never disagree.
+#
+# status: available | development | internal | coming
+# order:  display order (lower first)
+
+- id: dianaxr
+  order: 10
+  name: DianaXR
+  status: available
+  accent: cyan
+  platform: Android XR · XREAL Aura
+  since: 2026-10-28
+  tagline:
+    en: A spatially aware AI companion that speaks your language.
+    ja: あなたの言語で話す、空間認識AIコンパニオン。
+  body:
+    en: >-
+      A multilingual AI agent for XR glasses. Practice a language, check the
+      weather, look things up, or ask about what is in your field of view.
+      Understands some ASL. Available in the US and Japan.
+    ja: >-
+      XRグラス向けの多言語AIエージェント。語学の練習、天気の確認、調べもの、
+      視界にあるものの識別などができます。ASLを限定的に理解します。
+      米国と日本で提供中。
+  links:
+    - label: { en: Google Play, ja: Google Play }
+      url: https://play.google.com/store/apps/details?id=com.iotj.diana.xr
+    - label: { en: Website, ja: ウェブサイト }
+      url: https://dianaxr-www.pages.dev/
+  news: /news/xreal_aura_launch_dianaxr_meshmore_oct2026/
+
+- id: meshmore
+  order: 20
+  name: Meshmore XR
+  status: available
+  accent: acid
+  platform: Android XR · Meshcore · LoRa
+  since: 2026-10-28
+  tagline:
+    en: The first XR companion for LoRa mesh networks.
+    ja: LoRaメッシュネットワークのための、初のXRコンパニオン。
+  body:
+    en: >-
+      A spatial companion app for the Meshcore protocol. Free and open source,
+      with no ads and nothing held back. Tested with the SenseCAP T1000-E and
+      the M5 Unit C6L.
+    ja: >-
+      Meshcoreプロトコルのための空間コンパニオンアプリ。無料のオープンソースで、
+      広告も機能制限もありません。SenseCAP T1000-EとM5 Unit C6Lで検証済み。
+  links:
+    - label: { en: Google Play, ja: Google Play }
+      url: https://play.google.com/store/apps/details?id=com.iotj.meshmore.xr
+    - label: { en: Source code, ja: ソースコード }
+      url: https://github.com/IoTone/meshmore-sns/
+    - label: { en: Website, ja: ウェブサイト }
+      url: https://meshmore-xr-www.pages.dev/
+  news: /news/xreal_aura_launch_dianaxr_meshmore_oct2026/
+
+- id: airtalkxr
+  order: 30
+  name: AirTalkXR
+  status: coming
+  accent: magenta
+  platform: Android XR · XREAL Aura · Phone
+  tagline:
+    en: Live translated captions, on your glasses.
+    ja: リアルタイム翻訳字幕を、あなたのグラスに。
+  body:
+    en: >-
+      Speak your language; others join from a phone by scanning a QR code and
+      speak theirs. Everyone reads in their own language. Recognition,
+      translation and speech run on the device and work offline once the
+      language models are downloaded.
+    ja: >-
+      あなたは自分の言語で話し、相手はQRコードを読み取ってスマートフォンから参加し、
+      それぞれの言語で話します。全員が自分の言語で字幕を読めます。音声認識・翻訳・
+      音声出力はすべて端末上で動作し、言語モデルのダウンロード後はオフラインでも使えます。
+  news: /news/airtalkxr_announce_dec2026/
+
+- id: robotarme
+  order: 40
+  name: RobotARme
+  status: development
+  accent: orange
+  platform: robotar.me · WebXR · Android XR · CLI
+  tagline:
+    en: Signed, staged over-the-air updates for robots and devices — AR first.
+    ja: ロボットとデバイスのための、署名付き・段階的OTAアップデート。ARファースト。
+  body:
+    en: >-
+      An update and fleet platform for robots, devices and desktop software.
+      Releases are signed with both classical and post-quantum keys, rolled
+      out in stages and rolled back on failure. Manage your fleet from a
+      WebXR command center, Android XR glasses, or the terminal.
+    ja: >-
+      ロボット、デバイス、デスクトップソフトウェアのためのアップデート／フリート管理基盤。
+      リリースは従来型と耐量子計算機暗号の両方の鍵で署名され、段階的に配信され、
+      失敗時にはロールバックされます。WebXRのコマンドセンター、Android XRグラス、
+      ターミナルからフリートを管理できます。
+  news: /news/robotarme_announce_dec2026/
+
+- id: cyberscope
+  order: 50
+  name: Cyberscope RKT1
+  status: internal
+  accent: cyan
+  platform: macOS · Windows · Linux
+  tagline:
+    en: Repeatable security audits, anchored on pinned SBOMs.
+    ja: 固定したSBOMを起点とする、再現可能なセキュリティ監査。
+  body:
+    en: >-
+      Audits source code, binaries, firmware and cloud deployment files
+      against pinned vulnerability feeds (CISA KEV, EPSS, OSV, NVD), grades
+      every finding by urgency, and turns them into a punch list. Includes a
+      post-quantum cryptography inventory. Offline by design; never sends your
+      code anywhere.
+    ja: >-
+      ソースコード、バイナリ、ファームウェア、クラウドのデプロイ設定ファイルを、
+      固定した脆弱性フィード（CISA KEV、EPSS、OSV、NVD）と照合して監査し、
+      各所見を緊急度で分類して対応リストにまとめます。耐量子計算機暗号の棚卸し機能も搭載。
+      分析はオフラインで行い、コードを外部に送信することはありません。
+  news: /news/cyberscope_rkt1_announce_dec2026/
+
+- id: diana-ai
+  order: 5
+  name: Diana AI
+  status: roadmap
+  accent: magenta
+  platform: Windows · macOS · Linux · Cardputer ADV
+  tagline:
+    en: A platform for voice agents that run where you are — on your own hardware.
+    ja: あなたの手元のハードウェアで動く、音声エージェントのためのプラットフォーム。
+  body:
+    en: >-
+      Speech recognition, a language model with real tool calling, and speech
+      output, in one architecture that runs locally. Ported today to Windows,
+      macOS, Linux with NVIDIA GPUs, Linux on Arm64 with Mali GPUs, and the
+      M5Stack Cardputer ADV. Android, iOS and a WASM / WebGPU edition are in
+      the works. Integrates with TMach AI.
+    ja: >-
+      音声認識、実際にツールを呼び出せる言語モデル、音声出力を、ローカルで動作する
+      1つのアーキテクチャにまとめました。Windows、macOS、NVIDIA GPU搭載のLinux、
+      Mali GPU搭載のArm64 Linux、M5Stack Cardputer ADVに移植済みです。Android、iOS、
+      WASM／WebGPU版を開発中です。TMach AIと連携しています。
+  news: /news/diana_ai_platform_roadmap_dec2026/
+
+- id: tmach
+  order: 60
+  name: TMach AI
+  status: available
+  accent: cyan
+  platform: Open source · MIT · Nix · Containers
+  tagline:
+    en: Private AI for your workgroup, running on hardware you own.
+    ja: 自社のハードウェアで動く、チームのためのプライベートAI。
+  body:
+    en: >-
+      A self-hosted AI workspace for teams: chat, a tool-using agent, document
+      processing, translation, search and workflows, behind real accounts and
+      permissions. Works with no internet connection. Open source from
+      IoTone, Inc.; offered commercially by IoTone Japan.
+    ja: >-
+      チーム向けのセルフホスト型AIワークスペース。チャット、ツールを使うエージェント、
+      文書処理、翻訳、検索、ワークフローを、アカウントと権限管理のもとで提供します。
+      インターネット接続なしでも動作します。IoTone, Inc.のオープンソースで、
+      IoTone Japanが商用提供しています。
+  links:
+    - label: { en: Source code, ja: ソースコード }
+      url: https://github.com/IoTone/Telemachus
+    - label: { en: Developer book, ja: 開発者向けブック }
+      url: https://iotone.github.io/Telemachus/docs/book/
+  news: /news/diana_ai_platform_roadmap_dec2026/
+
+- id: nixos-services
+  order: 70
+  name: NixOS Services
+  status: development
+  accent: acid
+  platform: NixOS · Arm64 · x86_64
+  tagline:
+    en: Diana AI and TMach as reproducible NixOS services, on Arm64 and x86_64.
+    ja: Diana AIとTMachを、Arm64とx86_64で再現可能なNixOSサービスとして。
+  body:
+    en: >-
+      Hermetic Nix packaging and NixOS modules that install our AI stack as
+      system services, built the same way on every machine, from edge boards
+      to servers. In development for Japan. Includes our NixOS port to the
+      MediaTek Genio 720.
+    ja: >-
+      当社のAIスタックをシステムサービスとしてインストールする、ハーメティックなNix
+      パッケージとNixOSモジュール。エッジボードからサーバーまで、どのマシンでも同じ方法で
+      ビルドされます。日本市場向けに開発中。当社によるMediaTek Genio 720へのNixOS移植を含みます。
+  news: /news/diana_ai_platform_roadmap_dec2026/
+
+- id: case-8
+  order: 80
+  name: CASE-8 Cyberdeck
+  status: development
+  accent: orange
+  platform: Reference design · EDU · NixOS · Genio 720
+  tagline:
+    en: A cyberdeck reference design with a local-first Diana AI.
+    ja: ローカルファーストのDiana AIを搭載した、サイバーデッキのリファレンスデザイン。
+  body:
+    en: >-
+      Based on GTI's Cortadodeck, winner of a $10K Google innovation prize.
+      IoTone Japan is making the software for the EDU edition, with a local-first Diana AI design: voice, language and
+      speech on the device itself.
+    ja: >-
+      Googleのイノベーション賞（賞金1万ドル）を受賞したGTIのCortadodeckをベースにしています。IoTone JapanはEDU版のソフトウェアを開発しており、
+      音声認識・言語処理・音声合成を端末上で行う、ローカルファーストのDiana AIを搭載します。
+  links:
+    - label: { en: Kickstarter, ja: Kickstarter }
+      url: https://www.kickstarter.com/projects/874883570/case8
+  news: /news/diana_ai_platform_roadmap_dec2026/
+
+- id: langpop
+  order: 25
+  name: Langpop
+  status: development
+  accent: acid
+  platform: Cloud SaaS · Web app · Japanese ⇄ English
+  tagline:
+    en: Japanese and English you can say out loud.
+    ja: 声に出して使える、日本語と英語。
+  body:
+    en: >-
+      A cloud language-learning service for Japanese and English, built for
+      learners in Japan. Practise phrases, hear them spoken, and answer out
+      loud. Speech models can be installed on the learner's own device, by
+      choice, so practice keeps working on a weak connection.
+    ja: >-
+      日本の学習者のための、日本語・英語のクラウド語学学習サービス。フレーズを練習し、
+      音声で聞き、声に出して答えられます。音声モデルは希望に応じて学習者自身の端末に
+      インストールできるため、通信環境が不安定でも練習を続けられます。
+  news: /news/langpop_announce_dec2026/
+
+- id: diana-cardputer
+  order: 6
+  name: Diana for Cardputer ADV
+  status: development
+  accent: magenta
+  platform: Hardware · ESP32-S3 · 2.8" touch display
+  tagline:
+    en: Diana in your pocket, with a second touchscreen.
+    ja: ポケットの中のDiana。2台目のタッチスクリーン付き。
+  body:
+    en: >-
+      Diana's pocket body: firmware for the M5Stack Cardputer ADV, with an
+      external 2.8-inch touchscreen on the expansion socket and printable
+      enclosure designs. Talk, type or tap; answers come from TMach on your
+      own network.
+    ja: >-
+      Dianaのポケット版。M5Stack Cardputer ADV用のファームウェアに、拡張ソケットへ接続する
+      2.8インチの外付けタッチスクリーンと、3Dプリント用の筐体デザインを組み合わせました。
+      話す・打つ・タップするのいずれでも操作でき、回答は自分のネットワーク上のTMachから返ります。
+  news: /news/dianacardputer_hardware_dec2026/

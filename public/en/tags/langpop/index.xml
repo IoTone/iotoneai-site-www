@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Langpop on 株式会社IoTone Japan</title>
+    <link>https://www.iotoneai.site/en/tags/langpop/</link>
+    <description>Recent content in Langpop on 株式会社IoTone Japan</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://www.iotoneai.site/en/tags/langpop/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>In Development: Langpop, Language Learning for Japanese and English</title>
+      <link>https://www.iotoneai.site/en/news/langpop_announce_dec2026/</link>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://www.iotoneai.site/en/news/langpop_announce_dec2026/</guid>
+      <description>&lt;p&gt;IoTone Japan is developing &lt;strong&gt;Langpop&lt;/strong&gt;, a cloud language-learning service for Japanese and English. Our first focus is learners in Japan.&lt;/p&gt;&#xA;&lt;h2 id=&#34;what-learners-do&#34;&gt;What learners do&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Practise phrases&lt;/strong&gt; in the language they are learning, English or Japanese.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Hear each phrase spoken&lt;/strong&gt;, and have it said again after each answer.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Answer out loud.&lt;/strong&gt; The learner holds the microphone and says the reply; it is matched against the options on the device.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Install speech models by choice.&lt;/strong&gt; Speech recognition and voice models can be downloaded to the learner&amp;rsquo;s own phone or computer. The service checks the device first and shows the exact download size and time before anything is installed.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Langpop runs in the browser and can be installed as an app. Its interface is available in Japanese and English.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
