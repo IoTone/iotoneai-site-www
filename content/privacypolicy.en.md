@@ -14,7 +14,7 @@ IoTone Japan Co., Ltd. ("IoTone Japan", "we") handles personal information in li
 
 This policy covers this website, enquiries you send us, our business dealings with customers and partners, and the events we host.
 
-Each of our apps has its own privacy notice, which explains what that app does with data and takes precedence for that app. You will find it on the app's store listing and product site, for example [Meshmore XR](https://meshmore-xr-www.pages.dev/privacy/). Our apps are designed to keep data on your device wherever possible.
+Each of our apps has its own privacy notice, which explains what that app does with data and takes precedence for that app. You will find it on the app's store listing and product site, for example [DianaXR](https://dianaxr-www.pages.dev/privacy/) and [Meshmore XR](https://meshmore-xr-www.pages.dev/privacy/). Our apps are designed to keep data on your device wherever possible.
 
 ## 2. What we collect
 
