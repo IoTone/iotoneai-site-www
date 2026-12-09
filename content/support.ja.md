@@ -1,43 +1,45 @@
 ---
-title: "Support"
+title: "サポート"
+subtitle: "ご注文、返品・交換、返金についてのご案内です。"
 date: 2017-10-27
 draft: false
 ---
 
-## Customer Service
+## カスタマーサービス
 
-Customer Service is available to handle issues with your order, handle disputes, and hopefully ensure a satisfactory experience.
+カスタマーサービスでは、ご注文に関する問題やトラブルに対応し、ご満足いただけるよう努めています。
 
+| | |
+|---|---|
+| 電話 | {{< param contact.phone >}} |
+| メール | {{< param contact.email >}} |
 
-TEL: {{< param contact.phone >}}
-E-Mail: {{< param contact.email >}}
+## ポリシー
 
-## Policies:
+IoTone Japanは、当社のサービスをご購入いただくたびにご満足いただけることを目指しています。
 
-IoTone Japan seeks to deliver a satisfactory experience with every purchase of our services.
+### 返品・交換
 
-### RETURNS & EXCHANGES
+IoTone Japanは、新品同様の状態で受け取ったすべての商品について、返品・交換を承ります。下記の「返品・交換ポリシー」をご確認のうえ、注文番号と返品理由を添えて returns@iotone.jp までご連絡ください。返品理由はできるだけ詳しくお知らせください。詳しいご意見は、製品設計と会社運営の両方の改善に直接つながります。
 
-IoTone Japan gladly accepts returns and exchanges on all items received in like-new condition. Review the IoTone Japan Return and Exchange Policy below and then contact returns@iotone.jp with your order number & explanation for your return. We ask that you be as thorough as possible in describing your reason(s) for return, as detailed feedback directly correlates to improvements in both product design and company operations.
+### IoTone Japan 返品・交換ポリシー
 
-### IoTone Japan RETURN AND EXCHANGE POLICY
+返品・交換の対象となるには、商品を受け取ってから30日以内に発送していただく必要があります。商品は新品同様の状態で当社に届く必要があります。使用や改造の形跡がある場合、返金または交換をお受けできないことがあります。送料は返金いたしません。
 
-In order to qualify for a return or an exchange, items must be sent within 30 days of receipt. Merchandise must be received in like-new condition. If items contain evidence of use or alteration, credits or exchanges may not be issued. Shipping charges are non-refundable.
+上記の条件を満たさない返品は、お客様のご負担でお客様へ返送いたします。なお、IoTone Japanのウェブサイトで購入された商品は、当社の販売パートナーの店舗では返品・交換できません。
 
-Returns not meeting the above criteria will be shipped back to the customer at their own expense. Please note that purchases made from the IoTone Japan website are not eligible for return or exchange at any of our retail partners.
+ハードウェア以外の商品（サービスやソフトウェア）の返品は、各商品のオンライン商品ページに記載されたポリシーに従います。たとえばカンファレンスイベントは、イベントが中止された場合またはオンラインサービスが機能しなかった場合を除き、返金いたしません。クラウドサービスの返金は、各クラウドサービスの利用規約に従います（サービスページをご覧ください）。
 
-Items that are not hard goods, but services or software, will handle returns based on the policy shown on the item's online product page.  Conference Events, for example, are non-refundable unless the event was cancelled or online services failed to function.  Cloud services are refundable based on the terms and conditions of the cloud service (see the service page).
+商品の返送を伴わない返金または交換は、IoTone Japanの判断によります。当社の全体的なポリシーと同様に、この場合も送料は返金いたしません。
 
-Any refunds or exchanges without the return of merchandise are subject to the discretion of IoTone Japan. Consistent with our overall policy, the shipping charges in these circumstances are non-refundable
+### 返品の発送
 
-### SHIPPING YOUR RETURN
+返品・交換にかかる送料はすべてお客様のご負担となります。追跡可能な信頼できる配送業者をご利用ください。輸送中の紛失について当社は責任を負いかねますので、保険をおかけください。
 
-Customers are responsible for all shipping costs associated with returns and exchanges. Ship returns using a reputable shipping company that allows for package tracking. Please insure your goods, as IoTone Japan is not responsible for items lost in transit.
+### 返金の処理
 
-### PROCESSING YOUR REFUND
+IoTone Japanが返品を受け取ってから返金の処理まで、最大6週間かかります。商品が「新品同様」と確認された後、ご購入時のお支払い方法に返金いたします。クレジットカードの明細に反映されるまで、1請求期間ほどお待ちください。
 
-Please allow up to six (6) weeks from the date IoTone Japan receives your return for processing of your refund. Refunds are credited to the original payment method used at purchase once items have been deemed “like new.” Please allow one billing cycle for a refund to appear on your credit card statement.
+### 交換の処理
 
-### PROCESSING YOUR EXCHANGE
-
-Please allow up to six (6) weeks from the date IoTone Japan receives your return for shipment of your exchanged items. Customers will be offered a refund in the event that the item requested for exchange is out of stock. Price differences between exchanged items will be either credited to or debited from, as applicable, the payment card used for the original purchase.
+IoTone Japanが返品を受け取ってから交換品の発送まで、最大6週間かかります。交換をご希望の商品が在庫切れの場合は、返金をご案内します。交換する商品の価格差は、ご購入時のお支払いカードへの返金または請求により精算します。

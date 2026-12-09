@@ -7,9 +7,9 @@ draft: false
 |      |      |
 | ------------- | ------------- |
 | **Business Name** | IoTone Japan Inc. |
-| **Location** | 4-7-12 Chayama, Jonan-ku, Fukuoka |
-| **Phone Number** | +81 50 5534 1953 |
-| **Email Address** | info@iotone.jp |
+| **Location** | 〒{{< param contact.zipcode >}} {{< param contact.shortaddress >}} |
+| **Phone Number** | {{< param contact.phone >}} |
+| **Email Address** | {{< param contact.email >}} |
 | **Representative** | David J Kordsmeier |
 | **Additional Fees** | No additional fees unless specified in the contract |
 | **Return and Exchange Policy** | No returns or refunds due to the nature of the service unless specified in the contract |

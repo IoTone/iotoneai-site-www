@@ -7,9 +7,9 @@ draft: false
 |      |      |
 | ------------- | ------------- |
 | **事業者の名称** | 株式会社 IoTone Japan |
-| **所在地** | 福岡市城南区茶山４丁目 7 ー 12 |
-| **電話番号** | +81 50 5534 1953 |
-| **メールアドレス** | info@iotone.jp |
+| **所在地** | 〒{{< param contact.zipcode >}} {{< param contact.shortaddress >}} |
+| **電話番号** | {{< param contact.phone >}} |
+| **メールアドレス** | {{< param contact.email >}} |
 | **運営統括責任者** | David J Kordsmeier |
 | **追加手数料等の追加料金** | 契約書に記載の無い場合を除いて追加料金は無い |
 | **交換および返品** | 契約書に記載の無い限りは役務の性質上返品・返金はしない |

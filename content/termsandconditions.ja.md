@@ -1,261 +1,252 @@
 ---
-title: "Terms and Conditions"
+title: "利用規約"
 date: 2023-10-10T12:00:00+09:00
 draft: false
 ---
 
+本規約は英語版を翻訳したものです。内容に相違がある場合は英語版が優先します。
 
+最終更新日：2025年4月6日
 
-Last updated: April 6, 2025
+# 利用規約
 
-# Terms and Conditions
+利用規約
 
-TERMS & CONDITIONS
+以下の利用規約を注意してお読みください。当社のウェブサイト（以下「本サイト」といいます）または当社のサービスにアクセスし、またはこれらを利用することにより、お客様は、本規約および参照により本規約に組み込まれるすべての条件に拘束されることに同意したものとします。本サイトの利用を開始する前に本規約を読むことは、利用者、顧客または見込み顧客であるお客様の責任です。本規約のすべての条件に明示的に同意されない場合は、本サイトおよび当社のサービスにアクセスし、またはこれらを利用しないでください。
 
-PLEASE READ THE FOLLOWING TERMS OF SERVICE AGREEMENT CAREFULLY. BY ACCESSING OR USING OUR WEBSITE (THE “SITE”) OR OUR SERVICES, YOU HEREBY AGREE TO BE BOUND BY THESE TERMS AND CONDITIONS AND ALL TERMS INCORPORATED HEREIN BY REFERENCE. IT IS THE RESPONSIBILITY OF YOU, THE USER, CUSTOMER, OR PROSPECTIVE CUSTOMER TO READ THE TERMS AND CONDITIONS BEFORE PROCEEDING TO USE THIS SITE. IF YOU DO NOT EXPRESSLY AGREE TO ALL OF THE TERMS AND CONDITIONS, THEN PLEASE DO NOT ACCESS OR USE OUR SITE OR OUR SERVICES.
+本利用規約（以下「本契約」または「本規約」といいます）は、お客様と、適法に設立され有効に存続する会社であるiotoneai.site（株式会社IoTone Japan。以下「IoTone Japan」といいます）との間の法的な契約です。本契約は、従前のすべての契約を取り消し、無効とします。
 
-The present terms and conditions (this “Agreement” or “Terms“) is a legal agreement between you and iotoneai.site (hereinafter “IoTone Japan“), a company duly organized and validly existing, located at  This Agreement annuls and voids all previous agreements.
- 
-OVERVIEW
+## 概要
 
-The Site (iotoneai.site) is operated by IoTone Japan. Throughout the Site, the terms “we“, “us” and “our” refer to IoTone Japan. IoTone Japan offers this Site, including all information, tools and services available from this Site to you, the user, conditioned upon your acceptance of all terms, conditions, policies and notices stated here.
+本サイト（iotoneai.site）は、IoTone Japanが運営しています。本サイト全体を通じて、「当社」という語はIoTone Japanを指します。IoTone Japanは、本サイトに記載されたすべての条件、ポリシーおよび通知をお客様が承諾されることを条件として、本サイトから利用可能なすべての情報、ツールおよびサービスを含む本サイトを、利用者であるお客様に提供します。
 
-By visiting our Site and/or purchasing something from us, you engage in our “Service” and agree to be bound by the following terms and conditions, including those additional terms and conditions and policies referenced herein and/or available by hyperlink. These Terms apply to all users of the Site, including without limitation users who are browsers, vendors, customers, merchants, and/or contributors of content. In the event of an inconsistency between this Agreement and any additional terms or policies referenced herein, the provisions of the additional terms or policies shall control.
+本サイトを訪問し、および／または当社から何らかの商品を購入することにより、お客様は当社の「本サービス」を利用することとなり、本規約において参照され、および／またはハイパーリンクにより閲覧可能な追加の条件およびポリシーを含む、以下の条件に拘束されることに同意したものとします。本規約は、閲覧者、販売者、顧客、加盟店および／またはコンテンツの投稿者である利用者を含むがこれらに限られない、本サイトのすべての利用者に適用されます。本契約と、本規約において参照される追加の条件またはポリシーとの間に齟齬がある場合は、当該追加の条件またはポリシーの規定が優先します。
 
-Please read these Terms carefully before accessing or using our Site. By accessing or using any part of the Site, you agree to be bound by these Terms. If you do not agree to all the Terms of this Agreement, then you may not access the Site or use any Service. If these Terms are considered an offer, acceptance is expressly limited to these Terms.
+本サイトにアクセスし、またはこれを利用する前に、本規約を注意してお読みください。本サイトのいずれかの部分にアクセスし、またはこれを利用することにより、お客様は本規約に拘束されることに同意したものとします。本契約のすべての条件に同意されない場合、お客様は本サイトにアクセスし、またはいずれの本サービスも利用することはできません。本規約が申込みとみなされる場合、その承諾は本規約に明示的に限定されます。
 
-Any new features or tools which are added to the current store shall also be subject to the Terms. You can review the most current version of the Terms at any time on this page. We reserve the right to update, change or replace any part of these Terms by posting updates and/
+現在のストアに追加される新たな機能またはツールにも、本規約が適用されます。お客様は、いつでもこのページで本規約の最新版を確認することができます。当社は、本サイトに更新内容および／または変更内容を掲載することにより、本規約のいずれの部分も更新、変更または差し替える権利を留保します。変更の有無について定期的にこのページを確認することは、お客様の責任です。変更の掲載後に本サイトを引き続き利用し、またはこれにアクセスした場合、お客様は当該変更を承諾したものとみなされます。
 
-or changes to our Site. It is your responsibility to check this page periodically for changes. Your continued use of or access to the Site following the posting of any changes constitutes acceptance of those changes.
- 
-SECTION 1 – GENERAL TERMS
+## 第1条　一般条件
 
-By agreeing to these Terms, you represent that you are at least the age of majority in your state or province of residence, or that you are the age of majority in your state or province of residence and you have given us your consent to allow any of your minor dependents to use this Site.
+本規約に同意することにより、お客様は、居住する州もしくは地域における成年年齢に達していること、または居住する州もしくは地域における成年年齢に達しており、かつ、お客様の扶養する未成年者による本サイトの利用について当社に同意を与えていることを表明するものとします。
 
-You may not use our products or Site for any illegal or unauthorized purpose nor may you, in the use of our products or Site, violate any laws in your jurisdiction (including but not limited to motor vehicle laws).
+お客様は、当社の製品または本サイトを違法または無許可の目的で使用してはならず、また、当社の製品または本サイトの利用にあたり、お客様の管轄区域におけるいかなる法令（自動車関連法令を含みますが、これに限られません）にも違反してはなりません。
 
-You must not transmit any worms or viruses or any code of a destructive nature.
+お客様は、ワーム、ウイルスその他の破壊的な性質を有するコードを送信してはなりません。
 
-A breach or violation of any of the Terms will result in an immediate termination of your account and right to use our Service.
+本規約のいずれかに違反した場合、お客様のアカウントおよび本サービスを利用する権利は直ちに終了します。
 
-We have the right, but not the obligation, to take any of the following actions in our sole discretion at any time and for any reason without giving you any prior notice:
+当社は、いつでも、いかなる理由によっても、お客様に事前に通知することなく、当社の単独の裁量により、以下のいずれかの措置を講じる権利を有しますが、その義務を負うものではありません。
 
-    Restrict, suspend or terminate your access to all or any part of our Site;
-    Change, suspend or discontinue all or any part of our products or Site;
-    Refuse, move, or remove any content that is available on all or any part of our Site;
-    Deactivate or delete your accounts;
-    Establish general practices and limits concerning use of our Site.
+- 本サイトの全部または一部へのお客様のアクセスを制限、停止または終了すること
+- 当社の製品または本サイトの全部または一部を変更、停止または廃止すること
+- 本サイトの全部または一部において利用可能なコンテンツを拒否、移動または削除すること
+- お客様のアカウントを無効化または削除すること
+- 本サイトの利用に関する一般的な運用方針および制限を定めること
 
-You agree that we will not be liable to you or any third party for taking any of these actions.
+お客様は、当社がこれらの措置を講じたことについて、当社がお客様または第三者に対して責任を負わないことに同意するものとします。
 
-You understand and agree that our Site may include communications such as service announcements and administrative or legal notices from us. Please note that you cannot opt out of receiving these notices.
+お客様は、本サイトに、当社からのサービスに関するお知らせ、管理上または法律上の通知等の連絡が含まれる場合があることを理解し、これに同意するものとします。これらの通知の受信を停止（オプトアウト）することはできませんので、ご了承ください。
 
-You understand that your content (not including credit card information), may be transferred unencrypted and involve (a) transmissions over various networks; and (b) changes to conform and adapt to technical requirements of connecting networks or devices. Credit card information is always encrypted during transfer over networks.
+お客様は、お客様のコンテンツ（クレジットカード情報を除きます）が暗号化されずに転送される場合があり、(a) 各種ネットワークを経由した送信、および (b) 接続するネットワークまたは機器の技術的要件に適合させるための変更を伴う場合があることを理解するものとします。クレジットカード情報は、ネットワーク上での転送中、常に暗号化されます。
 
-You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Site, use of the Site, or access to the Site or any contact on the Site, without express written permission by us.
+お客様は、当社の書面による明示的な許可なく、本サイトのいかなる部分、本サイトの利用、本サイトへのアクセス、または本サイト上のいかなる連絡先についても、複製、複写、コピー、販売、再販売または利用（エクスプロイト）しないことに同意するものとします。
 
-You may not modify, publish, transmit, reverse engineer, participate in the transfer or sale, create derivative works, or in any way exploit any of the content, in whole or in part, found on the Site. IoTone Japan content is not for resale. Use of the Site does not entitle users to make any unauthorized use of any protected content, and in particular you will not delete or alter any proprietary rights or attribution notices in any content. You will use protected content solely for your personal use, and will make no other use of the content without the express written permission of IoTone Japan and the copyright owner. You agree that you do not acquire any ownership rights in any protected content. We do not grant you any licenses, express or implied, to the intellectual property of IoTone Japan or our licensors except as expressly authorized by these Terms.
- 
-SECTION 2 – CREATING AN ACCOUNT
+お客様は、本サイト上のいかなるコンテンツについても、その全部または一部を問わず、改変、公開、送信、リバースエンジニアリング、譲渡もしくは販売への関与、二次的著作物の作成、その他いかなる方法による利用も行ってはなりません。IoTone Japanのコンテンツは再販売を目的とするものではありません。本サイトの利用は、利用者に対し、保護されたコンテンツを無断で利用する権利を付与するものではなく、特に、お客様はいかなるコンテンツについても、財産権または帰属に関する表示を削除または改変してはなりません。お客様は、保護されたコンテンツを個人的な利用のためにのみ使用するものとし、IoTone Japanおよび著作権者の書面による明示的な許可なく、その他の利用を行わないものとします。お客様は、保護されたコンテンツについていかなる所有権も取得しないことに同意するものとします。本規約により明示的に許可される場合を除き、当社は、IoTone Japanまたは当社のライセンサーの知的財産について、明示または黙示を問わず、お客様にいかなるライセンスも付与しません。
 
-Once you create an account with us, you are registered on the IoTone Japan Site. The terms “member,” “membership,” and “account” all refer to this registration as a member on IoTone Japan’s Site. If you are merely surfing or browsing through the Site and have not yet created an account, your use of the Site is still subject to this Agreement; if you do not agree to this Agreement, do not use the Site.
+## 第2条　アカウントの作成
 
-When you create an account, you will provide a unique username and email. We will also ask you to create a password. Because any activities that occur under your username or password are your responsibility it is important for you to keep your username and/or password secure. You may not assign or otherwise transfer your account to any other person or entity. You acknowledge that IoTone Japan is not responsible for third party access to your account that results from theft or misappropriation of your account. Notify us immediately if you believe that someone has used your username, email, or password without your authorization.
+お客様が当社にアカウントを作成すると、お客様はIoTone Japanのサイトに登録されます。「会員」、「会員資格」および「アカウント」という語は、いずれもIoTone Japanのサイトにおける会員としてのこの登録を指します。お客様が本サイトを閲覧しているだけで、まだアカウントを作成していない場合でも、お客様による本サイトの利用には本契約が適用されます。本契約に同意されない場合は、本サイトを利用しないでください。
 
-Furthermore, the registering party hereby acknowledges, understands and agrees to:
+アカウントを作成する際、お客様は固有のユーザー名およびメールアドレスを提供するものとします。また、当社はお客様にパスワードの作成を求めます。お客様のユーザー名またはパスワードのもとで行われたすべての行為はお客様の責任となるため、お客様がユーザー名および／またはパスワードを安全に管理することが重要です。お客様は、お客様のアカウントを他の個人または団体に譲渡その他移転することはできません。お客様は、お客様のアカウントの盗難または不正流用に起因する第三者によるアカウントへのアクセスについて、IoTone Japanが責任を負わないことを了承するものとします。第三者がお客様のユーザー名、メールアドレスまたはパスワードを無断で使用したと思われる場合は、直ちに当社にご連絡ください。
 
-    furnish factual, correct, current and complete information with regards to yourself as may be requested by the data registration process, and
-    maintain and promptly update your registration and profile information in an effort to maintain accuracy and completeness at all times.
+さらに、登録者は、以下の事項を了承し、理解し、これに同意するものとします。
 
-If anyone knowingly provides any information of a false, untrue, inaccurate or incomplete nature, iotoneai.site will have sufficient grounds and rights to suspend or terminate the member in violation of this aspect of the Agreement, and as such refuse any and all current or future use of iotoneai.site Services, or any portion thereof.
- 
-SECTION 3 – CONDUCT
+- データ登録手続において求められる、お客様自身に関する事実に基づき、正確、最新かつ完全な情報を提供すること
+- 常に正確性および完全性を維持するよう、お客様の登録情報およびプロフィール情報を維持し、速やかに更新すること
 
-As a user or member of the Site, you herein acknowledge, understand and agree that all information, text, software, data, photographs, music, video, messages, tags or any other content, whether it is publicly or privately posted and/or transmitted, is the expressed sole responsibility of the individual from whom the content originated. In short, this means that you are solely responsible for any and all content posted, uploaded, emailed, transmitted or otherwise made available by way of the IoTone Japan Services, and as such, we do not guarantee the accuracy, integrity or quality of such content. It is expressly understood that by use of our Services, you may be exposed to content including, but not limited to, any errors or omissions in any content posted, and/or any loss or damage of any kind incurred as a result of the use of any content posted, emailed, transmitted or otherwise made available by IoTone Japan.
+故意に虚偽、不真実、不正確または不完全な情報を提供した者がある場合、当社は、本契約の当該規定に違反した会員の資格を停止または終了し、ひいてはiotoneai.siteの本サービスまたはその一部の現在および将来におけるすべての利用を拒否するための十分な根拠および権利を有するものとします。
 
-Furthermore, you herein agree not to make use of iotoneai.site’s Services for the purpose of:
+## 第3条　行為規範
 
-    uploading, posting, emailing, transmitting, or otherwise making available any content that shall be deemed unlawful, harmful, threatening, abusive, harassing, tortious, defamatory, vulgar, obscene, libelous, or invasive of another’s privacy or which is hateful, and/or racially, ethnically, or otherwise objectionable;
-    causing harm to minors in any manner whatsoever;
-    impersonating any individual or entity, including, but not limited to, any IoTone Japan officials, forum leaders, guides or hosts or falsely stating or otherwise misrepresenting any affiliation with an individual or entity;
-    forging captions, headings or titles or otherwise offering any content that you personally have no right to pursuant to any law nor having any contractual or fiduciary relationship with;
-    uploading, posting, emailing, transmitting or otherwise offering any such content that may infringe upon any patent, copyright, trademark, or any other proprietary or intellectual rights of any other party;
-    uploading, posting, emailing, transmitting or otherwise offering any content that you do not personally have any right to offer pursuant to any law or in accordance with any contractual or fiduciary relationship;
-    uploading, posting, emailing, transmitting, or otherwise offering any unsolicited or unauthorized advertising, promotional flyers, “junk mail,” “spam,” or any other form of solicitation, except in any such areas that may have been designated for such purpose;
-    uploading, posting, emailing, transmitting, or otherwise offering any source that may contain a software virus or other computer code, any files and/or programs which
+本サイトの利用者または会員として、お客様は、公開または非公開で投稿および／または送信されたかを問わず、すべての情報、テキスト、ソフトウェア、データ、写真、音楽、動画、メッセージ、タグその他のコンテンツは、当該コンテンツの発信元である個人の明示的かつ単独の責任であることを了承し、理解し、これに同意するものとします。要するに、IoTone Japanの本サービスを通じて投稿、アップロード、電子メール送信、送信その他の方法により提供されたすべてのコンテンツについては、お客様が単独で責任を負うものであり、したがって、当社は当該コンテンツの正確性、完全性または品質を保証しません。お客様は、当社の本サービスの利用により、投稿されたコンテンツにおける誤りもしくは脱漏、および／またはIoTone Japanにより投稿、電子メール送信、送信その他の方法により提供されたコンテンツの利用の結果として生じるあらゆる種類の損失もしくは損害を含むがこれらに限られないコンテンツにさらされる可能性があることを、明示的に了解するものとします。
 
-have been designed to interfere, destroy and/or limit the operation of any computer software, hardware, or telecommunication equipment;
+さらに、お客様は、以下の目的でiotoneai.siteの本サービスを利用しないことに同意するものとします。
 
-    disrupting the normal flow of communication, or otherwise acting in any manner that would negatively affect other users’ ability to participate in any real time interactions;
-    interfering with or disrupting any iotoneai.site Services, servers and/or networks that may be connected or related to our website, including, but not limited to, the use of any device software and/or routine to bypass the robot exclusion headers;
-    intentionally or unintentionally violating any local, state, federal, national or international law, including, but not limited to, rules, guidelines, and/or regulations decreed by the U.S. Securities and Exchange Commission, in addition to any rules of any nation or other securities exchange, that would include without limitation, the New York Stock Exchange, the American Stock Exchange, or the NASDAQ, and any regulations having the force of law;
-    providing informational support or resources, concealing and/or disguising the character, location, and or source to any organization delegated by the United States government as a “foreign terrorist organization” in accordance to Section 219 of the Immigration Nationality Act;
-    “stalking” or with the intent to otherwise harass another individual; and/or
-    collecting or storing of any personal data relating to any other member or user in connection with the prohibited conduct and/or activities which have been set forth in the aforementioned paragraphs.
+- 違法、有害、脅迫的、虐待的、嫌がらせ的、不法行為を構成する、中傷的、下品、わいせつ、名誉毀損的、もしくは他者のプライバシーを侵害するコンテンツ、または憎悪に満ちた、および／もしくは人種的、民族的その他の点で不快なコンテンツをアップロード、投稿、電子メール送信、送信その他の方法により提供すること
+- いかなる方法であれ、未成年者に危害を加えること
+- IoTone Japanの役職者、フォーラムリーダー、ガイドもしくはホストを含むがこれらに限られない個人もしくは団体になりすまし、または個人もしくは団体との関係を偽って表明し、その他不実に表示すること
+- キャプション、見出しもしくはタイトルを偽造し、またはその他、法令に基づく権利も、契約上もしくは信認上の関係も有しないコンテンツを提供すること
+- 他者の特許権、著作権、商標権その他の財産権または知的財産権を侵害するおそれのあるコンテンツをアップロード、投稿、電子メール送信、送信その他の方法により提供すること
+- 法令に基づき、または契約上もしくは信認上の関係に従い、お客様自身が提供する権利を有しないコンテンツをアップロード、投稿、電子メール送信、送信その他の方法により提供すること
+- 当該目的のために指定された領域を除き、求められていないもしくは許可されていない広告、販促チラシ、「ジャンクメール」、「スパム」その他いかなる形態の勧誘をもアップロード、投稿、電子メール送信、送信その他の方法により提供すること
+- ソフトウェアウイルスその他のコンピュータコード、またはコンピュータのソフトウェア、ハードウェアもしくは電気通信機器の動作を妨害、破壊および／もしくは制限するよう設計されたファイルおよび／もしくはプログラムを含むおそれのあるソースをアップロード、投稿、電子メール送信、送信その他の方法により提供すること
+- 通常の通信の流れを妨げ、またはその他、他の利用者がリアルタイムのやり取りに参加する能力に悪影響を及ぼすような行為をすること
+- ロボット排除ヘッダーを回避するための機器、ソフトウェアおよび／またはルーチンの使用を含むがこれらに限られない方法により、iotoneai.siteの本サービス、または当社のウェブサイトに接続もしくは関連するサーバーおよび／もしくはネットワークを妨害し、または混乱させること
+- 米国証券取引委員会が定める規則、ガイドラインおよび／または規制、ならびにニューヨーク証券取引所、アメリカン証券取引所もしくはNASDAQを含むがこれらに限られない各国その他の証券取引所の規則、および法的効力を有する規制を含むがこれらに限られない、地方、州、連邦、国内または国際の法令に、故意であるか否かを問わず違反すること
+- 米国移民国籍法第219条に従い米国政府により「外国テロ組織」に指定された組織に対し、情報面の支援もしくは資源を提供し、またはその性質、所在地および／もしくは出所を隠匿および／もしくは偽装すること
+- 「ストーキング」その他、他の個人に嫌がらせをする意図をもって行動すること
+- 前各号に定める禁止された行為および／または活動に関連して、他の会員または利用者に関する個人データを収集または保存すること
 
-iotoneai.site herein reserves the right to pre-screen, refuse and/or delete any content currently available through our Services. In addition, we reserve the right to remove and/or delete any such content that would violate the Terms or which would otherwise be considered offensive to other visitors, users and/or members.
+iotoneai.siteは、当社の本サービスを通じて現在利用可能なコンテンツを事前に審査し、拒否し、および／または削除する権利を留保します。さらに、当社は、本規約に違反し、またはその他、他の訪問者、利用者および／もしくは会員にとって不快とみなされるコンテンツを除去および／または削除する権利を留保します。
 
-iotoneai.site herein reserves the right to access, preserve and/or disclose member account information and/or content if it is requested to do so by law or in good faith belief that any such action is deemed reasonably necessary for:
+iotoneai.siteは、法令により要求された場合、または以下のいずれかのために合理的に必要であると誠実に判断した場合には、会員のアカウント情報および／またはコンテンツにアクセスし、これを保存し、および／または開示する権利を留保します。
 
-    compliance with any legal process;
-    enforcement of the Terms;
-    responding to any claim that therein contained content is in violation of the rights of any third party;
-    responding to requests for customer service; or
-    protecting the rights, property or the personal safety of iotoneai.site, its visitors, users and members, including the general public.
+- 法的手続に従うこと
+- 本規約を執行すること
+- コンテンツが第三者の権利を侵害しているとの申立てに対応すること
+- カスタマーサービスに関する依頼に対応すること
+- iotoneai.site、その訪問者、利用者および会員ならびに一般公衆の権利、財産または身体の安全を保護すること
 
-iotoneai.site herein reserves the right to include the use of security components that may permit digital information or material to be protected, and that such use of information and/or material is subject to usage guidelines and regulations established by iotoneai.site or any other content providers supplying content services to iotoneai.site. You are hereby prohibited from making any attempt to override or circumvent any of the embedded usage rules in our Services. Furthermore, unauthorized reproduction, publication, distribution, or exhibition of any information or materials supplied by our Services, despite whether done so in whole or in part, is expressly prohibited.
-SECTION 4 – GLOBAL USE; EXPORT/IMPORT COMPLIANCE
+iotoneai.siteは、デジタル情報または資料の保護を可能とするセキュリティ機能を使用する権利を留保し、当該情報および／または資料の利用は、iotoneai.siteまたはiotoneai.siteにコンテンツサービスを提供するその他のコンテンツ提供者が定める利用ガイドラインおよび規則に従うものとします。お客様は、当社の本サービスに組み込まれた利用規則を無効化し、または回避しようとすることを禁止されます。さらに、当社の本サービスにより提供される情報または資料の無断の複製、公開、頒布または展示は、その全部であるか一部であるかを問わず、明示的に禁止されます。
 
-Due to the global nature of the internet, through the use of our network you hereby agree to comply with all local rules relating to online conduct and that which is considered acceptable content. Uploading, posting and/or transferring of software, technology and other technical data may be subject to the export and import laws of the United States and possibly other countries. Through the use of our network, you thus agree to comply with all applicable export and import laws, statutes and regulations, including, but not limited to, the Export Administration Regulations (http://www.access.gpo.gov/bis/ear/ear_data.html), as well as the sanctions control program of the United States (http://www.treasury.gov/resource-center/ sanctions/Programs/Pages/Programs.aspx). Furthermore, you state and pledge that you:
+## 第4条　グローバルな利用、輸出入規制の遵守
 
-    are not on the list of prohibited individuals which may be identified on any government export exclusion report (http://www.bis.doc.gov/ complianceandenforcement/liststocheck.htm) nor a member of any other government which may be part of an export-prohibited country identified in applicable export and import laws and regulations;
-    agree not to transfer any software, technology or any other technical data through the use of our network Services to any export-prohibited country;
-    agree not to use our website network Services for any military, nuclear, missile, chemical or biological weaponry end uses that would be a violation of the U.S. export laws; and
-    agree not to post, transfer nor upload any software, technology or any other technical data which would be in violation of the U.S. or other applicable export and/or import laws.
+インターネットのグローバルな性質に鑑み、お客様は、当社のネットワークの利用を通じて、オンライン上の行為および許容されるコンテンツに関するすべての現地の規則を遵守することに同意するものとします。ソフトウェア、技術その他の技術データのアップロード、投稿および／または転送は、米国および場合によりその他の国の輸出入に関する法令の適用を受けることがあります。したがって、お客様は、当社のネットワークの利用を通じて、輸出管理規則（Export Administration Regulations）（http://www.access.gpo.gov/bis/ear/ear_data.html）および米国の制裁管理プログラム（http://www.treasury.gov/resource-center/ sanctions/Programs/Pages/Programs.aspx）を含むがこれらに限られない、適用されるすべての輸出入に関する法律、法令および規則を遵守することに同意するものとします。さらに、お客様は、以下の事項を表明し、誓約するものとします。
 
-SECTION 5 – SUBMITTED CONTENT
+- いずれかの政府の輸出除外リスト（http://www.bis.doc.gov/ complianceandenforcement/liststocheck.htm）において特定されうる禁止対象者リストに掲載されておらず、また、適用される輸出入に関する法令において特定された輸出禁止国に属するその他の政府の構成員でもないこと
+- 当社のネットワークの本サービスを利用して、いかなるソフトウェア、技術その他の技術データも輸出禁止国に転送しないこと
+- 米国の輸出関連法令に違反することとなる軍事、核、ミサイル、化学兵器または生物兵器の最終用途のために、当社のウェブサイトのネットワークの本サービスを利用しないこと
+- 米国その他の適用される輸出および／または輸入に関する法令に違反することとなるソフトウェア、技術その他の技術データを投稿、転送またはアップロードしないこと
 
-iotoneai.site shall not lay claim to ownership of any content submitted by any visitor, member, or user, nor make such content available for inclusion on our website Services. Therefore, you hereby grant and allow for iotoneai.site the below listed worldwide, royalty- free and non-exclusive licenses, as applicable:
+## 第5条　投稿コンテンツ
 
-    The content submitted or made available for inclusion on the publicly accessible areas of iotoneai.site’s Sites, the license provided to permit to use, distribute, reproduce, modify, adapt, publicly perform and/or publicly display said Content on our network Services is for the sole purpose of providing and promoting the specific area to which this content was placed and/or made available for viewing. This license shall be available so long as you are a member of iotoneai.site’s sites, and shall terminate at such time when you elect to discontinue your membership.
-    Photos, audio, video and/or graphics submitted or made available for inclusion on the publicly accessible areas of iotoneai.site’s sites, the license provided to permit to use, distribute, reproduce, modify, adapt, publicly perform and/or publicly display said Content on our network Services are for the sole purpose of providing and promoting the specific area in which this content was placed and/or made available for viewing. This license shall be available so long as you are a member of iotoneai.site’s sites and shall terminate at such time when you elect to discontinue your membership.
-    For any other content submitted or made available for inclusion on the publicly accessible areas of iotoneai.site’s sites, the continuous, binding and completely sub- licensable license which is meant to permit to use, distribute, reproduce, modify, adapt, publish, translate, publicly perform and/or publicly display said content, whether in whole or in part, and the incorporation of any such Content into other works in any arrangement or medium current used or later developed.
+iotoneai.siteは、訪問者、会員または利用者が投稿したコンテンツの所有権を主張せず、また当該コンテンツを当社のウェブサイトの本サービスに掲載するために提供することもしません。したがって、お客様は、iotoneai.siteに対し、該当する場合に応じて、以下に掲げる全世界的、無償かつ非独占的なライセンスを付与し、これを許諾するものとします。
 
-Those areas which may be deemed “publicly accessible” areas of iotoneai.site’s Sites are those such areas of our network properties which are meant to be available to the general public, and which would include message boards and groups that are openly available to both users and members. However, those areas which are not open to the public, and thus available to members only, would include our mail system and instant messaging.
-CONTRIBUTIONS TO COMPANY WEBSITE
+- iotoneai.siteのサイトの一般に公開された領域に掲載するために投稿または提供されたコンテンツについて、当社のネットワークの本サービス上で当該コンテンツを使用、頒布、複製、改変、翻案、公に上演および／または公に展示することを許諾するために付与されるライセンスは、当該コンテンツが掲載され、および／または閲覧可能とされた特定の領域を提供し、およびその宣伝を行うことのみを目的とします。このライセンスは、お客様がiotoneai.siteのサイトの会員である限り有効であり、お客様が会員資格の終了を選択した時点で終了するものとします。
+- iotoneai.siteのサイトの一般に公開された領域に掲載するために投稿または提供された写真、音声、動画および／またはグラフィックについて、当社のネットワークの本サービス上で当該コンテンツを使用、頒布、複製、改変、翻案、公に上演および／または公に展示することを許諾するために付与されるライセンスは、当該コンテンツが掲載され、および／または閲覧可能とされた特定の領域を提供し、およびその宣伝を行うことのみを目的とします。このライセンスは、お客様がiotoneai.siteのサイトの会員である限り有効であり、お客様が会員資格の終了を選択した時点で終了するものとします。
+- iotoneai.siteのサイトの一般に公開された領域に掲載するために投稿または提供されたその他のコンテンツについては、当該コンテンツの全部または一部を使用、頒布、複製、改変、翻案、公開、翻訳、公に上演および／または公に展示すること、ならびに当該コンテンツを現在使用されている、または将来開発されるいかなる配置または媒体においても他の著作物に組み込むことを許諾することを目的とする、継続的かつ拘束力を有し、完全に再許諾可能なライセンスとします。
 
-iotoneai.site may provide an area for our user and members to contribute feedback to our website. When you submit ideas, documents, suggestions and/or proposals (“Contributions“) to our site, you acknowledge and agree that:
+iotoneai.siteのサイトの「一般に公開された」領域とみなされるのは、当社のネットワーク上の資産のうち一般公衆が利用できることを目的とした領域であり、利用者および会員の双方に公開されている掲示板およびグループを含みます。一方、一般に公開されておらず、会員のみが利用できる領域には、当社のメールシステムおよびインスタントメッセージが含まれます。
 
-    your contributions do not contain any type of confidential or proprietary information;
-    IoTone Japan shall not be liable or under any obligation to ensure or maintain confidentiality, expressed or implied, related to any Contributions;
-    IoTone Japan shall be entitled to make use of and/or disclose any such Contributions in any such manner as they may see fit;
-    the contributor’s Contributions shall automatically become the sole property of IoTone Japan; and
-    IoTone Japan is under no obligation to either compensate or provide any form of reimbursement in any manner or nature.
+### 当社ウェブサイトへの投稿（コントリビューション）
 
-SECTION 6 – INDEMNITY
+iotoneai.siteは、利用者および会員が当社のウェブサイトにフィードバックを投稿するための領域を提供する場合があります。お客様がアイデア、文書、提案および／または企画（以下「コントリビューション」といいます）を当社のサイトに投稿する場合、お客様は以下の事項を了承し、これに同意するものとします。
 
-All users and/or members agree to insure and hold iotoneai.site, our subsidiaries, affiliates, agents, employees, officers, partners and/or licensors blameless or not liable for any claim or demand, which may include, but is not limited to, reasonable attorney fees made by any third party which may arise from any content a member or user of our Site may submit, post, modify, transmit or otherwise make available through our Services, the use of IoTone Japan Services or your connection with these Services, your violations of the Terms of Service and/ or your violation of any such rights of another person.
-SECTION 7 – COMMERCIAL REUSE OF SERVICES
+- お客様のコントリビューションには、いかなる種類の秘密情報または財産的情報も含まれていないこと
+- IoTone Japanは、いかなるコントリビューションについても、明示または黙示を問わず、その秘密性を確保または維持する責任または義務を負わないこと
+- IoTone Japanは、当該コントリビューションを適切と判断するいかなる方法によっても利用し、および／または開示する権利を有すること
+- 投稿者のコントリビューションは、自動的にIoTone Japanの単独の財産となること
+- IoTone Japanは、いかなる方法または性質によっても、対価の支払いまたはいかなる形態の補償も行う義務を負わないこと
 
-The member or user herein agrees not to replicate, duplicate, copy, trade, sell, resell nor exploit for any commercial reason any part, use of, or access to IoTone Japan’s sites.
-SECTION 8 – MODIFICATIONS
+## 第6条　補償
 
-iotoneai.site reserves the right at any time it may deem fit, to modify, alter and or discontinue, whether temporarily or permanently, our service, or any part thereof, with or without prior notice. In addition, we shall not be held liable to you or to any third party for any such alteration, modification, suspension and/or discontinuance of our Services, or any part thereof.
-SECTION 9 – TERMINATION
+すべての利用者および／または会員は、本サイトの会員もしくは利用者が当社の本サービスを通じて投稿、掲載、改変、送信その他の方法により提供するコンテンツ、IoTone Japanの本サービスの利用もしくは本サービスとの接続、お客様による本規約への違反、および／またはお客様による他者の権利の侵害に起因して第三者からなされる請求または要求（合理的な弁護士費用を含みますが、これに限られません）について、iotoneai.site、当社の子会社、関連会社、代理人、従業員、役員、パートナーおよび／またはライセンサーを補償し、免責し、何らの責任も負わせないことに同意するものとします。
 
-As a member of iotoneai.site, you may cancel or terminate your account, associated email address and/or access to our Services by submitting a cancellation or termination request to.
+## 第7条　本サービスの商業的再利用
 
-As a member, you agree that iotoneai.site may, without any prior written notice, immediately suspend, terminate, discontinue and/or limit your account, any email associated with your account, and access to any of our Services. The cause for such termination, discontinuance, suspension and/or limitation of access shall include, but is not limited to:
+会員または利用者は、IoTone Japanのサイトのいかなる部分、その利用またはそれへのアクセスについても、複製、複写、コピー、取引、販売もしくは再販売し、またはいかなる商業的理由によっても利用しないことに同意するものとします。
 
-    any breach or violation of our Terms or any other incorporated agreement, regulation and/or guideline;
-    by way of requests from law enforcement or any other governmental agencies;
-    the discontinuance, alteration and/or material modification to our Services, or any part thereof;
-    unexpected technical or security issues and/or problems;
-    any extended periods of inactivity;
-    any engagement by you in any fraudulent or illegal activities; and/or
-    the nonpayment of any associated fees that may be owed by you in connection with your iotoneai.site account Services.
+## 第8条　変更
 
-Furthermore, you herein agree that any and all terminations, suspensions, discontinuances, and or limitations of access for cause shall be made at our sole discretion and that we shall not be liable to you or any other third party with regards to the termination of your account, associated email address and/or access to any of our Services.
+iotoneai.siteは、適切と判断するときはいつでも、事前の通知の有無にかかわらず、一時的であるか恒久的であるかを問わず、当社のサービスまたはその一部を変更、改変および／または中止する権利を留保します。また、当社は、当社の本サービスまたはその一部のかかる改変、変更、停止および／または中止について、お客様または第三者に対して責任を負わないものとします。
 
-The termination of your account with iotoneai.site shall include any and/or all of the following:
+## 第9条　契約の終了
 
-    the removal of any access to all or part of the Services offered within iotoneai.site;
-    the deletion of your password and any and all related information, files, and any such content that may be associated with or inside your account, or any part thereof; and
-    the barring of any further use of all or part of our Services.
+iotoneai.siteの会員として、お客様は、解約または終了の申請を提出することにより、お客様のアカウント、関連するメールアドレスおよび／または当社の本サービスへのアクセスを解約または終了することができます。
 
- 
-SECTION 10 – LINKS
+会員として、お客様は、iotoneai.siteが書面による事前の通知なく、お客様のアカウント、お客様のアカウントに関連する電子メール、および当社の本サービスへのアクセスを直ちに停止、終了、中止および／または制限できることに同意するものとします。かかる終了、中止、停止および／またはアクセスの制限の理由には、以下が含まれますが、これらに限られません。
 
-Either iotoneai.site or any third parties may provide links to other websites and/or resources. Thus, you acknowledge and agree that we are not responsible for the availability of any such external sites or resources, and as such, we do not endorse nor are we responsible or liable for any content, products, advertising or any other materials, on or available from such third-party sites or resources. Furthermore, you acknowledge and agree that iotoneai.site shall not be responsible or liable, directly or indirectly, for any such damage or loss which may be a result of, caused or allegedly to be caused by or in connection with the use of or the reliance on any such content, goods or Services made available on or through any such site or resource.
- 
-SECTION 11 – PROPRIETARY RIGHTS
+- 本規約またはその他の組み込まれた契約、規則および／もしくはガイドラインへの違反
+- 法執行機関その他の政府機関からの要請
+- 当社の本サービスまたはその一部の中止、改変および／または重要な変更
+- 予期しない技術上またはセキュリティ上の問題および／または障害
+- 長期間にわたる不使用
+- お客様による詐欺的または違法な活動への関与
+- お客様のiotoneai.siteアカウントの本サービスに関連してお客様が負担する手数料の不払い
 
-You do hereby acknowledge and agree that iotoneai.site’s Services and any essential software that may be used in connection with our Services (“Software”) shall contain proprietary and confidential material that is protected by applicable intellectual property rights and other laws. Furthermore, you herein acknowledge and agree that any Content which may be contained in any advertisements or information presented by and through our Services or by advertisers is protected by copyrights, trademarks, patents or other proprietary rights and laws. Therefore, except for that which is expressly permitted by applicable law or as authorized by iotoneai.site or such applicable licensor, you agree not to alter, modify, lease, rent, loan, sell, distribute, transmit, broadcast, publicly perform and/or created any plagiaristic works which are based on iotoneai.site Services (e.g. Content or Software), in whole or part.
+さらに、お客様は、正当な理由に基づくすべての終了、停止、中止および／またはアクセスの制限は当社の単独の裁量により行われるものであり、当社は、お客様のアカウント、関連するメールアドレスおよび／または当社の本サービスへのアクセスの終了に関して、お客様その他の第三者に対して責任を負わないことに同意するものとします。
 
-iotoneai.site hereby grants you a personal, non-transferable and non-exclusive right and/or license to make use of the object code or our Software on a single computer, as long as you do not, and shall not, allow any third party to duplicate, alter, modify, create or plagiarize work from, reverse engineer, reverse assemble or otherwise make an attempt to locate or discern any source code, sell, assign, sublicense, grant a security interest in and/or otherwise transfer any such right in the Software. Furthermore, you do herein agree not to alter or change the Software in any manner, nature or form, and as such, not to use any modified versions of the Software, including and without limitation, for the purpose of obtaining unauthorized access to our Services. Lastly, you also agree not to access or attempt to access our Services through any means other than through the interface which is provided by iotoneai.site for use in accessing our Services.
- 
-SECTION 12 – WARRANTY DISCLAIMERS
+iotoneai.siteにおけるお客様のアカウントの終了には、以下のいずれかまたはすべてが含まれます。
 
-YOU HEREIN EXPRESSLY ACKNOWLEDGE AND AGREE THAT:
+- iotoneai.site内で提供される本サービスの全部または一部へのアクセスの削除
+- お客様のパスワード、ならびにお客様のアカウントに関連し、またはその中にある一切の関連情報、ファイルおよびコンテンツ（その一部を含みます）の削除
+- 当社の本サービスの全部または一部のそれ以降の利用の禁止
 
-    THE USE OF iotoneai.site SERVICES AND SOFTWARE ARE AT THE SOLE RISK BY YOU. OUR SERVICES AND SOFTWARE SHALL BE PROVIDED ON AN “AS IS” AND/OR “AS AVAILABLE” BASIS. iotoneai.site AND OUR SUBSIDIARIES, AFFILIATES, OFFICERS, EMPLOYEES, AGENTS, PARTNERS AND LICENSORS EXPRESSLY DISCLAIM ANY AND ALL WARRANTIES OF ANY KIND WHETHER EXPRESSED OR IMPLIED, INCLUDING, BUT NOT LIMITED TO ANY IMPLIED WARRANTIES OF TITLE, MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT.
-    iotoneai.site AND OUR SUBSIDIARIES, OFFICERS, EMPLOYEES, AGENTS, PARTNERS AND LICENSORS MAKE NO SUCH WARRANTIES THAT (i) iotoneai.site SERVICES OR SOFTWARE WILL MEET YOUR REQUIREMENTS; (ii) iotoneai.site SERVICES OR SOFTWARE SHALL BE UNINTERRUPTED, TIMELY, SECURE OR ERROR-FREE; (iii) THAT SUCH RESULTS WHICH MAY BE OBTAINED FROM THE USE OF THE iotoneai.site SERVICES OR SOFTWARE WILL BE ACCURATE OR RELIABLE; (iv) QUALITY OF ANY PRODUCTS, SERVICES, ANY INFORMATION OR OTHER MATERIAL WHICH MAY BE PURCHASED OR OBTAINED BY YOU THROUGH OUR SERVICES OR SOFTWARE WILL MEET YOUR EXPECTATIONS; AND (v) THAT ANY SUCH ERRORS CONTAINED IN THE SOFTWARE SHALL BE CORRECTED.
-    ANY INFORMATION OR MATERIAL DOWNLOADED OR OTHERWISE OBTAINED BY WAY OF iotoneai.site SERVICES OR SOFTWARE SHALL BE ACCESSED BY YOUR SOLE DISCRETION AND SOLE RISK, AND AS SUCH YOU SHALL BE SOLELY RESPONSIBLE FOR AND HEREBY WAIVE ANY AND ALL CLAIMS AND CAUSES OF ACTION WITH RESPECT TO ANY DAMAGE TO YOUR COMPUTER AND/OR INTERNET ACCESS, DOWNLOADING AND/ OR DISPLAYING, OR FOR ANY LOSS OF DATA THAT COULD RESULT FROM THE DOWNLOAD OF ANY SUCH INFORMATION OR MATERIAL.
-    NO ADVICE AND/OR INFORMATION, DESPITE WHETHER WRITTEN OR ORAL, THAT MAY BE OBTAINED BY YOU FROM iotoneai.site OR BY WAY OF OR FROM OUR SERVICES OR SOFTWARE SHALL CREATE ANY WARRANTY NOT EXPRESSLY STATED IN THE TERMS.
-    A SMALL PERCENTAGE OF SOME USERS MAY EXPERIENCE SOME DEGREE OF EPILEPTIC SEIZURE WHEN EXPOSED TO CERTAIN LIGHT PATTERNS OR BACKGROUNDS THAT MAY BE CONTAINED ON A COMPUTER SCREEN OR WHILE USING OUR SERVICES. CERTAIN CONDITIONS MAY INDUCE A PREVIOUSLY UNKNOWN CONDITION OR UNDETECTED EPILEPTIC SYMPTOM IN USERS WHO HAVE SHOWN NO HISTORY OF ANY PRIOR SEIZURE OR EPILEPSY. SHOULD YOU, ANYONE YOU KNOW OR ANYONE IN YOUR FAMILY HAVE AN EPILEPTIC CONDITION, PLEASE CONSULT A PHYSICIAN IF YOU EXPERIENCE ANY OF THE FOLLOWING SYMPTOMS WHILE USING OUR SERVICES: DIZZINESS,
+## 第10条　リンク
 
-ALTERED VISION, EYE OR MUSCLE TWITCHES, LOSS OF AWARENESS, DISORIENTATION, ANY INVOLUNTARY MOVEMENT, OR CONVULSIONS.
- 
-SECTION 13 – LIMITATION OF LIABILITY
+iotoneai.siteまたは第三者は、他のウェブサイトおよび／またはリソースへのリンクを提供することがあります。したがって、お客様は、当社がかかる外部サイトまたはリソースの利用可能性について責任を負わず、また、当該第三者のサイトもしくはリソース上の、またはそこから入手可能なコンテンツ、製品、広告その他の資料を推奨するものではなく、これらについて責任を負わないことを了承し、これに同意するものとします。さらに、お客様は、当該サイトもしくはリソース上で、またはこれらを通じて提供されるコンテンツ、商品もしくはサービスの利用またはこれらへの依拠に起因し、これにより生じ、もしくは生じたと主張され、またはこれに関連して生じた損害または損失について、iotoneai.siteが直接的にも間接的にも責任を負わないことを了承し、これに同意するものとします。
 
-YOU EXPLICITLY ACKNOWLEDGE, UNDERSTAND AND AGREE THAT iotoneai.site AND OUR SUBSIDIARIES, AFFILIATES, OFFICERS, EMPLOYEES, AGENTS, PARTNERS AND LICENSORS SHALL NOT BE LIABLE TO YOU FOR ANY PUNITIVE, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR EXEMPLARY DAMAGES, INCLUDING, BUT NOT LIMITED TO, DAMAGES WHICH MAY BE RELATED TO THE LOSS OF ANY PROFITS, GOODWILL, USE, DATA AND/OR OTHER INTANGIBLE LOSSES, EVEN THOUGH WE MAY HAVE BEEN ADVISED OF SUCH POSSIBILITY THAT SAID DAMAGES MAY OCCUR, AND RESULT FROM:
+## 第11条　財産権
 
-    THE USE OR INABILITY TO USE OUR SERVICE;
+お客様は、iotoneai.siteの本サービス、および当社の本サービスに関連して使用される必要不可欠なソフトウェア（以下「本ソフトウェア」といいます）に、適用される知的財産権その他の法令により保護される財産的かつ秘密の資料が含まれることを了承し、これに同意するものとします。さらに、お客様は、当社の本サービスにより、もしくはこれを通じて、または広告主により提示される広告または情報に含まれるコンテンツが、著作権、商標権、特許権その他の財産権および法令により保護されていることを了承し、これに同意するものとします。したがって、適用法令により明示的に許容される場合、またはiotoneai.siteもしくは該当するライセンサーにより許可された場合を除き、お客様は、iotoneai.siteの本サービス（例：コンテンツまたは本ソフトウェア）の全部または一部について、改変、修正、リース、賃貸、貸与、販売、頒布、送信、放送もしくは公の上演を行わず、および／またはこれらに基づく剽窃的な著作物を作成しないことに同意するものとします。
 
-    THE COST OF PROCURING SUBSTITUTE GOODS AND SERVICES;
+iotoneai.siteは、お客様に対し、単一のコンピュータ上で本ソフトウェアのオブジェクトコードを使用する個人的、譲渡不能かつ非独占的な権利および／またはライセンスを付与します。ただし、お客様は、第三者に対し、本ソフトウェアの複製、改変、修正、本ソフトウェアに基づく著作物の作成もしくは剽窃、リバースエンジニアリング、逆アセンブルその他ソースコードを探知もしくは識別しようとする行為、または本ソフトウェアに関する当該権利の販売、譲渡、再許諾、担保権の設定および／もしくはその他の移転を許してはならず、また今後も許さないことを条件とします。さらに、お客様は、いかなる方法、性質または形式においても本ソフトウェアを改変または変更しないこと、したがって、当社の本サービスへの不正なアクセスを得る目的を含むがこれに限られない目的で、本ソフトウェアの改変版を使用しないことに同意するものとします。最後に、お客様は、当社の本サービスにアクセスするためにiotoneai.siteが提供するインターフェース以外のいかなる手段によっても、当社の本サービスにアクセスせず、またはアクセスを試みないことに同意するものとします。
 
-    UNAUTHORIZED ACCESS TO OR THE ALTERATION OF YOUR TRANSMISSIONS AND/OR DATA;
+## 第12条　保証の否認
 
-    STATEMENTS OR CONDUCT OF ANY SUCH THIRD PARTY ON OUR SERVICE;
+お客様は、以下の事項を明示的に了承し、これに同意するものとします。
 
-    AND ANY OTHER MATTER WHICH MAY BE RELATED TO OUR SERVICE.
+- iotoneai.siteの本サービスおよび本ソフトウェアの利用は、お客様の単独の責任において行われるものとします。当社の本サービスおよび本ソフトウェアは、「現状有姿」および／または「提供可能な範囲」で提供されるものとします。iotoneai.siteならびに当社の子会社、関連会社、役員、従業員、代理人、パートナーおよびライセンサーは、権原、商品性、特定目的への適合性および権利の非侵害についての黙示の保証を含むがこれらに限られない、明示または黙示を問わずあらゆる種類の一切の保証を明示的に否認します。
+- iotoneai.siteならびに当社の子会社、役員、従業員、代理人、パートナーおよびライセンサーは、(i) iotoneai.siteの本サービスまたは本ソフトウェアがお客様の要求を満たすこと、(ii) iotoneai.siteの本サービスまたは本ソフトウェアが中断されず、適時に、安全に、または誤りなく提供されること、(iii) iotoneai.siteの本サービスまたは本ソフトウェアの利用により得られる結果が正確または信頼できるものであること、(iv) 当社の本サービスまたは本ソフトウェアを通じてお客様が購入または取得する製品、サービス、情報その他の資料の品質がお客様の期待を満たすこと、および (v) 本ソフトウェアに含まれる誤りが修正されることについて、いかなる保証も行いません。
+- iotoneai.siteの本サービスもしくは本ソフトウェアを通じてダウンロードその他の方法により取得された情報または資料へのアクセスは、お客様の単独の裁量および単独の責任において行われるものとし、したがって、お客様は、お客様のコンピュータおよび／もしくはインターネットアクセス、ダウンロードおよび／もしくは表示に対する損害、または当該情報もしくは資料のダウンロードにより生じうるデータの損失について単独で責任を負い、これらに関する一切の請求権および訴権を放棄するものとします。
+- お客様がiotoneai.siteから、または当社の本サービスもしくは本ソフトウェアを通じて、もしくはこれらから得た助言および／または情報は、書面によるか口頭によるかを問わず、本規約に明示的に記載されていない保証を生じさせるものではありません。
+- ごく一部の利用者は、コンピュータ画面に表示される、または当社の本サービスの利用中に表示される特定の光のパターンまたは背景にさらされた場合、ある程度のてんかん発作を起こすことがあります。特定の状況下では、発作またはてんかんの既往歴がない利用者においても、これまで知られていなかった症状または発見されていなかったてんかん症状が誘発されることがあります。お客様、お客様の知人またはご家族にてんかんの症状がある場合で、当社の本サービスの利用中に、めまい、視覚の変化、目または筋肉のけいれん、意識の喪失、見当識障害、不随意運動またはひきつけのいずれかの症状が生じたときは、医師にご相談ください。
 
- 
-SECTION 14 – RELEASE
+## 第13条　責任の制限
 
-In the event you have a dispute, you agree to release iotoneai.site (and its officers, directors, employees, agents, parent subsidiaries, affiliates, co-branders, partners and any other third parties) from claims, demands and damages (actual and consequential) of every kind and nature, known and unknown, suspected or unsuspected, disclosed and undisclosed, arising out of or in any way connected to such dispute.
- 
-SECTION 15 – NOTICE
+お客様は、iotoneai.siteならびに当社の子会社、関連会社、役員、従業員、代理人、パートナーおよびライセンサーが、利益、のれん、使用、データの喪失および／またはその他の無形の損失に関連する損害を含むがこれらに限られない、懲罰的損害、間接損害、付随的損害、特別損害、結果的損害または制裁的損害について、当社がかかる損害の発生の可能性について知らされていた場合であっても、お客様に対して責任を負わないことを明示的に了承し、理解し、これに同意するものとします。これは、以下に起因する損害を含みます。
 
-iotoneai.site may furnish you with notices, including those with regards to any changes to the Terms, including but not limited to email, regular mail, MMS or SMS, text messaging, postings on our website Services, or other reasonable means currently known or any which may be herein after developed. Any such notices may not be received if you violate any aspects of the Terms by accessing our Services in an unauthorized manner. Your acceptance of this Agreement constitutes your agreement that you are deemed to have received any and all
+- 当社のサービスの利用または利用不能
+- 代替の商品およびサービスの調達費用
+- お客様の送信内容および／またはデータへの不正なアクセスまたはその改変
+- 当社のサービス上における第三者の発言または行為
+- その他当社のサービスに関連するあらゆる事項
 
-notices that would have been delivered had you accessed our Services in an authorized manner.
- 
-SECTION 16 – INTELLECTUAL PROPERTY RIGHTS
+## 第14条　請求権の放棄
 
-You herein acknowledge, understand and agree that all of the iotoneai.site trademarks, copyright, trade name, service marks, and other iotoneai.site logos and any brand features, and/or product and service names are trademarks and as such, are and shall remain the property of iotoneai.site. You herein agree not to display and/or use in any manner the iotoneai.site logo or marks without obtaining iotoneai.site’s prior written consent.
+紛争が生じた場合、お客様は、当該紛争に起因し、またはいかなる形であれこれに関連する、既知および未知、予期されたものおよび予期されないもの、開示されたものおよび開示されていないものを問わず、あらゆる種類および性質の請求、要求および損害（現実の損害および結果的損害）について、iotoneai.site（ならびにその役員、取締役、従業員、代理人、親会社、子会社、関連会社、共同ブランド提供者、パートナーその他の第三者）を免責することに同意するものとします。
 
-iotoneai.site will always respect the intellectual property of others, and we ask that all of our users do the same. With regards to appropriate circumstances and at its sole discretion, iotoneai.site may disable and/or terminate the accounts of any user who violates our Terms and/or infringes the rights of others. If you feel that your work has been duplicated in such a way that would constitute copyright infringement, or if you believe your intellectual property rights have been otherwise violated, you should provide to us the following information:
+## 第15条　通知
 
-    The electronic or the physical signature of the individual that is authorized on behalf of the owner of the copyright or other intellectual property interest;
-    A description of the copyrighted work or other intellectual property that you believe has been infringed upon;
-    A description of the location of the site which you allege has been infringing upon your work;
-    Your physical address, telephone number, and email address;
-    A statement, in which you state that the alleged and disputed use of your work is not authorized by the copyright owner, its agents or the law;
-    And finally, a statement, made under penalty of perjury, that the aforementioned information in your notice is truthful and accurate, and that you are the copyright or intellectual property owner, representative or agent authorized to act on the copyright or intellectual property owner’s behalf.
+iotoneai.siteは、電子メール、通常郵便、MMSもしくはSMS、テキストメッセージ、当社のウェブサイトの本サービス上での掲載、または現在知られている、もしくは今後開発されるその他の合理的な手段を含むがこれらに限られない方法により、本規約の変更に関する通知を含む通知をお客様に行うことがあります。お客様が無許可の方法で当社の本サービスにアクセスすることにより本規約のいずれかの点に違反した場合、当該通知を受け取れないことがあります。お客様が本契約を承諾することにより、お客様が許可された方法で当社の本サービスにアクセスしていたならば配信されたであろうすべての通知を受領したものとみなされることに同意したことになります。
 
-The iotoneai.site agent for notice of claims of copyright or other intellectual property infringement can be contacted as follows:
+## 第16条　知的財産権
 
-Mailing Address:
+お客様は、iotoneai.siteのすべての商標、著作権、商号、サービスマーク、その他のiotoneai.siteのロゴおよびブランドの特徴、ならびに／または製品名およびサービス名は商標であり、したがって、iotoneai.siteの財産であり、今後もその財産であり続けることを了承し、理解し、これに同意するものとします。お客様は、iotoneai.siteの書面による事前の同意を得ることなく、いかなる方法によってもiotoneai.siteのロゴまたはマークを表示および／または使用しないことに同意するものとします。
+
+iotoneai.siteは常に他者の知的財産を尊重し、当社はすべての利用者にも同様にすることを求めます。iotoneai.siteは、適切な状況において、その単独の裁量により、本規約に違反し、および／または他者の権利を侵害した利用者のアカウントを無効化および／または終了することがあります。お客様の著作物が著作権侵害を構成するような方法で複製されたと思われる場合、またはお客様の知的財産権がその他の方法で侵害されたと思われる場合は、以下の情報を当社にご提供ください。
+
+- 著作権その他の知的財産権の権利者を代理する権限を有する者の電子署名または自筆署名
+- 侵害されたと思われる著作物その他の知的財産の説明
+- お客様の著作物を侵害していると主張するサイト上の箇所の説明
+- お客様の住所、電話番号および電子メールアドレス
+- 申し立てられた係争中のお客様の著作物の使用が、著作権者、その代理人または法令により許可されていない旨の陳述
+- 最後に、上記の通知内の情報が真実かつ正確であり、お客様が著作権もしくは知的財産権の権利者、または著作権もしくは知的財産権の権利者を代理して行動する権限を有する代表者もしくは代理人であることを、偽証罪の制裁の下で行う陳述
+
+著作権その他の知的財産権の侵害の申立てに関するiotoneai.siteの通知受領代理人への連絡先は、以下のとおりです。
+
+郵送先：
 IoTone Japan
-Attn: Copyright Agent
+著作権担当者宛
 〒{{< param contact.zipcode >}}&nbsp;&nbsp;{{< param contact.shortaddress >}}
 
 TEL: {{< param contact.phone >}}
 E-Mail: {{< param contact.email >}}
 
-SECTION 17 – ENTIRE AGREEMENT
+## 第17条　完全合意
 
-This Agreement constitutes the entire agreement between you and iotoneai.site and shall govern the use of our Services, superseding any prior version of this Agreement between you and us with respect to iotoneai.site Services. You may also be subject to additional terms and conditions that may apply when you use or purchase certain other iotoneai.site Services, affiliate Services, third-party content or third-party software.
- 
-SECTION 18 – CHOICE OF LAW AND FORUM
+本契約は、お客様とiotoneai.siteとの間の完全な合意を構成し、当社の本サービスの利用を規律するものであり、iotoneai.siteの本サービスに関するお客様と当社との間の本契約の従前の版に優先します。また、お客様が特定の他のiotoneai.siteの本サービス、関連会社のサービス、第三者のコンテンツまたは第三者のソフトウェアを利用または購入する際には、追加の条件が適用される場合があります。
 
-It is at the mutual agreement of both you and iotoneai.site with regard to the Agreement that the relationship between the parties shall be governed by the laws of the Fukuoka Prefecture without regard to its conflict of law provisions and that any and all claims, causes of action and/or disputes, arising out of or relating to the Agreement, or the relationship between you and iotoneai.site, shall be filed within the courts having jurisdiction within the Prefecture of Fukuoka. You and iotoneai.site agree to submit to the jurisdiction of the courts as previously mentioned, and agree to waive any and all objections to the exercise of jurisdiction over the parties by such courts and to venue in such courts.
- 
-SECTION 19 – WAIVER AND SEVERABILITY OF TERMS
+## 第18条　準拠法および管轄裁判所
 
-At any time, should iotoneai.site fail to exercise or enforce any right or provision of the Agreement, such failure shall not constitute a waiver of such right or provision. If any provision of this Agreement is found by a court of competent jurisdiction to be invalid, the parties nevertheless agree that the court should endeavor to give effect to the parties’ intentions as reflected in the provision, and the other provisions of the Agreement remain in full force and effect.
- 
-SECTION 20 – NO RIGHT OF SURVIVORSHIP NON- TRANSFERABILITY
+本契約に関し、お客様およびiotoneai.siteは、当事者間の関係が、抵触法の規定にかかわらず福岡県の法律に準拠すること、ならびに本契約またはお客様とiotoneai.siteとの関係に起因し、または関連する一切の請求、訴訟原因および／または紛争は、福岡県内において管轄権を有する裁判所に提起されることについて、相互に合意します。お客様およびiotoneai.siteは、前述の裁判所の管轄に服することに同意し、当該裁判所が当事者に対して管轄権を行使することおよび当該裁判所を裁判地とすることに対する一切の異議を放棄することに同意します。
 
-You acknowledge, understand and agree that your account is non-transferable and any rights to your ID and/or contents within your account shall terminate upon your death. Upon receipt of a copy of a death certificate, your account may be terminated and all contents therein permanently deleted.
-SECTION 21 – STATUTE OF LIMITATIONS
+## 第19条　権利不放棄および分離可能性
 
-You acknowledge, understand and agree that regardless of any statute or law to the contrary, any claim or action arising out of or related to the use of our Services or the Agreement must be filed within 3 year(s) after said claim or cause of action arose or shall be forever barred.
- 
-SECTION 22 – VIOLATIONS
+iotoneai.siteが本契約のいずれかの権利または規定を行使または執行しなかった場合であっても、いかなる時点においても、それは当該権利または規定の放棄を構成するものではありません。本契約のいずれかの規定が管轄権を有する裁判所により無効と判断された場合であっても、両当事者は、当該裁判所が当該規定に反映された両当事者の意図を実現するよう努めるべきであることに合意し、本契約のその他の規定は引き続き完全な効力を有します。
 
-Please report any and all violations of this Agreement to iotoneai.site as follows: Mailing Address:
+## 第20条　承継権の不存在、譲渡禁止
+
+お客様は、お客様のアカウントが譲渡不能であり、お客様のIDおよび／またはアカウント内のコンテンツに関する一切の権利がお客様の死亡により消滅することを了承し、理解し、これに同意するものとします。死亡証明書の写しを受領した場合、お客様のアカウントは終了され、その中のすべてのコンテンツは完全に削除されることがあります。
+
+## 第21条　出訴期限
+
+お客様は、これに反するいかなる法令にもかかわらず、当社の本サービスの利用または本契約に起因し、または関連する一切の請求または訴訟は、当該請求または訴訟原因が生じてから3年以内に提起しなければならず、その期間を経過した場合には永久に提起できなくなることを了承し、理解し、これに同意するものとします。
+
+## 第22条　違反行為の報告
+
+本契約へのあらゆる違反行為は、以下の宛先までiotoneai.siteにご報告ください。郵送先：
 
 IoTone Japan
 
@@ -264,17 +255,17 @@ IoTone Japan
 
 TEL: {{< param contact.phone >}}
 E-Mail: {{< param contact.email >}}
- 
-SECTION 23 – GOVERNMENT REQUESTS
 
-In order to cooperate with governmental requests, subpoenas or court orders, to protect our systems, or to ensure the integrity and operation of our business and systems, we may access and disclose any information we consider necessary or appropriate, including and without limitation, your information, IP address, and usage history. Our right to disclose any such information is governed by the terms of our Privacy Policy.
- 
-SECTION 24 – FOREIGN ACCESS OF SITE
+## 第23条　政府機関からの要請
 
-The Site is controlled, operated and administered by IoTone Japan from our offices within the USA. If you access the Site from a location outside the USA, you are responsible for compliance with all local laws. You agree that you will not use IoTone Japan’s content accessed through the Site in any country or in any manner prohibited by any applicable laws, restrictions or regulations.
- 
-SECTION 25 – ERRORS, INACCURACIES AND OMISSIONS
+政府機関からの要請、召喚状もしくは裁判所の命令に協力するため、当社のシステムを保護するため、または当社の事業およびシステムの完全性および運用を確保するため、当社は、お客様の情報、IPアドレスおよび利用履歴を含むがこれらに限られない、当社が必要または適切と考える情報にアクセスし、これを開示することがあります。当該情報を開示する当社の権利は、当社のプライバシーポリシーの条件に従います。
 
-Occasionally there may be information on our Site that contains typographical errors, inaccuracies or omissions that may relate to product descriptions, pricing, promotions, offers, product shipping charges, transit times and availability. We reserve the right to correct any errors, inaccuracies or omissions, and to change or update information or cancel orders if any information on the Site or on any related Site is inaccurate at any time without prior notice (including after you have submitted your order).
+## 第24条　海外からの本サイトへのアクセス
 
-We undertake no obligation to update, amend or clarify information on the Site or on any related Site, including without limitation, pricing information, except as required by law. No specified update or refresh date applied on the Site or on any related Site, should be taken to indicate that all information on the Site or on any related Site has been modified or updated.
+本サイトは、IoTone Japanにより、米国内の当社事務所から管理、運営および運用されています。お客様が米国外の場所から本サイトにアクセスする場合、お客様は、すべての現地の法令を遵守する責任を負います。お客様は、本サイトを通じてアクセスしたIoTone Japanのコンテンツを、適用される法令、制限または規則により禁止されている国において、または禁止されている方法により使用しないことに同意するものとします。
+
+## 第25条　誤り、不正確な記載および脱漏
+
+本サイト上の情報には、製品の説明、価格、プロモーション、特典、製品の配送料、配送期間および在庫状況に関して、誤字、不正確な記載または脱漏が含まれている場合があります。当社は、本サイトまたは関連するサイト上の情報が不正確である場合には、いつでも事前の通知なく（お客様が注文を送信した後を含みます）、誤り、不正確な記載または脱漏を訂正し、情報を変更もしくは更新し、または注文を取り消す権利を留保します。
+
+当社は、法令により要求される場合を除き、価格情報を含むがこれに限られない、本サイトまたは関連するサイト上の情報を更新、修正または明確化する義務を負いません。本サイトまたは関連するサイト上に記載された特定の更新日または改訂日は、本サイトまたは関連するサイト上のすべての情報が変更または更新されたことを示すものと解釈されるべきではありません。

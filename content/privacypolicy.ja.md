@@ -1,91 +1,79 @@
 ---
-title: "Privacy Policy"
+title: "プライバシーポリシー"
+subtitle: "個人情報の保護に関する法律に基づく、IoTone Japanの個人情報の取扱いについて。"
 date: 2023-10-10T12:00:00+09:00
+updated: 2026-12-10
 draft: false
 ---
 
+*最終更新日：2026年12月10日*
 
-Last updated: Jan 28, 2025
+株式会社IoTone Japan（以下「当社」）は、個人情報の保護に関する法律（以下「個人情報保護法」）および本ポリシーに従って、個人情報を取り扱います。
 
-# IoTone Japan Privacy Policy
+## 1. 適用範囲
 
-## Services
+本ポリシーは、本ウェブサイト、当社へのお問い合わせ、お客様・パートナーとの取引、および当社が主催するイベントに適用されます。
 
-IoTone Japan Inc. (referred to as IoTone Japan, operating under the brand IoToneAI) offers a suite of social media management tools. These tools are offered as services for managing and analyzing social media feeds. As such, all data received via social networks (Twitter, Facebook, etc.) will additionally be subject to the terms and conditions and privacy policies of the social networks. Social networks will have their own policies for data collection and data retention which should be reviewed by users of IoTone Japan services.
+当社のアプリには、それぞれ個別のプライバシーポリシーがあり、各アプリにおけるデータの取扱いを説明しています。各アプリについては個別のポリシーが優先します。アプリのストア掲載ページまたは製品サイトからご覧いただけます（例：[Meshmore XR](https://meshmore-xr-www.pages.dev/privacy/)）。当社のアプリは、できる限りデータをお客様の端末内に留める設計になっています。
 
-IoTone Japan services operated under the IoToneAI brand are intended for use by individuals above the age of 18 for business or research purposes.
+## 2. 取得する情報
 
+- **お問い合わせ。** お問い合わせフォームをご利用の場合、お名前、メールアドレス、メッセージ、送信日時を取得します。メールやお電話の場合は、お送りいただいた内容と連絡先を取得します。
+- **取引先の情報。** 当社と取引のある方のお名前、会社名、役職、連絡先、および取引の記録（契約書、請求書、やり取り）。
+- **イベント。** 当社が主催するイベントへの申込みや参加の際にご提供いただく、お名前、所属、メールアドレスなどの情報。
+- **ウェブサイト。** 本サイトの閲覧時、サイトの配信と保護のため、ホスティング事業者がIPアドレス、ブラウザの種類、閲覧したページなどの技術的な情報を受け取ります。本サイトはGoogle Fontsからフォントを読み込むため、お使いのブラウザはGoogleにも接続します。**本サイトでは、アクセス解析、広告、トラッキングのためのCookieは使用していません。**
 
-## Data Collection
+## 3. 利用目的
 
-IoTone Japan collects the following data:
+- お問い合わせへの回答、およびご依頼いただいたサービスの提供
+- 契約の履行、請求、経理
+- イベントの運営、および参加者へのご連絡
+- 当社の製品・サービス・イベントのご案内（ご同意いただいた場合、または既に取引関係がある場合。いつでも停止を申し出ることができます）
+- 当社のウェブサイトおよびシステムの安全確保
+- 法令上の義務の履行
 
+ご本人の同意がある場合または法令で認められる場合を除き、上記の目的以外には利用しません。
 
-### Services
+**当社は個人情報を販売しません。また、AIモデルの学習に個人情報を利用しません。**
 
-As part of use of IoTone Japan IoToneAI services, the following information is collected:
+## 4. 第三者提供と委託
 
+法令に基づく場合を除き、ご本人の同意なく個人情報を第三者に提供することはありません。
 
-Account information:
-Account contact info.
-Account Payment / Billing info
-Services subscribed to.
-Content:
-Social network content collected as part of the services subscribed to (feeds and data related to personal and 3rd party user timelines).
-Logs, usage, and support data:
-Log data related to the service utilization used primarily to support operational reliability and security auditing
-Usage data and analytics, which may include the frequency of login, and the different types of activity undertaken by users.
-Interactions with support
-Information Use
+当社は、ウェブサイトのホスティング、フォームの処理、データの保管、メールなどの業務を外部の事業者に委託しています。委託先は当社のためにのみ個人情報を取り扱い、当社は個人情報保護法に従って委託先を監督します。お問い合わせフォームの内容は、データベースサービスのGristに保管しています。
 
-### Description of information use:
+## 5. 外国にある第三者への提供
 
-No information is sold to 3rd parties
-No information is used to build AI (I.e. Training deep learning models) intended to harness data collected by a customer and used in another context for other services offered by IoTone Japan
-No information collected by the account holder is resold or given to a 3rd party individual, company or government unless required by US or EU Law.
-Data will be retained and used for and on behalf of the account holder
+委託先の一部は、米国を含む日本国外でデータを保管・処理しています。当社は、適切な安全管理措置を講じている事業者を選定しています。ご請求があれば、個人情報保護法に従い、委託先、所在国、その国の個人情報保護制度、および委託先が講じている措置についてお知らせします。
 
-### International Data Transfers
+## 6. 保存期間
 
-Under the General Data Protection Regulation (GDPR) and other data protection laws, customer data may only be transferred from between the customer’s local region to other regions if certain requirements are met. For instance, under the GDPR, account holder information may be transferred from the European Economic Area (EEA) to outside the EEA if adequate data protections are in place. Additionally, IoTone Japan uses third-party service providers, such as managed hosting providers, credit card processors, and technology partners to provide the software, networking, infrastructure and other services required to operate the Services. These third-party providers may process or store personal data on servers outside of the EEA and Switzerland, including in the US. The service provider’s registration in the EU-US Privacy Shield and Swiss-US Privacy Shield (if sent to the US), and/or standard contractual clauses (if sent to the US or onward to other countries) to ensure that information about you is lawfully transferred under EU law. Additionally, 3rd party social networks operate in various locations around the world according to their own terms and privacy policies.Under the General Data Protection Regulation (GDPR) and other data protection laws, customer data may only be transferred from between the customer’s local region to other regions if certain requirements are met. For instance, under the GDPR, account holder information may be transferred from the European Economic Area (EEA) to outside the EEA if adequate data protections are in place. Additionally, IoTone Japan uses third-party service providers, such as managed hosting providers, credit card processors, and technology partners to provide the software, networking, infrastructure and other services required to operate the Services. These third-party providers may process or store personal data on servers outside of the EEA and Switzerland, including in the US. The service provider’s registration in the EU-US Privacy Shield and Swiss-US Privacy Shield (if sent to the US), and/or standard contractual clauses (if sent to the US or onward to other countries) to ensure that information about you is lawfully transferred under EU law. Additionally, 3rd party social networks operate in various locations around the world according to their own terms and privacy policies.
+個人情報は、上記の利用目的に必要な期間、または税務・会計記録など法令で定められた期間に限り保存し、その後は削除または匿名化します。
 
+## 7. 安全管理措置
 
-### Data Retention
+当社は、アクセス制御、通信の暗号化、取り扱う者の限定など、組織的・人的・物理的・技術的な安全管理措置を講じて個人情報を保護します。
 
-In general, IoTone Japan only retains data marked for retention by the customer. Services focused on social network archival and analytics will be retained on behalf of the account holder. Services with the intent of removal of social network content will not be retained, only the record of removal of content.
+## 8. 開示等のご請求
 
+当社が保有するご本人の個人情報について、開示、訂正、追加、削除、利用停止、第三者提供の停止、および第三者提供記録の開示を請求することができます。下記の窓口までご連絡ください。ご本人であることを確認したうえで、遅滞なく対応します。
 
-### GDPR and UK data protection laws
+欧州経済領域（EEA）または英国にお住まいの方は、GDPRおよび英国のデータ保護法に基づく権利（異議申立権、所在地のデータ保護当局への苦情申立権を含む）も有します。
 
-Depending on the situation and the type of data involved, IoTone Japan may act as a data controller or a data processor.
+## 9. お子様の個人情報
 
+本ウェブサイトおよび当社のサービスは、成人および事業者を対象としています。16歳未満のお子様の個人情報を、保護者の同意なく意図的に取得することはありません。
 
-### IoTone Japan as a data controller
+## 10. 本ポリシーの変更
 
-IoTone Japan Inc. acts as a data controller when the company is:
-Collecting information from an account holder to set up and administer services
-Monitoring usage information on our website;
-Managing account holder contact and other related information to send marketing, Services, and other communications to the account holder;
-Responding to a support or general inquiry
+サービスや法令の変更に応じて、本ポリシーを改定することがあります。改定後のポリシーは日付を更新して本ページに掲載し、重要な変更は本ウェブサイト上でお知らせします。
 
-## Legal bases for processing when IoTone Japan is a data controller
+## 11. お問い合わせ窓口
 
-The legal bases for processing information about you include:
-Account holder consent . Where we rely on your consent to process personal data, you have the right to withdraw your consent at any time. Consent is automatically withdrawn when the account holder cancels service.
-
-It is necessary to perform a contract .
-Legitimate interest
-In some cases, IoTone Japan may have a legal obligation to process your personal data to comply with relevant laws; or processing is necessary to protect your vital interests or those of another person.
-
-### Changes to this Privacy Policy
-
-IoTone Japan, Inc may make changes to this privacy policy at any time to reflect updates to Services, applicable laws, and other factors. IoTone Japan will include a prominent notice on this website and/or our Services if/whenany material changes occur.
-
-
-## Privacy Policy Inquiries
-
-Email our Privacy team and Privacy Officer/Data Protection Officer; or send a letter to: IoTone Japan Inc. 
-
-〒{{< param contact.zipcode >}}&nbsp;&nbsp;{{< param contact.shortaddress >}}
-TEL: {{< param contact.phone >}}
-E-Mail: {{< param contact.email >}}
+| | |
+|---|---|
+| 事業者名 | 株式会社IoTone Japan |
+| 代表者 | David J Kordsmeier |
+| 所在地 | 〒{{< param contact.zipcode >}} {{< param contact.shortaddress >}} |
+| 電話 | {{< param contact.phone >}} |
+| メール | {{< param contact.email >}} |

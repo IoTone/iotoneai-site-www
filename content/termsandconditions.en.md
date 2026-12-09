@@ -40,11 +40,11 @@ A breach or violation of any of the Terms will result in an immediate terminatio
 
 We have the right, but not the obligation, to take any of the following actions in our sole discretion at any time and for any reason without giving you any prior notice:
 
-    Restrict, suspend or terminate your access to all or any part of our Site;
-    Change, suspend or discontinue all or any part of our products or Site;
-    Refuse, move, or remove any content that is available on all or any part of our Site;
-    Deactivate or delete your accounts;
-    Establish general practices and limits concerning use of our Site.
+- Restrict, suspend or terminate your access to all or any part of our Site;
+- Change, suspend or discontinue all or any part of our products or Site;
+- Refuse, move, or remove any content that is available on all or any part of our Site;
+- Deactivate or delete your accounts;
+- Establish general practices and limits concerning use of our Site.
 
 You agree that we will not be liable to you or any third party for taking any of these actions.
 
@@ -64,8 +64,8 @@ When you create an account, you will provide a unique username and email. We wil
 
 Furthermore, the registering party hereby acknowledges, understands and agrees to:
 
-    furnish factual, correct, current and complete information with regards to yourself as may be requested by the data registration process, and
-    maintain and promptly update your registration and profile information in an effort to maintain accuracy and completeness at all times.
+- furnish factual, correct, current and complete information with regards to yourself as may be requested by the data registration process, and
+- maintain and promptly update your registration and profile information in an effort to maintain accuracy and completeness at all times.
 
 If anyone knowingly provides any information of a false, untrue, inaccurate or incomplete nature, iotoneai.site will have sufficient grounds and rights to suspend or terminate the member in violation of this aspect of the Agreement, and as such refuse any and all current or future use of iotoneai.site Services, or any portion thereof.
  
@@ -75,62 +75,62 @@ As a user or member of the Site, you herein acknowledge, understand and agree th
 
 Furthermore, you herein agree not to make use of iotoneai.site’s Services for the purpose of:
 
-    uploading, posting, emailing, transmitting, or otherwise making available any content that shall be deemed unlawful, harmful, threatening, abusive, harassing, tortious, defamatory, vulgar, obscene, libelous, or invasive of another’s privacy or which is hateful, and/or racially, ethnically, or otherwise objectionable;
-    causing harm to minors in any manner whatsoever;
-    impersonating any individual or entity, including, but not limited to, any IoTone Japan officials, forum leaders, guides or hosts or falsely stating or otherwise misrepresenting any affiliation with an individual or entity;
-    forging captions, headings or titles or otherwise offering any content that you personally have no right to pursuant to any law nor having any contractual or fiduciary relationship with;
-    uploading, posting, emailing, transmitting or otherwise offering any such content that may infringe upon any patent, copyright, trademark, or any other proprietary or intellectual rights of any other party;
-    uploading, posting, emailing, transmitting or otherwise offering any content that you do not personally have any right to offer pursuant to any law or in accordance with any contractual or fiduciary relationship;
-    uploading, posting, emailing, transmitting, or otherwise offering any unsolicited or unauthorized advertising, promotional flyers, “junk mail,” “spam,” or any other form of solicitation, except in any such areas that may have been designated for such purpose;
-    uploading, posting, emailing, transmitting, or otherwise offering any source that may contain a software virus or other computer code, any files and/or programs which
+- uploading, posting, emailing, transmitting, or otherwise making available any content that shall be deemed unlawful, harmful, threatening, abusive, harassing, tortious, defamatory, vulgar, obscene, libelous, or invasive of another’s privacy or which is hateful, and/or racially, ethnically, or otherwise objectionable;
+- causing harm to minors in any manner whatsoever;
+- impersonating any individual or entity, including, but not limited to, any IoTone Japan officials, forum leaders, guides or hosts or falsely stating or otherwise misrepresenting any affiliation with an individual or entity;
+- forging captions, headings or titles or otherwise offering any content that you personally have no right to pursuant to any law nor having any contractual or fiduciary relationship with;
+- uploading, posting, emailing, transmitting or otherwise offering any such content that may infringe upon any patent, copyright, trademark, or any other proprietary or intellectual rights of any other party;
+- uploading, posting, emailing, transmitting or otherwise offering any content that you do not personally have any right to offer pursuant to any law or in accordance with any contractual or fiduciary relationship;
+- uploading, posting, emailing, transmitting, or otherwise offering any unsolicited or unauthorized advertising, promotional flyers, “junk mail,” “spam,” or any other form of solicitation, except in any such areas that may have been designated for such purpose;
+- uploading, posting, emailing, transmitting, or otherwise offering any source that may contain a software virus or other computer code, any files and/or programs which
 
 have been designed to interfere, destroy and/or limit the operation of any computer software, hardware, or telecommunication equipment;
 
-    disrupting the normal flow of communication, or otherwise acting in any manner that would negatively affect other users’ ability to participate in any real time interactions;
-    interfering with or disrupting any iotoneai.site Services, servers and/or networks that may be connected or related to our website, including, but not limited to, the use of any device software and/or routine to bypass the robot exclusion headers;
-    intentionally or unintentionally violating any local, state, federal, national or international law, including, but not limited to, rules, guidelines, and/or regulations decreed by the U.S. Securities and Exchange Commission, in addition to any rules of any nation or other securities exchange, that would include without limitation, the New York Stock Exchange, the American Stock Exchange, or the NASDAQ, and any regulations having the force of law;
-    providing informational support or resources, concealing and/or disguising the character, location, and or source to any organization delegated by the United States government as a “foreign terrorist organization” in accordance to Section 219 of the Immigration Nationality Act;
-    “stalking” or with the intent to otherwise harass another individual; and/or
-    collecting or storing of any personal data relating to any other member or user in connection with the prohibited conduct and/or activities which have been set forth in the aforementioned paragraphs.
+- disrupting the normal flow of communication, or otherwise acting in any manner that would negatively affect other users’ ability to participate in any real time interactions;
+- interfering with or disrupting any iotoneai.site Services, servers and/or networks that may be connected or related to our website, including, but not limited to, the use of any device software and/or routine to bypass the robot exclusion headers;
+- intentionally or unintentionally violating any local, state, federal, national or international law, including, but not limited to, rules, guidelines, and/or regulations decreed by the U.S. Securities and Exchange Commission, in addition to any rules of any nation or other securities exchange, that would include without limitation, the New York Stock Exchange, the American Stock Exchange, or the NASDAQ, and any regulations having the force of law;
+- providing informational support or resources, concealing and/or disguising the character, location, and or source to any organization delegated by the United States government as a “foreign terrorist organization” in accordance to Section 219 of the Immigration Nationality Act;
+- “stalking” or with the intent to otherwise harass another individual; and/or
+- collecting or storing of any personal data relating to any other member or user in connection with the prohibited conduct and/or activities which have been set forth in the aforementioned paragraphs.
 
 iotoneai.site herein reserves the right to pre-screen, refuse and/or delete any content currently available through our Services. In addition, we reserve the right to remove and/or delete any such content that would violate the Terms or which would otherwise be considered offensive to other visitors, users and/or members.
 
 iotoneai.site herein reserves the right to access, preserve and/or disclose member account information and/or content if it is requested to do so by law or in good faith belief that any such action is deemed reasonably necessary for:
 
-    compliance with any legal process;
-    enforcement of the Terms;
-    responding to any claim that therein contained content is in violation of the rights of any third party;
-    responding to requests for customer service; or
-    protecting the rights, property or the personal safety of iotoneai.site, its visitors, users and members, including the general public.
+- compliance with any legal process;
+- enforcement of the Terms;
+- responding to any claim that therein contained content is in violation of the rights of any third party;
+- responding to requests for customer service; or
+- protecting the rights, property or the personal safety of iotoneai.site, its visitors, users and members, including the general public.
 
 iotoneai.site herein reserves the right to include the use of security components that may permit digital information or material to be protected, and that such use of information and/or material is subject to usage guidelines and regulations established by iotoneai.site or any other content providers supplying content services to iotoneai.site. You are hereby prohibited from making any attempt to override or circumvent any of the embedded usage rules in our Services. Furthermore, unauthorized reproduction, publication, distribution, or exhibition of any information or materials supplied by our Services, despite whether done so in whole or in part, is expressly prohibited.
 SECTION 4 – GLOBAL USE; EXPORT/IMPORT COMPLIANCE
 
 Due to the global nature of the internet, through the use of our network you hereby agree to comply with all local rules relating to online conduct and that which is considered acceptable content. Uploading, posting and/or transferring of software, technology and other technical data may be subject to the export and import laws of the United States and possibly other countries. Through the use of our network, you thus agree to comply with all applicable export and import laws, statutes and regulations, including, but not limited to, the Export Administration Regulations (http://www.access.gpo.gov/bis/ear/ear_data.html), as well as the sanctions control program of the United States (http://www.treasury.gov/resource-center/ sanctions/Programs/Pages/Programs.aspx). Furthermore, you state and pledge that you:
 
-    are not on the list of prohibited individuals which may be identified on any government export exclusion report (http://www.bis.doc.gov/ complianceandenforcement/liststocheck.htm) nor a member of any other government which may be part of an export-prohibited country identified in applicable export and import laws and regulations;
-    agree not to transfer any software, technology or any other technical data through the use of our network Services to any export-prohibited country;
-    agree not to use our website network Services for any military, nuclear, missile, chemical or biological weaponry end uses that would be a violation of the U.S. export laws; and
-    agree not to post, transfer nor upload any software, technology or any other technical data which would be in violation of the U.S. or other applicable export and/or import laws.
+- are not on the list of prohibited individuals which may be identified on any government export exclusion report (http://www.bis.doc.gov/ complianceandenforcement/liststocheck.htm) nor a member of any other government which may be part of an export-prohibited country identified in applicable export and import laws and regulations;
+- agree not to transfer any software, technology or any other technical data through the use of our network Services to any export-prohibited country;
+- agree not to use our website network Services for any military, nuclear, missile, chemical or biological weaponry end uses that would be a violation of the U.S. export laws; and
+- agree not to post, transfer nor upload any software, technology or any other technical data which would be in violation of the U.S. or other applicable export and/or import laws.
 
 SECTION 5 – SUBMITTED CONTENT
 
 iotoneai.site shall not lay claim to ownership of any content submitted by any visitor, member, or user, nor make such content available for inclusion on our website Services. Therefore, you hereby grant and allow for iotoneai.site the below listed worldwide, royalty- free and non-exclusive licenses, as applicable:
 
-    The content submitted or made available for inclusion on the publicly accessible areas of iotoneai.site’s Sites, the license provided to permit to use, distribute, reproduce, modify, adapt, publicly perform and/or publicly display said Content on our network Services is for the sole purpose of providing and promoting the specific area to which this content was placed and/or made available for viewing. This license shall be available so long as you are a member of iotoneai.site’s sites, and shall terminate at such time when you elect to discontinue your membership.
-    Photos, audio, video and/or graphics submitted or made available for inclusion on the publicly accessible areas of iotoneai.site’s sites, the license provided to permit to use, distribute, reproduce, modify, adapt, publicly perform and/or publicly display said Content on our network Services are for the sole purpose of providing and promoting the specific area in which this content was placed and/or made available for viewing. This license shall be available so long as you are a member of iotoneai.site’s sites and shall terminate at such time when you elect to discontinue your membership.
-    For any other content submitted or made available for inclusion on the publicly accessible areas of iotoneai.site’s sites, the continuous, binding and completely sub- licensable license which is meant to permit to use, distribute, reproduce, modify, adapt, publish, translate, publicly perform and/or publicly display said content, whether in whole or in part, and the incorporation of any such Content into other works in any arrangement or medium current used or later developed.
+- The content submitted or made available for inclusion on the publicly accessible areas of iotoneai.site’s Sites, the license provided to permit to use, distribute, reproduce, modify, adapt, publicly perform and/or publicly display said Content on our network Services is for the sole purpose of providing and promoting the specific area to which this content was placed and/or made available for viewing. This license shall be available so long as you are a member of iotoneai.site’s sites, and shall terminate at such time when you elect to discontinue your membership.
+- Photos, audio, video and/or graphics submitted or made available for inclusion on the publicly accessible areas of iotoneai.site’s sites, the license provided to permit to use, distribute, reproduce, modify, adapt, publicly perform and/or publicly display said Content on our network Services are for the sole purpose of providing and promoting the specific area in which this content was placed and/or made available for viewing. This license shall be available so long as you are a member of iotoneai.site’s sites and shall terminate at such time when you elect to discontinue your membership.
+- For any other content submitted or made available for inclusion on the publicly accessible areas of iotoneai.site’s sites, the continuous, binding and completely sub- licensable license which is meant to permit to use, distribute, reproduce, modify, adapt, publish, translate, publicly perform and/or publicly display said content, whether in whole or in part, and the incorporation of any such Content into other works in any arrangement or medium current used or later developed.
 
 Those areas which may be deemed “publicly accessible” areas of iotoneai.site’s Sites are those such areas of our network properties which are meant to be available to the general public, and which would include message boards and groups that are openly available to both users and members. However, those areas which are not open to the public, and thus available to members only, would include our mail system and instant messaging.
 CONTRIBUTIONS TO COMPANY WEBSITE
 
 iotoneai.site may provide an area for our user and members to contribute feedback to our website. When you submit ideas, documents, suggestions and/or proposals (“Contributions“) to our site, you acknowledge and agree that:
 
-    your contributions do not contain any type of confidential or proprietary information;
-    IoTone Japan shall not be liable or under any obligation to ensure or maintain confidentiality, expressed or implied, related to any Contributions;
-    IoTone Japan shall be entitled to make use of and/or disclose any such Contributions in any such manner as they may see fit;
-    the contributor’s Contributions shall automatically become the sole property of IoTone Japan; and
-    IoTone Japan is under no obligation to either compensate or provide any form of reimbursement in any manner or nature.
+- your contributions do not contain any type of confidential or proprietary information;
+- IoTone Japan shall not be liable or under any obligation to ensure or maintain confidentiality, expressed or implied, related to any Contributions;
+- IoTone Japan shall be entitled to make use of and/or disclose any such Contributions in any such manner as they may see fit;
+- the contributor’s Contributions shall automatically become the sole property of IoTone Japan; and
+- IoTone Japan is under no obligation to either compensate or provide any form of reimbursement in any manner or nature.
 
 SECTION 6 – INDEMNITY
 
@@ -147,21 +147,21 @@ As a member of iotoneai.site, you may cancel or terminate your account, associat
 
 As a member, you agree that iotoneai.site may, without any prior written notice, immediately suspend, terminate, discontinue and/or limit your account, any email associated with your account, and access to any of our Services. The cause for such termination, discontinuance, suspension and/or limitation of access shall include, but is not limited to:
 
-    any breach or violation of our Terms or any other incorporated agreement, regulation and/or guideline;
-    by way of requests from law enforcement or any other governmental agencies;
-    the discontinuance, alteration and/or material modification to our Services, or any part thereof;
-    unexpected technical or security issues and/or problems;
-    any extended periods of inactivity;
-    any engagement by you in any fraudulent or illegal activities; and/or
-    the nonpayment of any associated fees that may be owed by you in connection with your iotoneai.site account Services.
+- any breach or violation of our Terms or any other incorporated agreement, regulation and/or guideline;
+- by way of requests from law enforcement or any other governmental agencies;
+- the discontinuance, alteration and/or material modification to our Services, or any part thereof;
+- unexpected technical or security issues and/or problems;
+- any extended periods of inactivity;
+- any engagement by you in any fraudulent or illegal activities; and/or
+- the nonpayment of any associated fees that may be owed by you in connection with your iotoneai.site account Services.
 
 Furthermore, you herein agree that any and all terminations, suspensions, discontinuances, and or limitations of access for cause shall be made at our sole discretion and that we shall not be liable to you or any other third party with regards to the termination of your account, associated email address and/or access to any of our Services.
 
 The termination of your account with iotoneai.site shall include any and/or all of the following:
 
-    the removal of any access to all or part of the Services offered within iotoneai.site;
-    the deletion of your password and any and all related information, files, and any such content that may be associated with or inside your account, or any part thereof; and
-    the barring of any further use of all or part of our Services.
+- the removal of any access to all or part of the Services offered within iotoneai.site;
+- the deletion of your password and any and all related information, files, and any such content that may be associated with or inside your account, or any part thereof; and
+- the barring of any further use of all or part of our Services.
 
  
 SECTION 10 – LINKS
@@ -178,11 +178,11 @@ SECTION 12 – WARRANTY DISCLAIMERS
 
 YOU HEREIN EXPRESSLY ACKNOWLEDGE AND AGREE THAT:
 
-    THE USE OF iotoneai.site SERVICES AND SOFTWARE ARE AT THE SOLE RISK BY YOU. OUR SERVICES AND SOFTWARE SHALL BE PROVIDED ON AN “AS IS” AND/OR “AS AVAILABLE” BASIS. iotoneai.site AND OUR SUBSIDIARIES, AFFILIATES, OFFICERS, EMPLOYEES, AGENTS, PARTNERS AND LICENSORS EXPRESSLY DISCLAIM ANY AND ALL WARRANTIES OF ANY KIND WHETHER EXPRESSED OR IMPLIED, INCLUDING, BUT NOT LIMITED TO ANY IMPLIED WARRANTIES OF TITLE, MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT.
-    iotoneai.site AND OUR SUBSIDIARIES, OFFICERS, EMPLOYEES, AGENTS, PARTNERS AND LICENSORS MAKE NO SUCH WARRANTIES THAT (i) iotoneai.site SERVICES OR SOFTWARE WILL MEET YOUR REQUIREMENTS; (ii) iotoneai.site SERVICES OR SOFTWARE SHALL BE UNINTERRUPTED, TIMELY, SECURE OR ERROR-FREE; (iii) THAT SUCH RESULTS WHICH MAY BE OBTAINED FROM THE USE OF THE iotoneai.site SERVICES OR SOFTWARE WILL BE ACCURATE OR RELIABLE; (iv) QUALITY OF ANY PRODUCTS, SERVICES, ANY INFORMATION OR OTHER MATERIAL WHICH MAY BE PURCHASED OR OBTAINED BY YOU THROUGH OUR SERVICES OR SOFTWARE WILL MEET YOUR EXPECTATIONS; AND (v) THAT ANY SUCH ERRORS CONTAINED IN THE SOFTWARE SHALL BE CORRECTED.
-    ANY INFORMATION OR MATERIAL DOWNLOADED OR OTHERWISE OBTAINED BY WAY OF iotoneai.site SERVICES OR SOFTWARE SHALL BE ACCESSED BY YOUR SOLE DISCRETION AND SOLE RISK, AND AS SUCH YOU SHALL BE SOLELY RESPONSIBLE FOR AND HEREBY WAIVE ANY AND ALL CLAIMS AND CAUSES OF ACTION WITH RESPECT TO ANY DAMAGE TO YOUR COMPUTER AND/OR INTERNET ACCESS, DOWNLOADING AND/ OR DISPLAYING, OR FOR ANY LOSS OF DATA THAT COULD RESULT FROM THE DOWNLOAD OF ANY SUCH INFORMATION OR MATERIAL.
-    NO ADVICE AND/OR INFORMATION, DESPITE WHETHER WRITTEN OR ORAL, THAT MAY BE OBTAINED BY YOU FROM iotoneai.site OR BY WAY OF OR FROM OUR SERVICES OR SOFTWARE SHALL CREATE ANY WARRANTY NOT EXPRESSLY STATED IN THE TERMS.
-    A SMALL PERCENTAGE OF SOME USERS MAY EXPERIENCE SOME DEGREE OF EPILEPTIC SEIZURE WHEN EXPOSED TO CERTAIN LIGHT PATTERNS OR BACKGROUNDS THAT MAY BE CONTAINED ON A COMPUTER SCREEN OR WHILE USING OUR SERVICES. CERTAIN CONDITIONS MAY INDUCE A PREVIOUSLY UNKNOWN CONDITION OR UNDETECTED EPILEPTIC SYMPTOM IN USERS WHO HAVE SHOWN NO HISTORY OF ANY PRIOR SEIZURE OR EPILEPSY. SHOULD YOU, ANYONE YOU KNOW OR ANYONE IN YOUR FAMILY HAVE AN EPILEPTIC CONDITION, PLEASE CONSULT A PHYSICIAN IF YOU EXPERIENCE ANY OF THE FOLLOWING SYMPTOMS WHILE USING OUR SERVICES: DIZZINESS,
+- THE USE OF iotoneai.site SERVICES AND SOFTWARE ARE AT THE SOLE RISK BY YOU. OUR SERVICES AND SOFTWARE SHALL BE PROVIDED ON AN “AS IS” AND/OR “AS AVAILABLE” BASIS. iotoneai.site AND OUR SUBSIDIARIES, AFFILIATES, OFFICERS, EMPLOYEES, AGENTS, PARTNERS AND LICENSORS EXPRESSLY DISCLAIM ANY AND ALL WARRANTIES OF ANY KIND WHETHER EXPRESSED OR IMPLIED, INCLUDING, BUT NOT LIMITED TO ANY IMPLIED WARRANTIES OF TITLE, MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT.
+- iotoneai.site AND OUR SUBSIDIARIES, OFFICERS, EMPLOYEES, AGENTS, PARTNERS AND LICENSORS MAKE NO SUCH WARRANTIES THAT (i) iotoneai.site SERVICES OR SOFTWARE WILL MEET YOUR REQUIREMENTS; (ii) iotoneai.site SERVICES OR SOFTWARE SHALL BE UNINTERRUPTED, TIMELY, SECURE OR ERROR-FREE; (iii) THAT SUCH RESULTS WHICH MAY BE OBTAINED FROM THE USE OF THE iotoneai.site SERVICES OR SOFTWARE WILL BE ACCURATE OR RELIABLE; (iv) QUALITY OF ANY PRODUCTS, SERVICES, ANY INFORMATION OR OTHER MATERIAL WHICH MAY BE PURCHASED OR OBTAINED BY YOU THROUGH OUR SERVICES OR SOFTWARE WILL MEET YOUR EXPECTATIONS; AND (v) THAT ANY SUCH ERRORS CONTAINED IN THE SOFTWARE SHALL BE CORRECTED.
+- ANY INFORMATION OR MATERIAL DOWNLOADED OR OTHERWISE OBTAINED BY WAY OF iotoneai.site SERVICES OR SOFTWARE SHALL BE ACCESSED BY YOUR SOLE DISCRETION AND SOLE RISK, AND AS SUCH YOU SHALL BE SOLELY RESPONSIBLE FOR AND HEREBY WAIVE ANY AND ALL CLAIMS AND CAUSES OF ACTION WITH RESPECT TO ANY DAMAGE TO YOUR COMPUTER AND/OR INTERNET ACCESS, DOWNLOADING AND/ OR DISPLAYING, OR FOR ANY LOSS OF DATA THAT COULD RESULT FROM THE DOWNLOAD OF ANY SUCH INFORMATION OR MATERIAL.
+- NO ADVICE AND/OR INFORMATION, DESPITE WHETHER WRITTEN OR ORAL, THAT MAY BE OBTAINED BY YOU FROM iotoneai.site OR BY WAY OF OR FROM OUR SERVICES OR SOFTWARE SHALL CREATE ANY WARRANTY NOT EXPRESSLY STATED IN THE TERMS.
+- A SMALL PERCENTAGE OF SOME USERS MAY EXPERIENCE SOME DEGREE OF EPILEPTIC SEIZURE WHEN EXPOSED TO CERTAIN LIGHT PATTERNS OR BACKGROUNDS THAT MAY BE CONTAINED ON A COMPUTER SCREEN OR WHILE USING OUR SERVICES. CERTAIN CONDITIONS MAY INDUCE A PREVIOUSLY UNKNOWN CONDITION OR UNDETECTED EPILEPTIC SYMPTOM IN USERS WHO HAVE SHOWN NO HISTORY OF ANY PRIOR SEIZURE OR EPILEPSY. SHOULD YOU, ANYONE YOU KNOW OR ANYONE IN YOUR FAMILY HAVE AN EPILEPTIC CONDITION, PLEASE CONSULT A PHYSICIAN IF YOU EXPERIENCE ANY OF THE FOLLOWING SYMPTOMS WHILE USING OUR SERVICES: DIZZINESS,
 
 ALTERED VISION, EYE OR MUSCLE TWITCHES, LOSS OF AWARENESS, DISORIENTATION, ANY INVOLUNTARY MOVEMENT, OR CONVULSIONS.
  
@@ -190,15 +190,15 @@ SECTION 13 – LIMITATION OF LIABILITY
 
 YOU EXPLICITLY ACKNOWLEDGE, UNDERSTAND AND AGREE THAT iotoneai.site AND OUR SUBSIDIARIES, AFFILIATES, OFFICERS, EMPLOYEES, AGENTS, PARTNERS AND LICENSORS SHALL NOT BE LIABLE TO YOU FOR ANY PUNITIVE, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR EXEMPLARY DAMAGES, INCLUDING, BUT NOT LIMITED TO, DAMAGES WHICH MAY BE RELATED TO THE LOSS OF ANY PROFITS, GOODWILL, USE, DATA AND/OR OTHER INTANGIBLE LOSSES, EVEN THOUGH WE MAY HAVE BEEN ADVISED OF SUCH POSSIBILITY THAT SAID DAMAGES MAY OCCUR, AND RESULT FROM:
 
-    THE USE OR INABILITY TO USE OUR SERVICE;
+- THE USE OR INABILITY TO USE OUR SERVICE;
 
-    THE COST OF PROCURING SUBSTITUTE GOODS AND SERVICES;
+- THE COST OF PROCURING SUBSTITUTE GOODS AND SERVICES;
 
-    UNAUTHORIZED ACCESS TO OR THE ALTERATION OF YOUR TRANSMISSIONS AND/OR DATA;
+- UNAUTHORIZED ACCESS TO OR THE ALTERATION OF YOUR TRANSMISSIONS AND/OR DATA;
 
-    STATEMENTS OR CONDUCT OF ANY SUCH THIRD PARTY ON OUR SERVICE;
+- STATEMENTS OR CONDUCT OF ANY SUCH THIRD PARTY ON OUR SERVICE;
 
-    AND ANY OTHER MATTER WHICH MAY BE RELATED TO OUR SERVICE.
+- AND ANY OTHER MATTER WHICH MAY BE RELATED TO OUR SERVICE.
 
  
 SECTION 14 – RELEASE
@@ -217,12 +217,12 @@ You herein acknowledge, understand and agree that all of the iotoneai.site trade
 
 iotoneai.site will always respect the intellectual property of others, and we ask that all of our users do the same. With regards to appropriate circumstances and at its sole discretion, iotoneai.site may disable and/or terminate the accounts of any user who violates our Terms and/or infringes the rights of others. If you feel that your work has been duplicated in such a way that would constitute copyright infringement, or if you believe your intellectual property rights have been otherwise violated, you should provide to us the following information:
 
-    The electronic or the physical signature of the individual that is authorized on behalf of the owner of the copyright or other intellectual property interest;
-    A description of the copyrighted work or other intellectual property that you believe has been infringed upon;
-    A description of the location of the site which you allege has been infringing upon your work;
-    Your physical address, telephone number, and email address;
-    A statement, in which you state that the alleged and disputed use of your work is not authorized by the copyright owner, its agents or the law;
-    And finally, a statement, made under penalty of perjury, that the aforementioned information in your notice is truthful and accurate, and that you are the copyright or intellectual property owner, representative or agent authorized to act on the copyright or intellectual property owner’s behalf.
+- The electronic or the physical signature of the individual that is authorized on behalf of the owner of the copyright or other intellectual property interest;
+- A description of the copyrighted work or other intellectual property that you believe has been infringed upon;
+- A description of the location of the site which you allege has been infringing upon your work;
+- Your physical address, telephone number, and email address;
+- A statement, in which you state that the alleged and disputed use of your work is not authorized by the copyright owner, its agents or the law;
+- And finally, a statement, made under penalty of perjury, that the aforementioned information in your notice is truthful and accurate, and that you are the copyright or intellectual property owner, representative or agent authorized to act on the copyright or intellectual property owner’s behalf.
 
 The iotoneai.site agent for notice of claims of copyright or other intellectual property infringement can be contacted as follows:
 
