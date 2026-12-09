@@ -1,0 +1,6 @@
+{{/* One row of the company record (news). Context: a news page. */}}
+<li class="x-record-row">
+  <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006.01.02" }}</time>
+  <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+  {{ with .Params.tags }}<span class="x-tags">{{ range first 3 . }}<span>{{ . }}</span>{{ end }}</span>{{ end }}
+</li>

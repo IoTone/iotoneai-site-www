@@ -39,3 +39,70 @@ other = "メッセージを送信しました。"
 
 [formerror]
 other = "メッセージの送信中にエラーが発生しました。もう一度お試しください。"
+
+# ---- 2026 redesign ----
+[hero_kicker]
+other = "福岡 · 2024年設立"
+
+[hero_title]
+other = "現実世界のための空間ソフトウェア"
+
+[hero_lede]
+other = "IoTone Japanは、XRアプリ、メッシュネットワーク、そしてデバイスを安全かつ最新に保つ基盤を開発しています。Android XR、Snap Spectacles、オープンウェブ向けに製品を提供しています。"
+
+[hero_cta_products]
+other = "製品を見る"
+
+[hero_cta_contact]
+other = "お問い合わせ"
+
+[section_products]
+other = "製品"
+
+[section_products_lede]
+other = "Google Playで2つのアプリを提供中。さらに3つを準備しています。"
+
+[section_record]
+other = "沿革・ニュース"
+
+[section_record_lede]
+other = "リリース、イベント、節目のすべてを日付とともに記録しています。"
+
+[view_all_products]
+other = "すべての製品"
+
+[view_full_record]
+other = "すべての記録"
+
+[status_available]
+other = "提供中"
+
+[status_development]
+other = "開発中"
+
+[status_internal]
+other = "社内運用中"
+
+[status_coming]
+other = "近日公開"
+
+[since]
+other = "リリース日"
+
+[announcement]
+other = "発表"
+
+[record_entries]
+other = "件"
+
+[published]
+other = "公開日"
+
+[updated]
+other = "更新日"
+
+[read_in_other_lang]
+other = "Read in English"
+
+[back_to_record]
+other = "記録一覧へ戻る"

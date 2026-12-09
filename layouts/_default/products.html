@@ -1,0 +1,18 @@
+{{ partial "header.html" . }}
+<article id="main" class="x-page">
+  <header class="x-page-head">
+    <h2>{{ .Title }}</h2>
+    {{ with .Params.subtitle }}<p>{{ . }}</p>{{ end }}
+  </header>
+  <section class="x-section">
+    <div class="x-inner">
+      {{ with .Content }}<div class="x-prose">{{ . }}</div>{{ end }}
+      <div class="x-cards x-cards-full">
+        {{ range sort .Site.Data.products "order" }}
+          {{ partial "product-card.html" (dict "p" . "page" $ "full" true) }}
+        {{ end }}
+      </div>
+    </div>
+  </section>
+</article>
+{{ partial "footer.html" . }}

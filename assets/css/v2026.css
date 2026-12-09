@@ -1,0 +1,287 @@
+/* ============================================================
+   IoTone Japan 2026 — site components (home, products, record)
+   Builds on the tokens in custom.css (Signal Grid / Concept B).
+   Prefixed x- so nothing collides with the Spectral theme.
+   ============================================================ */
+
+:root {
+  --x-max: 72rem;
+  --x-gap: clamp(1rem, 2.5vw, 2rem);
+  --x-rule: 1px solid var(--color-grid-gray);
+}
+
+/* ---- Hero ---- */
+
+#banner.x-hero {
+  height: auto;
+  min-height: min(92vh, 52rem);
+  padding: 8em 2em 7em;
+  text-align: left;
+  background:
+    radial-gradient(60rem 40rem at 80% 40%, rgba(0, 240, 255, 0.10), transparent 60%),
+    radial-gradient(40rem 30rem at 10% 90%, rgba(255, 107, 0, 0.10), transparent 60%),
+    var(--color-void-black) !important;
+}
+#banner.x-hero::after { background: var(--color-void-black); }
+
+.x-hero-inner {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: var(--x-max);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  gap: var(--x-gap);
+  align-items: center;
+}
+
+.x-kicker {
+  font-family: var(--font-display) !important;
+  font-size: 0.72rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--color-neon-orange) !important;
+  margin: 0 0 1.25em;
+}
+
+.x-hero-title {
+  font-size: clamp(2.2rem, 5.6vw, 4.5rem) !important;
+  font-weight: 900;
+  line-height: 1.02 !important;
+  letter-spacing: 0.02em !important;
+  margin: 0 0 0.6em;
+  background: linear-gradient(90deg, var(--color-signal-white) 55%, var(--color-electric-cyan));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+:lang(ja) .x-hero-title {
+  word-break: auto-phrase;   /* break between Japanese phrases, not mid-word */
+  font-family: var(--font-ja) !important;
+  font-weight: 700;
+  line-height: 1.25 !important;
+  letter-spacing: 0.04em !important;
+}
+
+.x-hero-lede {
+  max-width: 38em;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: var(--color-warm-gray) !important;
+  margin-bottom: 2em;
+}
+
+.x-hero ul.actions { margin: 0 0 0 -1em; }
+
+/* Beat custom.css "#banner p" (cyan, display face, uppercase) for hero copy. */
+#banner.x-hero p.x-kicker { font-size: 0.72rem; letter-spacing: 0.25em; color: var(--color-neon-orange) !important; }
+#banner.x-hero p.x-hero-lede {
+  font-family: var(--font-body) !important;
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 1.05rem;
+  color: var(--color-warm-gray) !important;
+}
+:lang(ja) #banner.x-hero p.x-hero-lede { font-family: var(--font-ja) !important; line-height: 1.9; }
+
+.x-hero-mark { display: flex; justify-content: center; }
+.x-lattice {
+  width: 100%;
+  max-width: 30rem;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 2px;
+  -webkit-mask-image: radial-gradient(closest-side, #000 72%, transparent 100%);
+  mask-image: radial-gradient(closest-side, #000 72%, transparent 100%);
+}
+
+/* ---- Sections ---- */
+
+.x-section {
+  background: var(--color-void-black);
+  padding: clamp(3.5rem, 8vw, 6.5rem) 1.5rem;
+  border-top: var(--x-rule);
+}
+.x-section-alt { background: var(--color-deep-navy); }
+
+.x-inner { max-width: var(--x-max); margin: 0 auto; }
+
+.x-section-head {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: 1.25rem;
+  align-items: baseline;
+  margin-bottom: 2.5rem;
+}
+.x-section-head h2 { margin: 0; font-size: clamp(1.4rem, 3vw, 2rem); }
+.x-section-head p {
+  grid-column: 2;
+  margin: 0.5em 0 0;
+  color: var(--color-warm-gray) !important;
+}
+.x-index {
+  font-family: var(--font-display);
+  font-size: 0.75rem;
+  color: var(--color-neon-orange);
+  letter-spacing: 0.15em;
+  border: 1px solid var(--color-neon-orange);
+  padding: 0.2em 0.5em;
+}
+
+.x-more { margin: 2rem 0 0; text-align: right; }
+.x-more a, .x-links a { border-bottom: none !important; }
+
+/* ---- Product cards ---- */
+
+.x-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr));
+  gap: 0;
+  padding: 1px 0 0 1px;   /* room for the -1px card overlap: shared 1px grid lines */
+}
+.x-cards-full { grid-template-columns: repeat(auto-fill, minmax(22rem, 1fr)); }
+
+.x-card {
+  --x-acc: var(--color-electric-cyan);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1.75rem 1.5rem 1.5rem;
+  margin: -1px 0 0 -1px;
+  border: var(--x-rule);
+  background: var(--color-void-black);
+  transition: background 0.2s ease;
+}
+.x-section-alt .x-card { background: var(--color-deep-navy); }
+.x-card::before {
+  content: '';
+  position: absolute;
+  inset: 0 auto auto 0;
+  width: 2.5rem;
+  height: 2px;
+  background: var(--x-acc);
+  transition: width 0.3s ease;
+}
+.x-card:hover { background: var(--color-surface-hover); }
+.x-card:hover::before { width: 100%; }
+
+.x-accent-orange  { --x-acc: var(--color-neon-orange); }
+.x-accent-magenta { --x-acc: var(--color-hot-magenta); }
+.x-accent-acid    { --x-acc: var(--color-acid-yellow); }
+.x-accent-cyan    { --x-acc: var(--color-electric-cyan); }
+
+.x-card-head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.75rem;
+  align-items: center;
+  justify-content: space-between;
+}
+.x-status, .x-platform, .x-since, .x-tags span {
+  font-family: var(--font-display);
+  font-size: 0.62rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+.x-status { padding: 0.25em 0.6em; border: 1px solid currentColor; }
+.x-status-available   { color: var(--color-acid-yellow); }
+.x-status-development { color: var(--color-neon-orange); }
+.x-status-internal    { color: var(--color-electric-cyan); }
+.x-status-coming      { color: var(--color-hot-magenta); }
+.x-platform, .x-since { color: var(--color-warm-gray); }
+
+.x-card-title { margin: 0.5rem 0 0; font-size: 1.35rem !important; color: var(--x-acc) !important; }
+.x-card-tagline { margin: 0; font-weight: 500; }
+.x-card-body { margin: 0; color: var(--color-warm-gray) !important; font-size: 0.92rem; line-height: 1.7; }
+
+.x-card-foot { margin-top: auto; padding-top: 1rem; display: flex; flex-direction: column; gap: 0.5rem; }
+.x-links { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; font-size: 0.85rem; }
+.x-links li { padding: 0; }
+
+/* ---- Company record (news) ---- */
+
+.x-record { list-style: none; margin: 0; padding: 0; border-top: var(--x-rule); }
+.x-record-row {
+  display: grid;
+  grid-template-columns: 7.5rem 1fr auto;
+  gap: 1.25rem;
+  align-items: baseline;
+  padding: 1rem 0.25rem !important;
+  border-bottom: var(--x-rule);
+}
+.x-record-row time {
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  color: var(--color-neon-orange);
+  font-variant-numeric: tabular-nums;
+}
+.x-record-row a { color: var(--color-signal-white) !important; border-bottom: none !important; }
+.x-record-row a:hover { color: var(--color-electric-cyan) !important; }
+
+.x-tags { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0; }
+.x-tags span { color: var(--color-muted-cyan); border: 1px solid var(--color-grid-gray); padding: 0.15em 0.5em; }
+
+.x-year { margin-bottom: 3rem; }
+.x-year-label {
+  font-size: 2.5rem !important;
+  color: var(--color-grid-gray) !important;
+  margin: 0 0 0.5rem;
+  -webkit-text-stroke: 1px var(--color-muted-cyan);
+  -webkit-text-fill-color: transparent;
+}
+
+/* ---- Inner pages ---- */
+
+#main.x-page > header.x-page-head {
+  background: var(--color-void-black) !important;
+  background-image:
+    linear-gradient(rgba(0, 240, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 240, 255, 0.04) 1px, transparent 1px) !important;
+  background-size: 60px 60px !important;
+  padding: 9em 1.5em 4em !important;
+  text-align: left;
+}
+#main.x-page > header.x-page-head > * { max-width: var(--x-max); margin-left: auto; margin-right: auto; }
+#main.x-page > header.x-page-head h2 { font-size: clamp(1.5rem, 3.5vw, 2.5rem); line-height: 1.2 !important; }
+#main.x-page > header.x-page-head p { color: var(--color-warm-gray) !important; text-transform: none; letter-spacing: 0; }
+
+.x-prose { max-width: 46rem; }
+.x-prose h2 { font-size: 1.25rem; margin-top: 2.5em; }
+.x-prose img { max-width: 100%; height: auto; }
+.x-meta { margin-top: 4rem; padding-top: 1.5rem; border-top: var(--x-rule); font-size: 0.85rem; color: var(--color-warm-gray); }
+.x-meta dl { display: grid; grid-template-columns: auto 1fr; gap: 0.25rem 1rem; margin: 0 0 1rem; }
+.x-meta dt { font-family: var(--font-display); font-size: 0.65rem; letter-spacing: 0.15em; text-transform: uppercase; }
+.x-meta dd { margin: 0; font-variant-numeric: tabular-nums; }
+
+/* ---- Responsive ---- */
+
+@media screen and (max-width: 980px) {
+  .x-hero-inner { grid-template-columns: 1fr; }
+  .x-hero-mark { order: -1; }
+  .x-lattice { max-width: 16rem; }
+  #banner.x-hero { padding-top: 6em; text-align: left; }
+}
+
+@media screen and (max-width: 736px) {
+  .x-record-row { grid-template-columns: 1fr; gap: 0.25rem; }
+  .x-record-row .x-tags { display: none; }
+  .x-section-head { grid-template-columns: 1fr; }
+  .x-section-head p { grid-column: 1; }
+  .x-index { justify-self: start; margin-bottom: 0.75rem; }
+  .x-cards-full { grid-template-columns: 1fr; }
+}
+
+/* ---- Reduced motion: still mark, no grid drift ---- */
+
+@media (prefers-reduced-motion: reduce) {
+  .x-lattice { display: none; }
+  .x-hero-mark {
+    min-height: 16rem;
+    background: url('/images/design2026/spatial/lattice/iotone_lattice_still.webp') center / contain no-repeat;
+  }
+  #banner::before, .wrapper .inner { animation: none !important; }
+  .x-card::before { transition: none; }
+}

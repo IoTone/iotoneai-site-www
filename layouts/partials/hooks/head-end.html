@@ -47,3 +47,7 @@
 }
 </script>
 {{ end }}
+
+<!-- 2026 site components -->
+{{ $v2026 := resources.Get "css/v2026.css" | minify | fingerprint "sha512" }}
+<link rel="stylesheet" href="{{ $v2026.RelPermalink }}" integrity="{{ $v2026.Data.Integrity }}">

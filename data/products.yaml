@@ -1,0 +1,125 @@
+# IoTone Japan product registry — single source of truth for the home page
+# and /products/. Each status change here should also get a dated news entry
+# (content/news/), so the company record and the product page never disagree.
+#
+# status: available | development | internal | coming
+# order:  display order (lower first)
+
+- id: dianaxr
+  order: 10
+  name: DianaXR
+  status: available
+  accent: cyan
+  platform: Android XR · XREAL Aura
+  since: 2026-10-28
+  tagline:
+    en: A spatially aware AI companion that speaks your language.
+    ja: あなたの言語で話す、空間認識AIコンパニオン。
+  body:
+    en: >-
+      A multilingual AI agent for XR glasses. Practice a language, check the
+      weather, look things up, or ask about what is in your field of view.
+      Understands some ASL. Available in the US and Japan.
+    ja: >-
+      XRグラス向けの多言語AIエージェント。語学の練習、天気の確認、調べもの、
+      視界にあるものの識別などができます。ASLを限定的に理解します。
+      米国と日本で提供中。
+  links:
+    - label: { en: Google Play, ja: Google Play }
+      url: https://play.google.com/store/apps/details?id=com.iotj.diana.xr
+    - label: { en: Website, ja: ウェブサイト }
+      url: https://dianaxr-www.pages.dev/
+  news: /news/xreal_aura_launch_dianaxr_meshmore_oct2026/
+
+- id: meshmore
+  order: 20
+  name: Meshmore XR
+  status: available
+  accent: acid
+  platform: Android XR · Meshcore · LoRa
+  since: 2026-10-28
+  tagline:
+    en: The first XR companion for LoRa mesh networks.
+    ja: LoRaメッシュネットワークのための、初のXRコンパニオン。
+  body:
+    en: >-
+      A spatial companion app for the Meshcore protocol. Free and open source,
+      with no ads and nothing held back. Tested with the SenseCAP T1000-E and
+      the M5 Unit C6L.
+    ja: >-
+      Meshcoreプロトコルのための空間コンパニオンアプリ。無料のオープンソースで、
+      広告も機能制限もありません。SenseCAP T1000-EとM5 Unit C6Lで検証済み。
+  links:
+    - label: { en: Google Play, ja: Google Play }
+      url: https://play.google.com/store/apps/details?id=com.iotj.meshmore.xr
+    - label: { en: Source code, ja: ソースコード }
+      url: https://github.com/IoTone/meshmore-sns/
+    - label: { en: Website, ja: ウェブサイト }
+      url: https://meshmore-xr-www.pages.dev/
+  news: /news/xreal_aura_launch_dianaxr_meshmore_oct2026/
+
+- id: airtalkxr
+  order: 30
+  name: AirTalkXR
+  status: coming
+  accent: magenta
+  platform: Android XR · XREAL Aura · Phone
+  tagline:
+    en: Live translated captions, on your glasses.
+    ja: リアルタイム翻訳字幕を、あなたのグラスに。
+  body:
+    en: >-
+      Speak your language; others join from a phone by scanning a QR code and
+      speak theirs. Everyone reads in their own language. Recognition,
+      translation and speech run on the device and work offline once the
+      language models are downloaded.
+    ja: >-
+      あなたは自分の言語で話し、相手はQRコードを読み取ってスマートフォンから参加し、
+      それぞれの言語で話します。全員が自分の言語で字幕を読めます。音声認識・翻訳・
+      音声出力はすべて端末上で動作し、言語モデルのダウンロード後はオフラインでも使えます。
+  news: /news/airtalkxr_announce_dec2026/
+
+- id: robotarme
+  order: 40
+  name: RobotARme
+  status: development
+  accent: orange
+  platform: robotar.me · WebXR · Android XR · CLI
+  tagline:
+    en: Signed, staged over-the-air updates for robots and devices — AR first.
+    ja: ロボットとデバイスのための、署名付き・段階的OTAアップデート。ARファースト。
+  body:
+    en: >-
+      An update and fleet platform for robots, devices and desktop software.
+      Releases are signed with both classical and post-quantum keys, rolled
+      out in stages and rolled back on failure. Manage your fleet from a
+      WebXR command center, Android XR glasses, or the terminal.
+    ja: >-
+      ロボット、デバイス、デスクトップソフトウェアのためのアップデート／フリート管理基盤。
+      リリースは従来型と耐量子計算機暗号の両方の鍵で署名され、段階的に配信され、
+      失敗時にはロールバックされます。WebXRのコマンドセンター、Android XRグラス、
+      ターミナルからフリートを管理できます。
+  news: /news/robotarme_announce_dec2026/
+
+- id: cyberscope
+  order: 50
+  name: Cyberscope RKT1
+  status: internal
+  accent: cyan
+  platform: macOS · Windows · Linux
+  tagline:
+    en: Repeatable security audits, anchored on pinned SBOMs.
+    ja: 固定したSBOMを起点とする、再現可能なセキュリティ監査。
+  body:
+    en: >-
+      Audits source code, binaries, firmware and cloud deployment files
+      against pinned vulnerability feeds (CISA KEV, EPSS, OSV, NVD), grades
+      every finding by urgency, and turns them into a punch list. Includes a
+      post-quantum cryptography inventory. Offline by design; never sends your
+      code anywhere.
+    ja: >-
+      ソースコード、バイナリ、ファームウェア、クラウドのデプロイ設定ファイルを、
+      固定した脆弱性フィード（CISA KEV、EPSS、OSV、NVD）と照合して監査し、
+      各所見を緊急度で分類して対応リストにまとめます。耐量子計算機暗号の棚卸し機能も搭載。
+      分析はオフラインで行い、コードを外部に送信することはありません。
+  news: /news/cyberscope_rkt1_announce_dec2026/
