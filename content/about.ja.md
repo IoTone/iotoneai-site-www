@@ -22,3 +22,11 @@ draft: false
 
 取引銀行&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;PayPay銀行、西日本シティー銀行
 
+
+---
+
+## 空間アイデンティティ
+
+2026年に、Signal Gridマークを9種類の空間スタディとして再構築しました。**V3 Lattice（格子）** は当社XRアプリの起動時に表示されるマークです。本サイトでは9種類すべてをランダムに表示しています。
+
+{{< spatial-gallery >}}

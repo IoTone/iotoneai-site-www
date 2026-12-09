@@ -277,11 +277,59 @@
 /* ---- Reduced motion: still mark, no grid drift ---- */
 
 @media (prefers-reduced-motion: reduce) {
-  .x-lattice { display: none; }
-  .x-hero-mark {
-    min-height: 16rem;
-    background: url('/images/design2026/spatial/lattice/iotone_lattice_still.webp') center / contain no-repeat;
-  }
   #banner::before, .wrapper .inner { animation: none !important; }
   .x-card::before { transition: none; }
+}
+
+/* ---- Spatial studies (v1–v9) ---- */
+
+.x-hero-figure { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 0.75rem; width: 100%; }
+.x-hero-figure video { cursor: pointer; }
+.x-spatial-caption, .x-spatial-gallery figcaption {
+  font-family: var(--font-display);
+  font-size: 0.62rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-muted-cyan);
+}
+.x-spatial-caption:empty { visibility: hidden; }
+
+/* Inner page headers: a random study's still, faint, on the right. */
+#main.x-page > header.x-page-head[data-spatial-still] { position: relative; overflow: hidden; }
+#main.x-page > header.x-page-head[data-spatial-still]::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  right: max(1.5rem, calc((100% - var(--x-max)) / 2));
+  width: min(22rem, 38vw);
+  aspect-ratio: 1;
+  transform: translateY(-40%);
+  background: var(--x-spatial-still, none) center / contain no-repeat;
+  opacity: 0.55;
+  -webkit-mask-image: radial-gradient(closest-side, #000 60%, transparent 100%);
+  mask-image: radial-gradient(closest-side, #000 60%, transparent 100%);
+  pointer-events: none;
+}
+#main.x-page > header.x-page-head[data-spatial-still] > * { position: relative; z-index: 1; }
+
+.x-spatial-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0;
+  padding: 1px 0 0 1px;
+  margin: 2rem 0;
+}
+.x-spatial-gallery figure {
+  margin: -1px 0 0 -1px;
+  border: var(--x-rule);
+  background: var(--color-void-black);
+}
+.x-spatial-gallery video { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; }
+.x-spatial-gallery figcaption { padding: 0.6rem 0.75rem; }
+.x-spatial-gallery figcaption span { color: var(--color-neon-orange); margin-right: 0.4em; }
+.x-spatial-gallery .x-adopted { border-color: var(--color-electric-cyan); position: relative; z-index: 1; }
+
+@media screen and (max-width: 736px) {
+  .x-spatial-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #main.x-page > header.x-page-head[data-spatial-still]::after { opacity: 0.25; width: 14rem; }
 }

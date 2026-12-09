@@ -6,7 +6,9 @@
 {{ $util := resources.Get "js/util.js" }}
 {{ $main := resources.Get "js/main.js" }}
 {{ $contactForm := resources.Get "js/contact-form.js" }}
+{{ $spatial := resources.Get "js/spatial.js" }}
 
-{{ $js := slice $jquery $jquery_scrollex $jquery_scrolly $browser $breakpoints $util $main $contactForm | resources.Concat "js/bundle.js" | minify | fingerprint "sha512" }}
+{{ $js := slice $jquery $jquery_scrollex $jquery_scrolly $browser $breakpoints $util $main $contactForm $spatial | resources.Concat "js/bundle.js" | minify | fingerprint "sha512" }}
 
+{{ if not .IsHome }}{{ partial "spatial-data.html" . }}{{ end }}
 <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}"></script>

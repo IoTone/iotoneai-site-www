@@ -1,0 +1,11 @@
+{{/* 3 × 3 gallery of the nine spatial studies. Videos load and play only while on screen. */}}
+<div class="x-spatial-gallery">
+  {{ range .Site.Data.spatial }}
+  <figure{{ if eq .v 3 }} class="x-adopted"{{ end }}>
+    <video data-spatial-lazy data-src="/images/design2026/spatial/v{{ .v }}.mp4"
+           poster="/images/design2026/spatial/v{{ .v }}.jpg" muted loop playsinline preload="none"
+           aria-label="V{{ .v }} {{ .en }}"></video>
+    <figcaption><span>V{{ .v }}</span> {{ .en }} {{ .ja }}</figcaption>
+  </figure>
+  {{ end }}
+</div>

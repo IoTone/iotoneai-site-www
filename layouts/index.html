@@ -13,12 +13,14 @@
       </ul>
     </div>
     <div class="x-hero-mark">
-      <video class="x-lattice" autoplay muted loop playsinline
-             poster="/images/design2026/spatial/lattice/iotone-lattice.jpg"
-             aria-label="IoTone Japan spatial mark">
-        <source src="/images/design2026/spatial/lattice/iotone-lattice.webm" type="video/webm">
-        <source src="/images/design2026/spatial/lattice/iotone-lattice.mp4" type="video/mp4">
-      </video>
+      <figure class="x-hero-figure">
+        <video class="x-lattice" data-spatial-hero muted loop playsinline autoplay
+               aria-label="IoTone Japan spatial mark"></video>
+        <noscript><img class="x-lattice" src="/images/design2026/spatial/lattice/iotone-lattice.jpg" alt="IoTone Japan spatial mark"></noscript>
+        <figcaption class="x-spatial-caption" data-spatial-caption></figcaption>
+      </figure>
+      {{ partial "spatial-data.html" . }}
+      <script>window.IOTONE_SPATIAL_PICK = Math.floor(Math.random() * window.IOTONE_SPATIAL.length);</script>
     </div>
   </div>
   <a href="#products" class="more scrolly">{{ i18n "learnmore" }}</a>

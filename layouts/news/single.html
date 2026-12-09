@@ -1,6 +1,6 @@
 {{ partial "header.html" . }}
 <article id="main" class="x-page">
-  <header class="x-page-head">
+  <header class="x-page-head" data-spatial-still>
     <p class="x-kicker"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006.01.02" }}</time></p>
     <h2>{{ .Title }}</h2>
     {{ with .Description }}<p>{{ . }}</p>{{ end }}

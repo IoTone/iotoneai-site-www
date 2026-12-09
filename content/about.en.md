@@ -21,3 +21,11 @@ Address: 7F, ONE FUKUOKA BLDG., 1-11-1 Tenjin, Chuo-ku, Fukuoka-shi, Fukuoka 810
 ---
 
 Banking: PayPay Bank, Nishi-Nippon City Bank
+
+---
+
+## Spatial identity
+
+Our Signal Grid mark, rebuilt as nine spatial studies in 2026. **V3 Lattice** is the mark our XR apps show at launch; the site shows all nine at random.
+
+{{< spatial-gallery >}}
