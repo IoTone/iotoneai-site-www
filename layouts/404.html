@@ -1,0 +1,18 @@
+{{ partial "header.html" . }}
+<article id="main" class="x-page">
+  <header class="x-page-head" data-spatial-still>
+    <p class="x-kicker">404</p>
+    <h2>{{ i18n "notfound_title" }}</h2>
+    <p>{{ i18n "notfound_body" }}</p>
+  </header>
+  <section class="x-section">
+    <div class="x-inner">
+      <ul class="actions">
+        <li><a href="{{ "/" | relLangURL }}" class="button primary">{{ i18n "notfound_home" }}</a></li>
+        <li><a href="{{ "/products/" | relLangURL }}" class="button">{{ i18n "section_products" }}</a></li>
+        <li><a href="{{ "/news/" | relLangURL }}" class="button">{{ i18n "section_record" }}</a></li>
+      </ul>
+    </div>
+  </section>
+</article>
+{{ partial "footer.html" . }}

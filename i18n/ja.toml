@@ -109,3 +109,12 @@ other = "記録一覧へ戻る"
 
 [status_roadmap]
 other = "ロードマップ"
+
+[notfound_title]
+other = "ページが見つかりません"
+
+[notfound_body]
+other = "お探しのページは移動したか、存在しません。"
+
+[notfound_home]
+other = "ホーム"

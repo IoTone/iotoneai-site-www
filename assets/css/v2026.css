@@ -345,3 +345,32 @@
 .x-photos img { display: block; width: 100%; height: auto; }
 .x-photos figcaption { padding: 0.6rem 0.75rem; font-size: 0.8rem; color: var(--color-warm-gray); font-variant-numeric: tabular-nums; }
 @media screen and (max-width: 480px) { .x-photos { grid-template-columns: 1fr; } }
+
+/* ---- Default pages: prose, tables, legal text ---- */
+.x-prose-wide { max-width: var(--x-max); }
+.x-prose h1 { font-size: clamp(1.3rem, 2.5vw, 1.75rem); margin: 0 0 1.5rem; }
+.x-prose h2 { font-size: 1.25rem; margin-top: 2.5em; }
+.x-prose h3 { font-size: 1rem; margin-top: 2em; color: var(--color-electric-cyan) !important; }
+.x-prose p, .x-prose li { color: rgba(240, 240, 245, 0.82); line-height: 1.8; }
+.x-prose table { width: 100%; border-collapse: collapse; margin: 1.5rem 0; font-size: 0.92rem; }
+.x-prose table th, .x-prose table td { padding: 0.75rem 1rem; border-bottom: var(--x-rule); text-align: left; vertical-align: top; }
+.x-prose table tbody tr:nth-child(2n + 1) { background: rgba(240, 240, 245, 0.03) !important; }
+.x-prose table thead { border-bottom: 1px solid var(--color-neon-orange); }
+.x-prose table td:first-child { white-space: nowrap; color: var(--color-warm-gray); width: 1%; }
+.x-prose hr { margin: 2rem 0; }
+.x-tag-cloud { gap: 0.5rem; }
+.x-tag-cloud a { border-bottom: none !important; }
+.x-tag-cloud span { font-size: 0.7rem; padding: 0.4em 0.7em; }
+.x-tag-cloud a:hover span { color: var(--color-electric-cyan); border-color: var(--color-electric-cyan); }
+
+/* Service blocks */
+.x-services { display: grid; grid-template-columns: repeat(auto-fill, minmax(19rem, 1fr)); gap: 0; padding: 1px 0 0 1px; margin: 2rem 0 3rem; }
+.x-services > div { margin: -1px 0 0 -1px; border: var(--x-rule); padding: 1.5rem; }
+.x-services h3 { margin: 0 0 0.75rem !important; font-size: 1rem; }
+.x-services p { margin: 0 0 0.75rem; font-size: 0.92rem; }
+.x-services ul { margin: 0; padding-left: 1.1rem; font-size: 0.88rem; }
+
+@media screen and (max-width: 736px) {
+  .x-prose table td:first-child { white-space: normal; }
+}
+.x-prose table thead:not(:has(th:not(:empty))) { display: none; }

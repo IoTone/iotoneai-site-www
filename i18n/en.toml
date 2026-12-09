@@ -109,3 +109,12 @@ other = "Back to the record"
 
 [status_roadmap]
 other = "Roadmap"
+
+[notfound_title]
+other = "Page not found"
+
+[notfound_body]
+other = "The page you are looking for has moved or does not exist."
+
+[notfound_home]
+other = "Home"

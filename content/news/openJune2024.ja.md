@@ -1,11 +1,9 @@
 +++
-author = "Hugo Authors"
+author = "IoTJ"
 title = "設立"
 date = "2024-06-05"
 description = ""
-tags = [
-    "emoji",
-]
+tags = ["company", "fukuoka"]
 +++
 
 事務所を開設しました。
@@ -18,4 +16,4 @@ tags = [
 
 設立年月日&nbsp;&nbsp;令和６年５月２9日設立
 
-詳しいアクセス情報はこちら
+[詳しいアクセス情報はこちら](/contact/)
