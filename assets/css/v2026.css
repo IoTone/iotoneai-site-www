@@ -338,3 +338,10 @@
   .x-spatial-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   #main.x-page > header.x-page-head[data-spatial-still]::after { opacity: 0.25; width: 14rem; }
 }
+
+/* ---- Photo grid in articles ---- */
+.x-photos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: 2rem 0; }
+.x-photos figure { margin: 0; border: var(--x-rule); background: var(--color-deep-navy); }
+.x-photos img { display: block; width: 100%; height: auto; }
+.x-photos figcaption { padding: 0.6rem 0.75rem; font-size: 0.8rem; color: var(--color-warm-gray); font-variant-numeric: tabular-nums; }
+@media screen and (max-width: 480px) { .x-photos { grid-template-columns: 1fr; } }

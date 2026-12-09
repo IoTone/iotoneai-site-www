@@ -257,9 +257,4 @@
       Dianaのポケット版。M5Stack Cardputer ADV用のファームウェアに、拡張ソケットへ接続する
       2.8インチの外付けタッチスクリーンと、3Dプリント用の筐体デザインを組み合わせました。
       話す・打つ・タップするのいずれでも操作でき、回答は自分のネットワーク上のTMachから返ります。
-  links:
-    - label: { en: Source code, ja: ソースコード }
-      url: https://github.com/IoTone/DianaCardputer
-    - label: { en: Hardware photos, ja: ハードウェア写真 }
-      url: https://github.com/IoTone/DianaCardputer/issues/1
   news: /news/dianacardputer_hardware_dec2026/
