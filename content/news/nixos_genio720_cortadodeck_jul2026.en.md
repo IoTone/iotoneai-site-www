@@ -2,6 +2,7 @@
 author: IoTJ
 title: "NixOS on the MediaTek Genio 720: Diana Runs Fully Local on the Cortadodeck"
 date: 2026-07-25
+lastmod: 2026-12-11
 description: IoTone Japan ported NixOS to the MediaTek Genio 720 for GTI's Cortadodeck, and validated Diana's complete on-device voice loop on it.
 tags:
     - nixos
@@ -27,6 +28,6 @@ IoTone Japan has ported **NixOS** to the **MediaTek Genio 720** for GTI's **Cort
 
 Speech recognition, the language model and speech synthesis all run on the Cortadodeck itself, with no cloud service. On the board, Diana understood every test request in our speech-recognition evaluation, and, after a one-time warm-up at boot, answers its first question in about four seconds.
 
-This port is the foundation for the [NixOS Services](/en/news/diana_ai_platform_roadmap_dec2026/) we are developing for Arm64 and x86_64, and for the local-first Diana in the CASE-8 Cyberdeck EDU edition.
+This port is the foundation for the [NixOS Services](/en/news/diana_ai_platform_roadmap_dec2026/) we are developing for Arm64 and x86_64, and for the local-first Diana in the CASE-8 Cyberdeck EDU edition. The deck's specification and our research are published as open hardware in [PONY-Cyberdeck-25](https://github.com/IoTone/PONY-Cyberdeck-25/).
 
 *Recorded on 2026-12-09.*

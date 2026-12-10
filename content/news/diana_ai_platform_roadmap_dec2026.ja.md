@@ -2,6 +2,7 @@
 author: IoTJ
 title: "ロードマップ事前発表：音声エージェントのためのプラットフォーム「Diana AI」"
 date: 2026-12-09
+lastmod: 2026-12-11
 description: IoTone Japanは、ローカル音声エージェントのためのプラットフォーム「Diana AI」のロードマップを、TMach AI、Arm64・x86_64向けNixOSサービス、CASE-8サイバーデッキ・リファレンスデザインとあわせて事前発表しました。
 tags:
     - diana-ai
@@ -49,7 +50,16 @@ IoTone Japanは、CortadodeckのためにNixOSをMediaTek Genio 720へ移植し�
 
 ## CASE-8 サイバーデッキ・リファレンスデザイン
 
-CASE-8サイバーデッキは、GTIのCortadodeckをベースにしたリファレンスデザインです。[Kickstarterキャンペーン](https://www.kickstarter.com/projects/874883570/case8)は終了しており、本プロジェクトはGoogleのイノベーション賞（賞金1万ドル）を受賞しました。IoTone Japanは **EDU** 版のソフトウェアを開発しており、音声認識・言語モデル・音声出力をすべて端末上で実行する、ローカルファーストのDiana AIを搭載します。
+CASE-8サイバーデッキは、GTIのCortadodeckをベースにしたリファレンスデザインです。[Kickstarterキャンペーン](https://www.kickstarter.com/projects/874883570/case8)は終了しており、本プロジェクトはGoogleのイノベーション賞（賞金1万ドル）を受賞しました。IoTone Japanは **EDU** 版（[CASE 8 for Education](https://globalscaletechnologies.com/product/case-8-for-education/)）のソフトウェアを開発しており、音声認識・言語モデル・音声出力をすべて端末上で実行する、ローカルファーストのDiana AIを搭載します。
+
+当社によるサイバーデッキの取り組みは、オープンハードウェアとして公開しています。[PONY-Cyberdeck-25リポジトリ](https://github.com/IoTone/PONY-Cyberdeck-25/)では、機能仕様書、EDU版の設計と部品表（Cortadodeck 720、5インチMIPI-DSIディスプレイ、1セルLiPoバッテリー）、研究中のすべての機能の状況を、MITライセンスで公開しています。目指すのは、プログラミング学習、AIの活用、コミュニケーションのために、自分で組み立て、改造し、ずっと使い続けられるコンピューターです。
+
+- **データはあなただけのもの。** AIは他社のクラウドではなく、端末上で動作します。
+- **長期サポート。** NixOSによる安定した再現可能なプラットフォームで、2〜3年ごとの買い替えを促しません。
+- **実機で検証済み。** 当社の[NixOS移植版](/news/nixos_genio720_cortadodeck_jul2026/)は、Cortadodeck上でディスプレイ、GPU（Vulkan 1.3、WebGPU）、NPU、2基のカメラ、オーディオ、Wi-Fi・Bluetooth、niriデスクトップ、教育向けのインストール可能なアプリパック、Dianaを動作させています。
+- **インターネットに頼らない通信。** ピアツーピアのメッシュ通信のプロトタイプを開発中です。
+
+*2026年12月11日、オープンハードウェアのリポジトリについて追記しました。*
 
 ## パートナー募集
 
