@@ -16,9 +16,11 @@
     {{ hugo.Generator }}
 
     {{ partial "stylesheets.html" . }}
-    {{ range .Translations }}
+    {{ range .AllTranslations }}
     <link rel="alternate" hreflang="{{ .Lang }}" href="{{ .Permalink }}">
+    {{ if eq .Lang "ja" }}<link rel="alternate" hreflang="x-default" href="{{ .Permalink }}">{{ end }}
     {{ end }}
+    {{ partial "lang-detect.html" . }}
     {{ template "_internal/twitter_cards.html" . }}
     {{ template "_internal/opengraph.html" . }}
     {{ partial "hooks/head-end.html" . }}
@@ -38,7 +40,13 @@
 									<div id="menu">
 										<ul>
 				              {{ range .Site.Params.menu.main }}
+				              {{ if .lang }}
+				                {{ $href := .url | relURL }}
+				                {{ range where $.Page.Translations "Lang" .lang }}{{ $href = .RelPermalink }}{{ end }}
+				              <li><a href="{{ $href }}" hreflang="{{ .lang }}" lang="{{ .lang }}">{{ .title }}</a></li>
+				              {{ else }}
 				              <li><a href="{{ .url | relURL }}">{{ .title }}</a></li>
+				              {{ end }}
 				              {{ end }}
 										</ul>
 									</div>

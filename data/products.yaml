@@ -29,6 +29,8 @@
       url: https://play.google.com/store/apps/details?id=com.iotj.diana.xr
     - label: { en: Website, ja: ウェブサイト }
       url: https://dianaxr-www.pages.dev/
+    - label: { en: Privacy, ja: プライバシー }
+      url: https://dianaxr-www.pages.dev/privacy/
   news: /news/xreal_aura_launch_dianaxr_meshmore_oct2026/
 
 - id: meshmore
@@ -56,6 +58,8 @@
       url: https://github.com/IoTone/meshmore-sns/
     - label: { en: Website, ja: ウェブサイト }
       url: https://meshmore-xr-www.pages.dev/
+    - label: { en: Privacy, ja: プライバシー }
+      url: https://meshmore-xr-www.pages.dev/privacy/
   news: /news/xreal_aura_launch_dianaxr_meshmore_oct2026/
 
 - id: airtalkxr

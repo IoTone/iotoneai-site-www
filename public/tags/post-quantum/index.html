@@ -31,6 +31,38 @@
     <link rel="alternate" hreflang="en" href="https://www.iotoneai.site/en/tags/post-quantum/">
     
     
+    <link rel="alternate" hreflang="ja" href="https://www.iotoneai.site/tags/post-quantum/">
+    <link rel="alternate" hreflang="x-default" href="https://www.iotoneai.site/tags/post-quantum/">
+    
+    <script>
+(function () {
+  try {
+    var KEY = "iotone-lang", SEEN = "iotone-lang-checked";
+    var ua = navigator.userAgent || "";
+    if (navigator.webdriver || /bot|crawl|spider|slurp|preview|facebookexternalhit|lighthouse|pagespeed/i.test(ua)) return;
+    document.addEventListener("click", function (e) {
+      var a = e.target.closest && e.target.closest("a[hreflang]");
+      if (a) { try { localStorage.setItem(KEY, a.getAttribute("hreflang")); } catch (_) {} }
+    }, true);
+    var here = (document.documentElement.lang || "").slice(0, 2).toLowerCase();
+    var want = null;
+    try { want = localStorage.getItem(KEY); } catch (_) {}
+    if (!want) {
+      if (sessionStorage.getItem(SEEN)) return;
+      sessionStorage.setItem(SEEN, "1");
+      var langs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""];
+      want = /^ja\b/i.test(langs[0] || "") ? "ja" : "en";
+    }
+    if (want === here) return;
+    var alt = document.querySelector('link[rel="alternate"][hreflang="' + want + '"]');
+    if (!alt) return;
+    var path = new URL(alt.href).pathname;
+    if (path !== location.pathname) location.replace(path + location.search + location.hash);
+  } catch (_) {}
+})();
+</script>
+
+    
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://www.iotoneai.site/images/design2026/concept-b-primary.svg">
   <meta name="twitter:title" content="Post-Quantum">
@@ -71,27 +103,51 @@
 									<div id="menu">
 										<ul>
 				              
+				              
 				              <li><a href="/">ホーム</a></li>
+				              
+				              
 				              
 				              <li><a href="/news/">ニュース</a></li>
 				              
+				              
+				              
 				              <li><a href="/products/">製品</a></li>
+				              
+				              
 				              
 				              <li><a href="/services/">サービス</a></li>
 				              
+				              
+				              
 				              <li><a href="/support/">サポート</a></li>
+				              
+				              
 				              
 				              <li><a href="/legal-notice/">特定商取引法に基づく表記</a></li>
 				              
+				              
+				              
 				              <li><a href="/privacypolicy/">プライバシーポリシー</a></li>
+				              
+				              
 				              
 				              <li><a href="/events/">イベント</a></li>
 				              
+				              
+				              
 				              <li><a href="/about/">会社概要</a></li>
+				              
+				              
 				              
 				              <li><a href="/contact/">お問い合わせ</a></li>
 				              
-				              <li><a href="/en/">English</a></li>
+				              
+				              
+				                
+				                
+				              <li><a href="/en/tags/post-quantum/" hreflang="en" lang="en">English</a></li>
+				              
 				              
 										</ul>
 									</div>
