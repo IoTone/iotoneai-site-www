@@ -2,6 +2,7 @@
 author: IoTJ
 title: "MediaTek Genio 720へのNixOS移植：CortadodeckでDianaが完全ローカルに動作"
 date: 2026-07-25
+lastmod: 2026-12-11
 description: IoTone Japanは、GTIのCortadodeckのためにNixOSをMediaTek Genio 720へ移植し、その上でDianaの音声処理の一連の流れが端末上だけで動作することを検証しました。
 tags:
     - nixos
@@ -27,6 +28,6 @@ IoTone Japanは、GTIの **Cortadodeck** のために **NixOS** を **MediaTek G
 
 音声認識、言語モデル、音声合成はすべてCortadodeck上で動作し、クラウドサービスは使用しません。ボード上で行った音声認識の評価では、すべてのテスト用リクエストを正しく理解し、起動時に一度だけウォームアップを行った後は、最初の質問に約4秒で応答します。
 
-この移植は、当社が開発中のArm64・x86_64向け[NixOSサービス](/news/diana_ai_platform_roadmap_dec2026/)と、CASE-8サイバーデッキEDU版に搭載するローカルファーストのDianaの基盤となっています。
+この移植は、当社が開発中のArm64・x86_64向け[NixOSサービス](/news/diana_ai_platform_roadmap_dec2026/)と、CASE-8サイバーデッキEDU版に搭載するローカルファーストのDianaの基盤となっています。サイバーデッキの仕様と当社の研究成果は、[PONY-Cyberdeck-25](https://github.com/IoTone/PONY-Cyberdeck-25/)でオープンハードウェアとして公開しています。
 
 *2026年12月9日記録。*

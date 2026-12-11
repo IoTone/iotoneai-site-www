@@ -2,6 +2,7 @@
 author: IoTJ
 title: "Roadmap Pre-Announcement: Diana AI, a Platform for Voice Agents"
 date: 2026-12-09
+lastmod: 2026-12-11
 description: IoTone Japan pre-announces Diana AI as a platform for local voice agents, together with TMach AI, NixOS Services for Arm64 and x86_64, and the CASE-8 Cyberdeck reference design.
 tags:
     - diana-ai
@@ -49,7 +50,16 @@ IoTone Japan ported NixOS to the MediaTek Genio 720 for the Cortadodeck; Diana's
 
 ## CASE-8 Cyberdeck Reference Design
 
-The CASE-8 Cyberdeck is a reference design based on GTI's Cortadodeck. Its [Kickstarter campaign](https://www.kickstarter.com/projects/874883570/case8) has completed, and the project won a $10K Google innovation prize. IoTone Japan is making the software for the **EDU** edition, which features a local-first Diana AI design: speech recognition, the language model and speech output all run on the device.
+The CASE-8 Cyberdeck is a reference design based on GTI's Cortadodeck. Its [Kickstarter campaign](https://www.kickstarter.com/projects/874883570/case8) has completed, and the project won a $10K Google innovation prize. IoTone Japan is making the software for the **EDU** edition ([CASE 8 for Education](https://globalscaletechnologies.com/product/case-8-for-education/)), which features a local-first Diana AI design: speech recognition, the language model and speech output all run on the device.
+
+Our work on the deck is open hardware. The [PONY-Cyberdeck-25 repository](https://github.com/IoTone/PONY-Cyberdeck-25/) publishes, under the MIT license, the functional specification, the EDU design and bill of materials (Cortadodeck 720, a 5-inch MIPI-DSI display and a single-cell LiPo battery), and the status of every feature we are researching. The idea is a computer for learning to code, working with AI and communicating that you build, modify and keep:
+
+- **Your data stays yours.** The AI runs on the device, not in someone else's cloud.
+- **Long-term support.** NixOS gives the deck a stable, reproducible platform, with no push to replace it every two or three years.
+- **Proven on hardware.** On the Cortadodeck, our [NixOS port](/en/news/nixos_genio720_cortadodeck_jul2026/) has run the display, the GPU (Vulkan 1.3 and WebGPU), the NPU, both cameras, audio, Wi-Fi and Bluetooth, the niri desktop, installable app packs for education, and Diana.
+- **Communication without the internet.** A peer-to-peer mesh prototype is in progress.
+
+*Updated on 2026-12-11 with the open hardware repository.*
 
 ## Work with us
 

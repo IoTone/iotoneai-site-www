@@ -74,7 +74,7 @@
   <meta property="og:type" content="article">
     <meta property="article:section" content="news">
     <meta property="article:published_time" content="2026-12-09T00:00:00+00:00">
-    <meta property="article:modified_time" content="2026-12-09T00:00:00+00:00">
+    <meta property="article:modified_time" content="2026-12-11T00:00:00+00:00">
     <meta property="article:tag" content="Diana-Ai">
     <meta property="article:tag" content="Voice-Agents">
     <meta property="article:tag" content="Ai">
@@ -225,13 +225,23 @@
 <p>Hermetic Nix packaging and NixOS modules that install Diana AI and TMach as system services. The same build runs on Arm64 edge boards and on x86_64 servers, so a deployment can be reproduced exactly. NixOS Services are in development for the Japanese market.</p>
 <p>IoTone Japan ported NixOS to the MediaTek Genio 720 for the Cortadodeck; Diana&rsquo;s full local voice loop runs on that port.</p>
 <h2 id="case-8-cyberdeck-reference-design">CASE-8 Cyberdeck Reference Design</h2>
-<p>The CASE-8 Cyberdeck is a reference design based on GTI&rsquo;s Cortadodeck. Its <a href="https://www.kickstarter.com/projects/874883570/case8">Kickstarter campaign</a> has completed, and the project won a $10K Google innovation prize. IoTone Japan is making the software for the <strong>EDU</strong> edition, which features a local-first Diana AI design: speech recognition, the language model and speech output all run on the device.</p>
+<p>The CASE-8 Cyberdeck is a reference design based on GTI&rsquo;s Cortadodeck. Its <a href="https://www.kickstarter.com/projects/874883570/case8">Kickstarter campaign</a> has completed, and the project won a $10K Google innovation prize. IoTone Japan is making the software for the <strong>EDU</strong> edition (<a href="https://globalscaletechnologies.com/product/case-8-for-education/">CASE 8 for Education</a>), which features a local-first Diana AI design: speech recognition, the language model and speech output all run on the device.</p>
+<p>Our work on the deck is open hardware. The <a href="https://github.com/IoTone/PONY-Cyberdeck-25/">PONY-Cyberdeck-25 repository</a> publishes, under the MIT license, the functional specification, the EDU design and bill of materials (Cortadodeck 720, a 5-inch MIPI-DSI display and a single-cell LiPo battery), and the status of every feature we are researching. The idea is a computer for learning to code, working with AI and communicating that you build, modify and keep:</p>
+<ul>
+<li><strong>Your data stays yours.</strong> The AI runs on the device, not in someone else&rsquo;s cloud.</li>
+<li><strong>Long-term support.</strong> NixOS gives the deck a stable, reproducible platform, with no push to replace it every two or three years.</li>
+<li><strong>Proven on hardware.</strong> On the Cortadodeck, our <a href="/en/news/nixos_genio720_cortadodeck_jul2026/">NixOS port</a> has run the display, the GPU (Vulkan 1.3 and WebGPU), the NPU, both cameras, audio, Wi-Fi and Bluetooth, the niri desktop, installable app packs for education, and Diana.</li>
+<li><strong>Communication without the internet.</strong> A peer-to-peer mesh prototype is in progress.</li>
+</ul>
+<p><em>Updated on 2026-12-11 with the open hardware repository.</em></p>
 <h2 id="work-with-us">Work with us</h2>
 <p>We are looking for partners building voice agents, devices and private AI deployments. Please <a href="/en/contact/">contact us</a>.</p>
 
       <footer class="x-meta">
         <dl>
           <dt>Published</dt><dd>2026-12-09</dd>
+          
+          <dt>Updated</dt><dd>2026-12-11</dd>
           
         </dl>
         <p class="x-tags"><span>diana-ai</span><span>voice-agents</span><span>ai</span><span>tmach</span><span>nixos</span><span>cyberdeck</span><span>case-8</span><span>roadmap</span></p>

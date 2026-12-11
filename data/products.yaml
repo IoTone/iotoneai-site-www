@@ -204,19 +204,27 @@
   name: CASE-8 Cyberdeck
   status: development
   accent: orange
-  platform: Reference design · EDU · NixOS · Genio 720
+  platform: Open hardware · EDU · NixOS · Genio 720
   tagline:
-    en: A cyberdeck reference design with a local-first Diana AI.
-    ja: ローカルファーストのDiana AIを搭載した、サイバーデッキのリファレンスデザイン。
+    en: An open hardware cyberdeck you build, modify and keep, with a local-first Diana AI.
+    ja: 自分で組み立て、改造し、ずっと使い続けられる、ローカルファーストのDiana AIを搭載したオープンハードウェアのサイバーデッキ。
   body:
     en: >-
-      Based on GTI's Cortadodeck, winner of a $10K Google innovation prize.
-      IoTone Japan is making the software for the EDU edition, with a local-first Diana AI design: voice, language and
-      speech on the device itself.
+      A portable computer for learning to code, working with AI and communicating. NixOS gives it a stable
+      platform with long-term support rather than a push to upgrade every few years, and Diana runs on the
+      device, so nobody has your data but you. Based on GTI's Cortadodeck (MediaTek Genio 720), winner of a
+      $10K Google innovation prize. IoTone Japan is making the software for the EDU edition, and publishes the
+      specification, the EDU design and bill of materials, and its research as open hardware under the MIT license.
     ja: >-
-      Googleのイノベーション賞（賞金1万ドル）を受賞したGTIのCortadodeckをベースにしています。IoTone JapanはEDU版のソフトウェアを開発しており、
-      音声認識・言語処理・音声合成を端末上で行う、ローカルファーストのDiana AIを搭載します。
+      プログラミング学習、AIの活用、コミュニケーションのためのポータブルコンピューター。NixOSによる安定したプラットフォームで、
+      数年ごとの買い替えを促すのではなく長期サポートを提供します。Dianaは端末上で動作するため、データはあなただけのものです。
+      Googleのイノベーション賞（賞金1万ドル）を受賞したGTIのCortadodeck（MediaTek Genio 720）をベースにしています。
+      IoTone JapanはEDU版のソフトウェアを開発しており、仕様、EDU版の設計と部品表、研究成果をMITライセンスのオープンハードウェアとして公開しています。
   links:
+    - label: { en: Open hardware repository, ja: オープンハードウェア }
+      url: https://github.com/IoTone/PONY-Cyberdeck-25/
+    - label: { en: GTI CASE 8 for Education, ja: GTI CASE 8 教育版 }
+      url: https://globalscaletechnologies.com/product/case-8-for-education/
     - label: { en: Kickstarter, ja: Kickstarter }
       url: https://www.kickstarter.com/projects/874883570/case8
   news: /news/diana_ai_platform_roadmap_dec2026/
